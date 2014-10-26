@@ -1,3 +1,4 @@
+## Faster Startup
 
 The JVM can take a long time to get going, especially when Clojure is involved. You can cut down the initial startup time with these options:
 
@@ -5,11 +6,15 @@ The JVM can take a long time to get going, especially when Clojure is involved. 
 -client -XX:+TieredCompilation -XX:TieredStopAtLevel=1
 ```
 
+## More Heap Space
+
 If you're running out of [heap space](http://javarevisited.blogspot.com/2011/05/java-heap-space-memory-size-jvm.html) you can add an option to increase the maximum heap space for the JVM:
 
 ```
 -Xmx2g
 ```
+
+## PermGen Errors
 
 Boot will start multiple Clojure runtimes in [[Pods]]. Each one will create a lot of classes, each of   which will occupy space in the [PermGen (Permanent Generation)](http://stackoverflow.com/questions/2070791/young-tenured-and-perm-generation) of the JVM garbage collector. This means that this space will never be reclaimed when the pod falls out of scope. If you're getting PermGen allocation errors you can try adding these options:
 
