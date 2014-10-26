@@ -9,7 +9,7 @@ Tooling to build applications that run on the JVM must be able to:
 
 Additionally, the following characteristics are desirable:
 
-* Minimal redundant or arbitrary configuration for user.
+* Minimize or eliminate redundant or arbitrary configuration for user.
 * Powerful process-building and extension capabilities.
 * A simple and easy to understand process model.
-* Minimal coupling between modules, and between module configurations.
+* Minimize or eliminate coupling between modules, and between module configurations.
