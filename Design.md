@@ -9,6 +9,7 @@ Tooling to build applications that run on the JVM must be able to:
 
 Additionally, the following characteristics are desirable:
 
+* Ergonomic command line interface and online help documentation.
 * Minimize or eliminate redundant or arbitrary configuration for user.
 * Powerful process-building and extension capabilities.
 * A simple and easy to understand process model.
