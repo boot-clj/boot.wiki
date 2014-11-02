@@ -10,9 +10,10 @@ Each "factory function" boot supplies for obtaining a managed directory returns 
 * **sync'd?** - The contents of these directories will end up in the final set of artifacts (these will be in the output directory after the build or included in jar files or other packaging)
 * **scoped?** - The contents of these directories will be deleted prior to each build cycle. This ensures that tasks only see the intermediate files created by tasks that are before them in the pipeline.
 
-| description   | factory fn  | classpath? | sync'd? | scoped? |
-|---------------|-------------|:-------------:|:---------------:|:-------:|
-| temp dirs     | `mktmpdir!` | ✘             | ✘               | ✘       |
-| source dirs   | `mksrcdir!` | ✔︎             | ✘               | ✘       |
-| resource dirs | `mkrscdir!` | ✔︎             | ✔︎               | ✘       |
-| target dirs   | `mktgtdir!` | ✔︎             | ✔︎               | ✔︎       |
+| description   | factory fn  | input?        | output?         | scoped? | restored? |
+|---------------|-------------|:-------------:|:---------------:|:-------:|:---------:|
+| source dirs   | `mksrcdir!` | ✔︎             | ✘               | ✘       | ✔︎         |
+| data dirs     | `mkdatdir!` | ✔︎             | ✘               | ✔︎       | ✘         |
+| resource dirs | `mkrscdir!` | ✔︎             | ✔︎               | ✘       | ✔︎         |
+| target dirs   | `mktgtdir!` | ✔︎             | ✔︎               | ✔︎       | ✘         |
+| temp dirs     | `mktmpdir!` | ✘             | ✘               | ✘       | ✘         |
