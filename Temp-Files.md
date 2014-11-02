@@ -13,7 +13,7 @@ Each "factory function" boot supplies for obtaining a managed directory returns 
 | description   | factory fn  | input?        | output?         | scoped? | restored? |
 |---------------|-------------|:-------------:|:---------------:|:-------:|:---------:|
 | source dirs   | `mksrcdir!` | ✔︎             | ✘               | ✘       | ✔︎         |
-| data dirs     | `mkdatdir!` | ✔︎             | ✘               | ✔︎       | ✘         |
 | resource dirs | `mkrscdir!` | ✔︎             | ✔︎               | ✘       | ✔︎         |
+| data dirs     | `mkdatdir!` | ✔︎             | ✘               | ✔︎       | ✘         |
 | target dirs   | `mktgtdir!` | ✔︎             | ✔︎               | ✔︎       | ✘         |
 | temp dirs     | `mktmpdir!` | ✘             | ✘               | ✘       | ✘         |
