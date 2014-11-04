@@ -28,6 +28,8 @@ Boot Lib Version: 2.0.0-pre14
 Clojure Version:  1.6.0
 ```
 
+The `Boot App Version` indicates the version of the boot executable.
+
 ### Updating Boot
 
 You can have boot fetch and use the latest release version of the core libraries:
