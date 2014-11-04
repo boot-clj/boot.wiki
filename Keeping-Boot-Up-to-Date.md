@@ -17,7 +17,16 @@ BOOT_CLOJURE_VERSION=1.6.0
 BOOT_VERSION=2.0.0-pre14
 ```
 
-The output of this command will tell you which version of the core libraries boot is currently using, and which version of Clojure.
+The output of this command will tell you which version of the core libraries boot is currently using, and which version of Clojure. If for some reason you want to see which version of the executable you have you can do:
+
+```bash
+$ boot |head -3
+```
+```
+Boot App Version: 2.0.0-pre14
+Boot Lib Version: 2.0.0-pre14
+Clojure Version:  1.6.0
+```
 
 ### Updating Boot
 
