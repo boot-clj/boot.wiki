@@ -22,7 +22,7 @@ Boot will start multiple Clojure runtimes in [[Pods]]. Each one will create a lo
 -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled
 ```
 
-> The `-XX:MaxPermSize` option was removed in Java 1.8; it's not needed there. 
+> The `-XX:MaxPermSize` option was removed in Java 1.8. 
 
 ## Micha's OSX Setup
 
