@@ -58,12 +58,12 @@ categories:
 With tasks and files divided along the above lines, a pattern develops between
 file types and task activities. We can make a table, like so:
 
-| activity | ingests       | creates |
-|:--------:|:-------------:|:-------:|
-| build    | input, output | output  |
-| package  | output        | output  |
-| service  | input, output | ∅       |
-| emit     | output        | ∅       |
+| activity | ingests                   | creates |
+|:--------:|:-------------------------:|:-------:|
+| build    | input and output          | output  |
+| package  | output                    | output  |
+| service  | input and/or output, or ∅ | ∅       |
+| emit     | output                    | ∅       |
 
 supplies four functions for
 obtaining directories on the filesystem managed by boot.  Task authors and
