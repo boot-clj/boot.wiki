@@ -28,11 +28,6 @@ coordinating globally addressable places, boot does things differently.
 2. Tasks **must not** modify files created by other tasks. Instead, tasks
    write a copy into a tempdir and delete the original.
 
-Boot shuns the practice of manipulating named places in the filesystem and
-favors processing collections of anonymous files. This opens the door for a
-number of techniques boot uses to frame filesystem IO in a more functional,
-Lispy way.
-
 ### Boot's Tempdir Model
 
 In order to correctly model the side-effecting nature of the build process
