@@ -12,6 +12,10 @@ is the disruptive `lein clean`.
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
 
+> Tasks only manipulate temporary files in anonymous temporary directories
+> managed by boot. They do not access the user's source files directly, nor
+> do they emit files to the target directory.
+
 ### The Rules Of Boot Tempdirs
 
 1. Tasks **must not** create or read files in named directories. Boot provides
@@ -23,10 +27,6 @@ coordinating globally addressable places, boot does things differently.
 
 2. Tasks **must not** modify files created by other tasks. Instead, tasks
    write a copy into a tempdir and delete the original.
-
-> Tasks only manipulate temporary files in anonymous temporary directories
-> managed by boot. They do not access the user's source files directly, nor
-> do they emit files to the target directory.
 
 Boot shuns the practice of manipulating named places in the filesystem and
 favors processing collections of anonymous files. This opens the door for a
