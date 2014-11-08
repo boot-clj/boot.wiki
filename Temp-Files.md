@@ -18,14 +18,14 @@ coordinating globally addressable places, boot does things differently.
 
 ### The Rules Of Boot Tempdirs
 
-1. Tasks **must not** create or read files in named directories. Boot provides
+1. Tasks **MUST NOT** create or read files in named directories. Boot provides
    facilities for creating boot-managed, anonymous temp directories in which
    tasks may create subdirectories and files.
 
-3. Tasks **must not** delete files directly. Boot provides facilities for
+3. Tasks **MUST NOT** delete files directly. Boot provides facilities for
    safely deleting files from the fileset.
 
-2. Tasks **must not** modify files created by other tasks. Instead, tasks
+2. Tasks **MUST NOT** modify files created by other tasks. Instead, tasks
    write a copy into a tempdir and delete the original.
 
 ### Boot's Tempdir Model
