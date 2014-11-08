@@ -18,10 +18,10 @@ coordinating globally addressable places, boot does things differently.
    facilities for creating boot-managed, anonymous temp directories in which
    tasks may create subdirectories and files.
 
-2. Tasks **must not** modify files created by other tasks.
-
 3. Tasks **must not** delete files directly. Boot provides facilities for
    safely deleting files from the fileset.
+
+2. Tasks **must not** modify files created by other tasks.
 
 > Tasks only manipulate temporary files in anonymous temporary directories
 > managed by boot. They do not access the user's source files directly, nor
