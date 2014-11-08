@@ -28,11 +28,6 @@ coordinating globally addressable places, boot does things differently.
 2. Tasks **MUST NOT** modify files created by other tasks. Instead, tasks
    write a copy into a tempdir and delete the original.
 
-3. Tasks **MUST NOT** know or care whether other tasks will further process
-   the files they create. This is an orthogonal concern. Therefore, the files
-   created by tasks are always on the classpath and available to tasks that
-   run later in the pipeline.
-
 ### Boot's Tempdir Model
 
 In order to correctly model the side-effecting nature of the build process
