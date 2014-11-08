@@ -28,76 +28,20 @@ coordinating globally addressable places, boot does things differently.
 2. Tasks **MUST NOT** modify files created by other tasks. Instead, tasks
    write a copy into a tempdir and delete the original.
 
+3. Tasks **MUST NOT** know or care whether other tasks will further process
+   the files they create. This is an orthogonal concern. Therefore, the files
+   created by tasks are always on the classpath and available to tasks that
+   run later in the pipeline.
+
 ### Boot's Tempdir Model
 
 In order to correctly model the side-effecting nature of the build process
-we must begin by categorizing the main activities that tasks undertake during
-the build. We've identified four of them:
+we identify two kinds of files that might be present during a build:
 
-1. **Build** – Transform source files (or in-memory data) into artifacts.
-   For example: compile Java, generate CSS with Garden, etc.
+1. **Source** – files that are relevant only to the build process, and not
+   to the final product of the build. For example, Java source files are not
+   normally included in JAR files and can't be used directly, so they would
+   be considered to be in this category.
 
-2. **Package** – Collect artifacts in order to organize them in some way.
-   For example: create JAR files, organize files under the `WEB-INF/classes`
-   directory in preparation for creating a WAR file, etc.
-
-3. **Service** – Perform some work without modifying or altering artifacts.
-   For example: start a web server on localhost, watch files for changes, etc.
-
-4. **Emit** – Deliver artifacts to the target directory. (This is done by
-   boot itself, not by tasks.)
-
-Tasks may perform activities from more than one of the above categories, but
-generally tasks perform duties in one main category.
-
-Now let's divide the kinds of files tasks might encounter during a build into
-categories:
-
-1. **Input** – Files that must be processed in some way before they can be
-   used in the final product of the build. These include Java source files,
-   SCSS files, ClojureScript source files, etc.
-
-2. **Output** – Files that do not _require_ further processing (but _may_ be
-   processed further if desired). These include Java bytecode, JavaScript, etc.
-   This category also includes files that may pass through the build process
-   intact, sometimes called "resources" in Java parlance.
-
-With tasks and files divided along the above lines, a pattern develops between
-file types and task activities. We can make a table, like so:
-
-| activity | ingests                   | creates |
-|----------|---------------------------|---------|
-| build    | input and output          | output  |
-| package  | output                    | output  |
-| service  | input and/or output, or ∅ | ∅       |
-| emit     | output                    | ∅       |
-
-supplies four functions for
-obtaining directories on the filesystem managed by boot.  Task authors and
-consumers can use these functions to obtain directories instead of naming
-their own directly.  This makes it easier for tasks to implement file-related
-functionality in ways that will compose hygienically with other tasks.  There
-is no `boot clean`.
-
-Each "factory function" boot supplies for obtaining a managed directory
-returns a directory with a different set of affordances.  Possible affordances
-of managed directories are:
-
-* **classpath?** - `mksrcdir!`, `mkrscdir!`, and `mktgtdir!` will return
-  directories that will be added do the JVM's classpath.
-
-* **sync'd?** - The contents of these directories will end up in the final set
-  of artifacts (these will be in the output directory after the build or
-  included in jar files or other packaging)
-
-* **scoped?** - The contents of these directories will be deleted prior to
-  each build cycle. This ensures that tasks only see the intermediate files
-  created by tasks that are before them in the pipeline.
-
-| description   | factory fn  | input | output | scoped  | restored |
-|---------------|-------------|:-----:|:------:|:-------:|:--------:|
-| source dirs   | `mksrcdir!` | ✔︎     | ✘      | ✘       | ✔︎        |
-| resource dirs | `mkrscdir!` | ✔︎     | ✔︎      | ✘       | ✔︎        |
-| data dirs     | `mkdatdir!` | ✔︎     | ✘      | ✔︎       | ✘        |
-| target dirs   | `mktgtdir!` | ✔︎     | ✔︎      | ✔︎       | ✘        |
-| temp dirs     | `mktmpdir!` | ✘     | ✘      | ✘       | ✘        |
+2. **Resource** – files that are relevant to the final product or to both the
+   build process and the final product.
