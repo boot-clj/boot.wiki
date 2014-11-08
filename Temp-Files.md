@@ -10,7 +10,18 @@ this way is brittle.  Non-determinism rules, and frequently the only recourse
 is the disruptive `lein clean`.
 
 To aid in task composition, and to alleviate the difficulty inherent in
-coordinating globally addressable places, boot does things differently:
+coordinating globally addressable places, boot does things differently.
+
+### The Rules Of Boot Tempdirs
+
+1. Tasks _must not_ create or read files in named directories. Boot provides
+   facilities for creating boot-managed, anonymous temp directories in
+   which tasks may create subdirectories and files.
+
+2. Tasks _must not_ modify files created by other tasks.
+
+3. Tasks _may_ delete files in tempdirs with the `boot.core/delete-file!`
+   function. They _must not_ delete files any other way.
 
 > Tasks only manipulate temporary files in anonymous temporary directories
 > managed by boot. They do not access the user's source files directly, nor
