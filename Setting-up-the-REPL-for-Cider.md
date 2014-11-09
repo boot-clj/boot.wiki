@@ -15,7 +15,7 @@ Make sure you require the stuff:
 (require '[cider.nrepl :refer [cider-middleware]])
 ```
 
-After that you can start a REPL like this
+After that you can add a new REPL task that contains the relevant `cider-middleware`.
 
 ```clojure
 (deftask cider-repl
