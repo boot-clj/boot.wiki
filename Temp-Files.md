@@ -18,7 +18,8 @@ coordinating globally addressable places, boot does things differently.
 ### Boot's Tempdir Model
 
 In order to correctly model the side-effecting nature of the build process
-we identify two kinds of files that might be present during a build:
+we identify two kinds of files that might be present during a build (as part
+of the project source or created by tasks):
 
 1. **Input** – files that **MUST** be processed or compiled into some other
    format before being emitted as a final artifact. Java source files are in
