@@ -6,8 +6,11 @@ should either emit or expect files for various purposes.
 
 Unfortunately, because the places on disk are global to the build process and
 are possibly shared by independent destructive processes, configuring builds
-this way is brittle.  Non-determinism rules, and frequently the only recourse
-is the disruptive `lein clean`.
+this way is brittle.
+
+Additionally, programs running on the JVM are organized around the classpath,
+which is essentially an overlay filesystem wherein entries from many different
+JAR files expose resources via relative paths.
 
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
