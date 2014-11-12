@@ -17,14 +17,14 @@ In order to correctly model the side-effecting nature of the build process
 we identify two kinds of files that might be present during a build (as part
 of the project source or created by tasks):
 
-1. **Input** – files that **MUST** be processed or compiled into some other
-   format before being emitted as a final artifact. Java source files are in
-   this category; they aren't included in JAR files by default, for example.
+* **Input** – files that **MUST** be processed or compiled into some other
+  format before being emitted as a final artifact. Java source files are in
+  this category; they aren't included in JAR files by default, for example.
 
-2. **Output** – files that **MAY** be processed or compiled into some other
-   format, but are appropriate to include with the final artifact. Clojure
-   source files are in this category, as are JAR files, JavaScript files,
-   Java class files, etc.
+* **Output** – files that **MAY** be processed or compiled into some other
+  format, but are appropriate to include with the final artifact. Clojure
+  source files are in this category, as are JAR files, JavaScript files,
+  Java class files, etc.
 
 
 ### The Rules Of Boot Tempdirs
