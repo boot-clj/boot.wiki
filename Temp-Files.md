@@ -11,6 +11,12 @@ this way is brittle.
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
 
+* All interaction between tasks and the filesystem happens in anonymous,
+  boot-managed temporary directories.
+
+* Boot provides facilities that extend some of the affordances and guarantees
+  of immutable collections to the temporary directories
+
 > Tasks only manipulate temporary files in anonymous temporary directories
 > managed by boot. They do not access the user's source files directly, nor
 > do they emit files to the target directory.
@@ -30,8 +36,6 @@ of the project source or created by tasks):
    source files are in this category, as are JAR files, JavaScript files,
    Java class files, etc.
 
-These files may be part of the project proper or created by tasks during the
-build process.
 
 ### The Rules Of Boot Tempdirs
 
