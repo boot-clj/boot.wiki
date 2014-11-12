@@ -15,6 +15,23 @@ coordinating globally addressable places, boot does things differently.
 > managed by boot. They do not access the user's source files directly, nor
 > do they emit files to the target directory.
 
+### Boot's Tempdir Model
+
+In order to correctly model the side-effecting nature of the build process
+we identify two kinds of files that might be present during a build:
+
+1. **Input** – files that **MUST** be processed or compiled into some other
+   format before being emitted as a final artifact. Java source files are in
+   this category; they aren't included in JAR files by default, for example.
+
+2. **Output** – files that **MAY** be processed or compiled into some other
+   format, but are appropriate to include with the final artifact. Clojure
+   source files are in this category, as are JAR files, JavaScript files,
+   Java class files, etc.
+
+These files may be part of the project proper or created by tasks during the
+build process.
+
 ### The Rules Of Boot Tempdirs
 
 1. Tasks **MUST NOT** create or read files in named directories. Boot provides
@@ -27,19 +44,3 @@ coordinating globally addressable places, boot does things differently.
 
 2. Tasks **MUST NOT** modify files created by other tasks. Instead, tasks
    write a copy into a tempdir and delete the original.
-
-### Boot's Tempdir Model
-
-In order to correctly model the side-effecting nature of the build process
-we identify two kinds of files that might be present during a build:
-
-1. **Input** – files that **MUST** be processed or compiled into some other
-   format before being emitted as a final artifact. Java source files are in
-   this category; they aren't included in JAR files by default, for example.
-
-2. **Output** – files that **MAY** be processed or compiled into some other
-   format, but are appropriate to include with the final artifact. Clojure
-   source files are in this category.
-
-These files may be part of the project proper or created by tasks during the
-build process.
