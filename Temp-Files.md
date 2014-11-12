@@ -10,7 +10,9 @@ this way is brittle.
 
 Additionally, programs running on the JVM are organized around the classpath,
 which is essentially an overlay filesystem wherein entries from many different
-JAR files expose resources via relative paths.
+JAR files expose resources via relative paths. Normally, procedures that access
+these classpath resources don't know or care exactly which JAR file they're
+coming from.
 
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
@@ -23,7 +25,8 @@ coordinating globally addressable places, boot does things differently.
 
 1. Tasks **MUST NOT** create or read files in named directories. Boot provides
    facilities for creating boot-managed, anonymous temp directories in which
-   tasks may create subdirectories and files.
+   tasks may create subdirectories and files. Boot also provides functions for
+   obtaining the files in these directories.
 
 3. Tasks **MUST NOT** delete files directly. Boot provides facilities for
    safely deleting files from the fileset.
