@@ -8,12 +8,6 @@ Unfortunately, because the places on disk are global to the build process and
 are possibly shared by independent destructive processes, configuring builds
 this way is brittle.
 
-Additionally, programs running on the JVM are organized around the classpath,
-which is essentially an overlay filesystem wherein entries from many different
-JAR files expose resources via relative paths. Normally, procedures that access
-these classpath resources don't know or care exactly which JAR file they're
-coming from.
-
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
 
@@ -39,10 +33,13 @@ coordinating globally addressable places, boot does things differently.
 In order to correctly model the side-effecting nature of the build process
 we identify two kinds of files that might be present during a build:
 
-1. **Source** – files that are relevant only to the build process, and not
-   to the final product of the build. For example, Java source files are not
-   normally included in JAR files and can't be used directly, so they would
-   be considered to be in this category.
+1. **Input** – files that **MUST** be processed or compiled into some other
+   format before being emitted as a final artifact. Java source files are in
+   this category; they aren't included in JAR files by default, for example.
 
-2. **Resource** – files that are relevant to the final product or to both the
-   build process and the final product.
+2. **Output** – files that **MAY** be processed or compiled into some other
+   format, but are appropriate to include with the final artifact. Clojure
+   source files are in this category.
+
+These files may be part of the project proper or created by tasks during the
+build process.
