@@ -35,8 +35,8 @@ This categorization of files in the file set is useful because it corresponds
 directly to the set of files operated upon by the two main types of tasks we
 create: **build tasks** and **packaging tasks**.
 
-* **Build** – tasks that compile things, emit code, etc. These tasks operate
-  on **input files**.
+* **Build** – tasks that compile things, emit code, etc. operating on **input
+  files**.
 
 * **Package** – tasks that create JAR files, WAR files, etc. These tasks
   operate on **output files**.
