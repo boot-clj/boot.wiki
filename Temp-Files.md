@@ -36,11 +36,6 @@ and **packaging tasks**.
 
 > Note that tasks may perform activities of one or both types.
 
-There is also another kind of task: **service tasks**. These are tasks that
-don't manipulate the file set, like the `repl` task for instance. But this
-category of task is not relevant to the discussion so we'll ignore them for
-now.
-
 #### Types of Files
 
 The categorization of tasks conveniently corresponds to the types of files
