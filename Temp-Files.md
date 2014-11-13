@@ -80,3 +80,7 @@ they can be anonymous temporary directories created by tasks during the build.
 > By creating directories of the desired types, tasks inform the build process
 > about how the files created in these directories should be treated, without
 > explicit communication or configuration.
+
+### The Temp Dir Lifecycle
+
+Foo.
