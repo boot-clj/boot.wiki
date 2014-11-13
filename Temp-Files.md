@@ -59,4 +59,4 @@ four types of directories: **source**, **resource**, **asset**, and **cache**.
 |source   |`:source-paths`  | y     | n      |
 |resource |`:resource-paths`| y     | y      |
 |asset    |`:asset-paths`   | n     | y      |
-|cache    |N/A              | n     | n      |
+|cache    |                 | n     | n      |
