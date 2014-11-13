@@ -24,13 +24,11 @@ file set: **input files** and **output files**.
 
 * **Input** – the subset of files that **MAY** be compiled or processed by
   the task. These files are on the build class path, and this category
-  normally includes almost all of the files in the file set. Tasks may obtain
-  the set of input files from the `boot.core/input-files` function.
+  normally includes almost all of the files in the file set.
 
 * **Output** – the subset of files that **MUST** be emitted as final artifacts
   of the build. These are files that will end up in JARs or other packaging,
-  emitted to the target directory, etc. Tasks may obtain the set of output
-  files from the `boot.core/output-files` function.
+  emitted to the target directory, etc.
 
 > Note that these subsets are not normally disjoint; they represent orthogonal
 > concerns and usually overlap.
