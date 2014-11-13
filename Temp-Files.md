@@ -30,3 +30,11 @@ file set: **input files** and **output files**.
 
 Note that these subsets are not normally disjoint. Usually there is a lot of
 overlap between them.
+
+This categorization of files in the file set is useful because it corresponds
+directly to the set of files operated upon by the two main types of tasks we
+create: **build tasks** and **packaging tasks**.
+
+* **Build** – tasks that compile things, emit code, etc.
+
+* **Package** – tasks that create JAR files, WAR files, etc.
