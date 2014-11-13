@@ -17,6 +17,8 @@ The boot build process can be imagined as a pipeline of tasks. Each task
 takes the build environment and working file set as input and performs some
 sort of transformation on the file set.
 
+#### Types of Files
+
 From a task's point of view there are really only two kinds of files in the
 file set: **input files** and **output files**.
 
@@ -30,6 +32,8 @@ file set: **input files** and **output files**.
 
 > Note that these subsets are not normally disjoint; they represent orthogonal
 > concerns and usually overlap.
+
+#### Types of Tasks
 
 This categorization of files in the file set is useful because it corresponds
 directly to the set of files operated upon by the two main types of tasks we
