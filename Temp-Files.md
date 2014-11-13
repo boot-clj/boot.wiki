@@ -68,7 +68,7 @@ obtained. Since there are two types and the types are not disjoint we have
 four types of directories: **source**, **resource**, **asset**, and **cache**.
 
 These directories can be specified by the user in their `build.boot` file by
-setting the appropriate key with `set-env!`, or they can be anonymous temporary
+setting the appropriate key with `set-env!`, or they can be anonymous temp
 directories created by tasks during the build using functions in `boot.core`.
 
 |  type    | build.boot        | anonymous       | input | output |
