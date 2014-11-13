@@ -76,6 +76,8 @@ four types of directories: **source**, **resource**, **asset**, and **cache**.
 
 These directories can be specified by the user in their `build.boot` file via
 the `set-env!` function, or they can be anonymous temporary directories created
-by tasks during the build. By creating directories of the desired types, tasks
-and the user can inform the build process about how the files created in these
-directories should be treated, without explicit communication between tasks.
+by tasks during the build.
+
+> By creating directories of the desired types, tasks and the user can inform
+> the build process about how the files created in these directories should be
+> treated, without explicit communication between tasks.
