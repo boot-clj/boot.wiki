@@ -73,3 +73,7 @@ four types of directories: **source**, **resource**, **asset**, and **cache**.
 |source   | ✓     | ✗      |
 |asset    | ✗     | ✓      |
 |cache    | ✗     | ✗      |
+
+The directories we are talking about can be specified by the user in their
+`build.boot` file via the `set-env!` function, or they can be anonymous
+temporary directories created by tasks during the build.
