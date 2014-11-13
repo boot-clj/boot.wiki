@@ -64,7 +64,7 @@ four types of directories: **source**, **resource**, **asset**, and **cache**.
 
 | type    | input | output |
 |---------|:-----:|:------:|
-|resource | y     | y      |
-|source   | y     | n      |
-|asset    | n     | y      |
-|cache    | n     | n      |
+|resource | ✔     | ✔      |
+|source   | ✔     | ✘      |
+|asset    | ✘     | ✔      |
+|cache    | ✘     | ✘      |
