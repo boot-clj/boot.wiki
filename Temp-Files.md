@@ -38,5 +38,5 @@ create: **build tasks** and **packaging tasks**.
 * **Build** – tasks that compile things, emit code, etc. operating on **input
   files**.
 
-* **Package** – tasks that create JAR files, WAR files, etc. These tasks
-  operate on **output files**.
+* **Package** – tasks that create JAR or WAR files, etc. operating on **output
+  files**.
