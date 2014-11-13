@@ -81,6 +81,6 @@ they can be anonymous temporary directories created by tasks during the build.
 > about how the files created in these directories should be treated, without
 > explicit communication or configuration.
 
-### The File Set Lifecycle
+### File Set Lifecycle
 
 Foo.
