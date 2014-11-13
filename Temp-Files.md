@@ -78,3 +78,5 @@ directories created by tasks during the build using functions in `boot.core`.
 ### File Set Lifecycle
 
 Foop.
+
+![](https://drive.google.com/file/d/0B3j9XOWClsuYNkZicGEzX1R2eE0/view?usp=sharing)
