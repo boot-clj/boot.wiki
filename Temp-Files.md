@@ -54,9 +54,9 @@ are in. Boot provides a means by which directories of the various types can be
 obtained. Since there are two types and the types are not disjoint we have
 four types of directories: **source**, **resource**, **asset**, and **cache**.
 
-| type    | input | output |
-|---------|:-----:|:------:|
-|source   | y     | n      |
-|resource | y     | y      |
-|asset    | n     | y      |
-|cache    | n     | n      |
+| type    |user             | input | output |
+|---------|-----------------|:-----:|:------:|
+|source   |`:source-paths`  | y     | n      |
+|resource |`:resource-paths`| y     | y      |
+|asset    |`:asset-paths`   | n     | y      |
+|cache    |N/A              | n     | n      |
