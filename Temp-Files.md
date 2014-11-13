@@ -28,8 +28,7 @@ file set: **input files** and **output files**.
   of the build. These are files that will end up in JARs or other packaging,
   emitted to the target directory, etc.
 
-> Note that these subsets are not normally disjoint. Usually there is a lot of
-> overlap between them.
+> Note that these subsets are not normally disjoint; they may overlap.
 
 This categorization of files in the file set is useful because it corresponds
 directly to the set of files operated upon by the two main types of tasks we
