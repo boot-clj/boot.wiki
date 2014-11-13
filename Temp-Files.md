@@ -21,44 +21,43 @@ you may imagine a stack of stateful transducers processing a file set).
 > Tasks take the build environment and working file set as input and perform
 > some sort of transformation on the file set.
 
-In developing the model for boot's treatment
-of the side-effecting nature of build tasks, it's helpful to map out the types
-of tasks and files that comprise a typical build process.
-
-#### Types of Files
-
-From a task's point of view there are really only two kinds of files in the
-file set: **input files** and **output files**.
-
-* **Input** – the subset of files that **MAY** be compiled or processed by
-  the task. These files are on the build class path, and this category
-  normally includes almost all of the files in the file set.
-
-* **Output** – the subset of files that **MUST** be emitted as final artifacts
-  of the build. These are files that will end up in JARs or other packaging,
-  emitted to the target directory, etc.
-
-> Note that these subsets are not normally disjoint; they represent orthogonal
-> concerns and usually overlap.
+In developing the model for boot's treatment of the side-effecting nature of
+build tasks, it's helpful to map out the types of tasks and files that comprise
+a typical build process.
 
 #### Types of Tasks
 
-The categorization of files in the file set is useful because it corresponds
-directly to the set of files operated upon by the two main types of tasks we
-create: **build tasks** and **packaging tasks**.
+Boot build processes usually consist of two main types of tasks we can
+distinguish: **build tasks** and **packaging tasks**.
 
-* **Build** – tasks that compile things, emit code, etc. operating on **input
-  files**.
+* **Build** – tasks that compile things, emit code, etc.
 
-* **Package** – tasks that create JAR files, etc. operating on **output files**.
+* **Package** – tasks that create JAR files, executables, etc.
 
-> Note that tasks may perform activities of one or both types, with each
-> activity operating on the corresponding category of files from the file set.
+> Note that tasks may perform activities of one or both types.
 
 There is also another kind of task: **service tasks**. These are tasks that
 don't manipulate the file set, like the `repl` task for instance. But this
 category of task is not relevant to the discussion so we'll ignore them for
 now.
+
+#### Types of Files
+
+The categorization of tasks conveniently corresponds to the types of files
+in the build file set. From a task's point of view there are really only two
+kinds of files in the file set: **input files** and **output files**.
+
+* **Input** – the subset of files that **MAY** be compiled or processed by
+  the task. These files are on the build class path, and this category
+  normally includes almost all of the files in the file set. **Build tasks**
+  consume these files.
+
+* **Output** – the subset of files that **MUST** be emitted as final artifacts
+  of the build. These are files that will end up in JARs or other packaging,
+  emitted to the target directory, etc. **Packaging tasks** consume these.
+
+> Note that these subsets are not normally disjoint; they represent orthogonal
+> concerns and usually overlap.
 
 #### Types of Directories
 
