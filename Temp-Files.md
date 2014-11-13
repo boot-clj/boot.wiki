@@ -56,7 +56,7 @@ four types of directories: **source**, **resource**, **asset**, and **cache**.
 
 | type    |user             |temp             | input | output |
 |---------|-----------------|-----------------|:-----:|:------:|
-|source   |`:source-paths`  |`source-dir!`    | y     | n      |
 |resource |`:resource-paths`|`resource-dir!`  | y     | y      |
+|source   |`:source-paths`  |`source-dir!`    | y     | n      |
 |asset    |`:asset-paths`   |`asset-dir!`     | n     | y      |
 |cache    |                 |`cache-dir!`     | n     | n      |
