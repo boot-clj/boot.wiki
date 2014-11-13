@@ -46,3 +46,17 @@ create: **build tasks** and **packaging tasks**.
 
 > Note that tasks may perform activities of one or both types, with each
 > activity operating on the corresponding category of files from the file set.
+
+#### Types of Directories
+
+The types of files in the file set are determined by the type of directory they
+are in. Boot provides a means by which directories of the various types can be
+obtained. Since there are two types, and the types are not disjoint we have
+four types of directories: **source**, **resource**, **asset**, and **cache**.
+
+| type    | input | output |
+|---------|:-----:|:------:|
+|source   | y     | n      |
+|resource | y     | y      |
+|asset    | n     | y      |
+|cache    | n     | n      |
