@@ -1,6 +1,8 @@
 
 Build workflows necessarily involve the filesystem because it's not practical
-to send file contents around in memory as function arguments.  Complex
+to send file contents around in memory as function arguments, and because we
+want to be able to incorporate existing JVM tooling that generally operates on
+things in the class path and not in-memory data structures. Complex
 `project.clj` files typically name numerous places on disk where plugins
 should either emit or expect files for various purposes.
 
