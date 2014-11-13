@@ -27,8 +27,8 @@ a typical build process.
 
 #### Types of Tasks
 
-Boot build processes usually consist of two main types of tasks we can
-distinguish: **build tasks** and **packaging tasks**.
+Boot build processes usually consist of two main types of tasks: **build tasks**
+and **packaging tasks**.
 
 * **Build** – tasks that compile things, emit code, etc.
 
