@@ -14,10 +14,8 @@ coordinating globally addressable places, boot does things differently.
 ### Boot's Tempdir Model
 
 The boot build process can be imagined as a pipeline of tasks. Each task
-takes the build environment and working file set as input and performs a
-transformation of some kind on the file set. Tasks are executed sequentially
-so the process can be thought of as a transducer stack applied to the file
-set to produce the set of final artifacts.
+takes the build environment and working file set as input and performs some
+sort of transformation on the file set.
 
 From a task's point of view there are really only two kinds of files in the
 file set: **input files** and **output files**.
