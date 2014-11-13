@@ -55,6 +55,11 @@ create: **build tasks** and **packaging tasks**.
 > Note that tasks may perform activities of one or both types, with each
 > activity operating on the corresponding category of files from the file set.
 
+There is also another kind of task: **service tasks**. These are tasks that
+don't manipulate the file set, like the `repl` task for instance. But this
+category of task is not relevant to the discussion so we'll ignore them for
+now.
+
 #### Types of Directories
 
 The types of files in the file set are determined by the type of directory they
