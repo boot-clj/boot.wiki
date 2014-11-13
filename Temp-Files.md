@@ -15,9 +15,9 @@ coordinating globally addressable places, boot does things differently.
 
 ### Boot's Tempdir Model
 
-The boot build process can be imagined as a pipeline of tasks. Each task
+The boot build process can be imagined as a pipeline of tasks. **Each task
 takes the build environment and working file set as input and performs some
-sort of transformation on the file set. In developing the model for boot's
+sort of transformation on the file set.** In developing the model for boot's
 treatment of the side-effecting nature of build tasks, it's helpful to map
 out the types of tasks and files that comprise a typical build process.
 
