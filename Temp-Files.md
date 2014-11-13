@@ -35,7 +35,7 @@ file set: **input files** and **output files**.
 
 #### Types of Tasks
 
-This categorization of files in the file set is useful because it corresponds
+The categorization of files in the file set is useful because it corresponds
 directly to the set of files operated upon by the two main types of tasks we
 create: **build tasks** and **packaging tasks**.
 
