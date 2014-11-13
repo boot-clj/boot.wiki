@@ -39,3 +39,6 @@ create: **build tasks** and **packaging tasks**.
   files**.
 
 * **Package** – tasks that create JAR files, etc. operating on **output files**.
+
+> Note that tasks may perform activities of one or both types, with each
+> activity operating on the corresponding category of files from the file set.
