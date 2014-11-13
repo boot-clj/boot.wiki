@@ -38,9 +38,8 @@ and **packaging tasks**.
 
 #### Types of Files
 
-The categorization of tasks conveniently corresponds to the types of files
-in the build file set. From a task's point of view there are really only two
-kinds of files in the file set: **input files** and **output files**.
+From a task's point of view there are really only two kinds of files in the
+file set: **input files** and **output files**.
 
 * **Input** – the subset of files that **MAY** be compiled or processed by
   the task. These files are on the build class path, and this category
