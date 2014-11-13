@@ -13,29 +13,22 @@ coordinating globally addressable places, boot does things differently.
 
 ### Boot's Tempdir Model
 
-In order to correctly model the side-effecting nature of the build process
-we identify two kinds of files that might be present during a build (as part
-of the project source or created by tasks):
+The boot build process can be imagined as a pipeline of tasks. Each task
+takes the build environment and working file set as input and performs a
+transformation of some kind on the file set. Tasks are executed sequentially
+so the process can be thought of as a transducer stack applied to the file
+set to produce the set of final artifacts.
 
-* **Input** – files that **MUST** be processed or compiled into some other
-  format before being emitted as a final artifact. Java source files are in
-  this category; they aren't included in JAR files by default, for example.
+From a task's point of view there are really only two kinds of files in the
+file set: **input files** and **output files**.
 
-* **Output** – files that **MAY** be processed or compiled into some other
-  format, but are appropriate to include with the final artifact. Clojure
-  source files are in this category, as are JAR files, JavaScript files,
-  Java class files, etc.
+* **Input** – the subset of files that **MAY** be compiled or processed by
+  the task. These files are on the build class path, and this category
+  normally includes almost all of the files in the file set.
 
+* **Output** – the subset of files that **MUST** be emitted as final artifacts
+  of the build. These are files that will end up in JARs or other packaging,
+  emitted to the target directory, etc.
 
-### The Rules Of Boot Tempdirs
-
-1. Tasks **MUST NOT** create or read files in named directories. Boot provides
-   facilities for creating boot-managed, anonymous temp directories in which
-   tasks may create subdirectories and files. Boot also provides functions for
-   obtaining the files in these directories.
-
-3. Tasks **MUST NOT** delete files directly. Boot provides facilities for
-   safely deleting files from the fileset.
-
-2. Tasks **MUST NOT** modify files created by other tasks. Instead, tasks
-   write a copy into a tempdir and delete the original.
+Note that these subsets are not normally disjoint. Usually there is a lot of
+overlap between them.
