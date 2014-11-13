@@ -67,15 +67,16 @@ are in. Boot provides a means by which directories of the various types can be
 obtained. Since there are two types and the types are not disjoint we have
 four types of directories: **source**, **resource**, **asset**, and **cache**.
 
-| type    | input | output |
-|---------|:-----:|:------:|
-|resource | ✓     | ✓      |
-|source   | ✓     | ✗      |
-|asset    | ✗     | ✓      |
-|cache    | ✗     | ✗      |
+These directories can be specified by the user in their `build.boot` file by
+setting the appropriate key with `set-env!`, or they can be anonymous temporary
+directories created by tasks during the build using functions in `boot.core`.
 
-These directories can be specified by the user in their `build.boot` file, or
-they can be anonymous temporary directories created by tasks during the build.
+|  type    | build.boot        | anonymous       | input | output |
+|----------|-------------------|-----------------|:-----:|:------:|
+| resource | `:resource-paths` | `resource-dir!` | ✓     | ✓      |
+| source   | `:source-paths`   | `source-dir!`   | ✓     | ✗      |
+| asset    | `:asset-paths`    | `asset-dir!`    | ✗     | ✓      |
+| cache    |                   | `cache-dir!`    | ✗     | ✗      |
 
 > By creating directories of the desired types, tasks inform the build process
 > about how the files created in these directories should be treated, without
