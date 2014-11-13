@@ -79,4 +79,4 @@ directories created by tasks during the build using functions in `boot.core`.
 
 Foop.
 
-![file set lifecycle](https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYTktXakJTaXBPNlk)
+![file set lifecycle](https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE)
