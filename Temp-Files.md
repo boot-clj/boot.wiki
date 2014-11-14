@@ -25,7 +25,7 @@ In developing the model for boot's treatment of the side-effecting nature of
 build tasks, it's helpful to map out the types of tasks and files that comprise
 a typical build process.
 
-#### Types of Tasks
+### Types of Tasks
 
 Boot build processes usually consist of two main types of tasks: **build tasks**
 and **packaging tasks**.
@@ -36,7 +36,7 @@ and **packaging tasks**.
 
 > Note that tasks may perform activities of one or both types.
 
-#### Types of Files
+### Types of Files
 
 From a task's point of view there are really only two kinds of files in the
 file set: **input files** and **output files**.
@@ -53,7 +53,7 @@ file set: **input files** and **output files**.
 > Note that these subsets are not normally disjoint; they represent orthogonal
 > concerns and usually overlap.
 
-#### Types of Directories
+### Types of Directories
 
 The types of files in the file set are determined by the type of directory they
 are in. Boot provides a means by which directories of the various types can be
@@ -75,7 +75,7 @@ directories created by tasks during the build using functions in `boot.core`.
 > about how the files created in these directories should be treated, without
 > explicit communication or configuration.
 
-### File Set Lifecycle
+## File Set Lifecycle
 
 Foop.
 
