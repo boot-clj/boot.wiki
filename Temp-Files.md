@@ -15,6 +15,8 @@ coordinating globally addressable places, boot does things differently.
 
 ### File Set Model
 
+******
+
 The boot build process can be imagined as a pipeline of tasks (or to be fancy
 you may imagine a stack of stateful transducers processing a file set).
 
