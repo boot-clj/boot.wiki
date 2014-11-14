@@ -13,7 +13,7 @@ brittle.
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
 
-## File Set Model
+## Fileset Model
 
 The boot build process can be imagined as a pipeline of tasks (or to be fancy
 you may imagine a stack of stateful transducers processing a file set).
@@ -75,7 +75,7 @@ directories created by tasks during the build using functions in `boot.core`.
 > about how the files created in these directories should be treated, without
 > explicit communication or configuration.
 
-## File Set Lifecycle
+## Fileset Lifecycle
 
 Foop.
 
