@@ -19,4 +19,4 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
 **3. Run REPL as usual with `boot repl`.**
 
 
-> You can find more documentation in this commit [1a76579304e](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549)
+> You can find more documentation in commit [1a765793](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549)
