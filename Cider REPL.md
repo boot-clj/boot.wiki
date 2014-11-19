@@ -7,7 +7,7 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
 **1. Set REPL dependencies that are loaded lazily as the `repl` task is run:**
 ```clojure
 (swap! boot.repl/*default-dependencies*
-       concat '[[cider/cider-nrepl "0.7.0"]])
+       concat \'[[cider/cider-nrepl "0.7.0"]])
 ```
 
 **2. Set REPL middleware that's equally loaded lazily:**
