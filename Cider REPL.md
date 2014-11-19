@@ -1,39 +1,22 @@
-When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to use either Cider's handler or at least it's middleware so stack traces in Emacs are nicely formatted etc. Here's how to do it:
+When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to use either Cider's middlewares so stack traces in Emacs are nicely formatted etc. Here's how to do it:
 
-### Cider Handler (Recommended)
+You can either do it in your `~/.profiles.boot` or per project in `build.boot`. As developers might use different tools `~/.profiles.boot` is usually more sensible.
 
-Before trying this make sure you update boot using `boot -u`.
+**0. Make sure your version of boot is recent by running `boot -u`.**
 
+**1. Set REPL dependencies that are loaded lazily as the `repl` task is run:**
 ```clojure
-(deftask cider-repl
-  "Start a REPL using cider.nrepl/cider-nrepl-handler as handler."
-  []
-  (set-env! :dependencies #(conj % '[cider/cider-nrepl "0.8.0-SNAPSHOT"]))
-  (repl :handler 'cider.nrepl/cider-nrepl-handler))
+(swap! boot.repl/*default-dependencies*
+       concat '[[cider/cider-nrepl "0.7.0"]])
 ```
 
-To have this task available in all projects you can put the above into your `~/.profile.boot`.
-
-### Cider Middleware
-
-For the Cider middleware you need to add `cider/cider-nrepl`, `org.clojure/tools.nrepl` as dependencies.
-Usually `org.clojure/tools.nrepl` should be loaded with `cider/cider-nrepl` but that's not working for some reason.
-
+**2. Set REPL middleware that's equally loaded lazily:**
 ```clojure
-(set-env!
-  :dependencies '[[org.clojure/clojure       "1.6.0"      :scope "provided"]
-                  [boot/core                 "2.0.0-pre9" :scope "provided"]
-                  [cider/cider-nrepl         "0.7.0"]
-                  [org.clojure/tools.nrepl   "0.2.6"]])
+(swap! boot.repl/*default-middleware*
+       conj 'cider.nrepl/cider-middleware)
 ```
 
-Now you can require `cider.nrepl` and supply the needed middleware to the REPL task.
+**3. Run REPL as usual with `boot repl`.**
 
-```clojure
-(require '[cider.nrepl :refer [cider-middleware]])
 
-(deftask cider-repl
-   "Start a REPL with cider.nrepl/cider-middleware supplied as middleware."
-   []
-   (repl :middleware (map resolve cider-middleware)))
-```
+> You can find more documentation in this commit [1a76579304e](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549)
