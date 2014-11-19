@@ -6,10 +6,10 @@ Before trying this make sure you update boot using `boot -u`.
 
 ```clojure
 (deftask cider-repl
-   "Start a REPL using cider.nrepl/cider-nrepl-handler as handler."
-   []
-   (set-env! :dependencies #(conj % '[cider/cider-nrepl "0.8.0-SNAPSHOT"]))
-   (repl :handler 'cider.nrepl/cider-nrepl-handler))
+  "Start a REPL using cider.nrepl/cider-nrepl-handler as handler."
+  []
+  (set-env! :dependencies #(conj % '[cider/cider-nrepl "0.8.0-SNAPSHOT"]))
+  (repl :handler 'cider.nrepl/cider-nrepl-handler))
 ```
 
 To have this task available in all projects you can put the above into your `~/.profile.boot`.
