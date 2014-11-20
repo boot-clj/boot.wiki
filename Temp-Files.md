@@ -15,12 +15,6 @@ coordinating globally addressable places, boot does things differently.
 
 ## Fileset Model
 
-The boot build process can be imagined as a pipeline of tasks (or to be fancy
-you may imagine a stack of stateful transducers) processing a file set.
-
-> Tasks take the build environment and working file set as input and perform
-> some sort of transformation on the file set.
-
 In developing the model for boot's treatment of the side-effecting nature of
 build tasks, it's helpful to map out the types of tasks and files that comprise
 a typical build process.
@@ -41,20 +35,28 @@ tasks** and **packaging tasks**.
 
 ### Types of Files
 
-From a task's point of view there are really only two kinds of files in the
-file set: **input files** and **output files**.
+From a task's point of view files in the build set fulfill two principal roles:
+**input** and **output**.
 
-* **Input** – the subset of files that **MAY** be compiled or processed by
-  the task. These files are on the build class path, and this category
-  normally includes almost all of the files in the file set. **Build tasks**
-  consume these files.
+* **Input** – files that **MAY** be compiled or processed by the task. These
+  files are on the build class path, and this category normally includes almost
+  all of the files in the file set. **Build tasks** consume these files.
 
-* **Output** – the subset of files that **MUST** be emitted as final artifacts
-  of the build. These are files that will end up in JARs or other packaging,
-  emitted to the target directory, etc. **Packaging tasks** consume these.
+* **Output** – files that **MUST** be emitted as final artifacts of the build.
+  These are files that will end up in JARs or other packaging, emitted to the
+  target directory, etc. **Packaging tasks** consume these.
 
-> Note that these categories represent orthogonal concerns and there is usually
+> Note that these roles represent orthogonal concerns and there is usually
 > overlap between them.
+
+Given these two main roles we can divide the build fileset into four components:
+
+| type     | input | output |
+|----------|:-----:|:------:|
+| resource | ✓     | ✓      |
+| source   | ✓     | ✗      |
+| asset    | ✗     | ✓      |
+| cache    | ✗     | ✗      |
 
 ## Fileset Lifecycle
 
