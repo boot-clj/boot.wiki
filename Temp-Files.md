@@ -40,11 +40,9 @@ From a task's point of view files in the build set fulfill two principal roles:
   * may be compiled or processed
   * on the build class path
   * consumed by build tasks
-  * eg. Clojure source files, HAML files, etc.
 * **Output**
   * may be incorporated into final artifacts
   * consumed by packaging tasks
-  * eg. HTML files, Java class files, JAR files, etc.
 
 > Note that these roles represent orthogonal concerns and there is usually
 > overlap between them.
