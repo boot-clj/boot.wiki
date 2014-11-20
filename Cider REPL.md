@@ -10,7 +10,7 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
            concat '[[cider/cider-nrepl "0.7.0"]])
 
 **NOTE:** Make sure to have an `'` (apostrophe) before that top-level vector.
-(If it's not shown here that means Githubs syntax highlighting is still broken.)
+(If it's not shown here that means Github's syntax highlighting is still broken.)
 
 **2. Set REPL middleware that's equally loaded lazily:**
 
