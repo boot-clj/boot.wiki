@@ -1,8 +1,8 @@
 
 Build workflows necessarily involve the filesystem because it's not practical
 to send file contents around in memory as function arguments, and because we
-want to be able to incorporate existing JVM tooling that generally operates on
-things in the class path and not in-memory data structures.
+want to be able to leverage existing JVM tooling that generally operates on
+things in the class path and not on in-memory data structures.
 
 Complex `project.clj` files typically name numerous places on disk where
 plugins should either emit or expect files for various purposes. Unfortunately,
@@ -16,7 +16,7 @@ coordinating globally addressable places, boot does things differently.
 ## Fileset Model
 
 The boot build process can be imagined as a pipeline of tasks (or to be fancy
-you may imagine a stack of stateful transducers processing a file set).
+you may imagine a stack of stateful transducers) processing a file set.
 
 > Tasks take the build environment and working file set as input and perform
 > some sort of transformation on the file set.
@@ -27,12 +27,15 @@ a typical build process.
 
 ### Types of Tasks
 
-Boot build processes usually consist of two main types of tasks: **build tasks**
-and **packaging tasks**.
+Boot build processes usually consist of two main types of tasks: **build
+tasks** and **packaging tasks**.
 
-* **Build** – tasks that compile things, emit code, etc.
+* **Build** – tasks that compile things, emit code, etc. These tasks deal with
+  what the user would consider to be intermediate or source files.
 
-* **Package** – tasks that create JAR files, executables, etc.
+* **Package** – tasks that create JAR files, executables, etc. These tasks take
+  intermediate files as input and produce what the user would consider to be
+  final artifacts.
 
 > Note that tasks may perform activities of one or both types.
 
@@ -50,33 +53,13 @@ file set: **input files** and **output files**.
   of the build. These are files that will end up in JARs or other packaging,
   emitted to the target directory, etc. **Packaging tasks** consume these.
 
-> Note that these subsets are not normally disjoint; they represent orthogonal
-> concerns and usually overlap.
-
-### Types of Directories
-
-The types of files in the file set are determined by the type of directory they
-are in. Boot provides a means by which directories of the various types can be
-obtained. Since there are two types and the types are not disjoint we have
-four types of directories: **source**, **resource**, **asset**, and **cache**.
-
-These directories can be specified by the user in their `build.boot` file by
-setting the appropriate key with `set-env!`, or they can be anonymous temp
-directories created by tasks during the build using functions in `boot.core`.
-
-|  type    | build.boot        | anonymous       | input | output |
-|----------|-------------------|-----------------|:-----:|:------:|
-| resource | `:resource-paths` | `resource-dir!` | ✓     | ✓      |
-| source   | `:source-paths`   | `source-dir!`   | ✓     | ✗      |
-| asset    | `:asset-paths`    | `asset-dir!`    | ✗     | ✓      |
-| cache    |                   | `cache-dir!`    | ✗     | ✗      |
-
-> By creating directories of the desired types, tasks inform the build process
-> about how the files created in these directories should be treated, without
-> explicit communication or configuration.
+> Note that these categories represent orthogonal concerns and there is usually
+> overlap between them.
 
 ## Fileset Lifecycle
 
 Foop.
 
-![file set lifecycle](https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE)
+![][fileset diagram]
+
+[fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
