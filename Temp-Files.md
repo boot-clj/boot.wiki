@@ -21,42 +21,42 @@ a typical build process.
 
 ### Types of Tasks
 
-Boot build processes usually consist of two main types of tasks: **build
-tasks** and **packaging tasks**.
+Boot build processes usually consist of two main types of tasks:
 
-* **Build** – tasks that compile things, emit code, etc. These tasks deal with
-  what the user would consider to be intermediate or source files.
-
-* **Package** – tasks that create JAR files, executables, etc. These tasks take
-  intermediate files as input and produce what the user would consider to be
-  final artifacts.
+* **Build**
+  * compile things, emit code, etc.
+  * consume and produce intermediate or source files
+* **Package**
+  * create JAR files, executables, etc.
+  * consume intermediate files to produce final artifacts.
 
 > Note that tasks may perform activities of one or both types.
 
 ### Types of Files
 
 From a task's point of view files in the build set fulfill two principal roles:
-**input** and **output**.
 
-* **Input** – files that **MAY** be compiled or processed by the task. These
-  files are on the build class path, and this category normally includes almost
-  all of the files in the file set. **Build tasks** consume these files.
-
-* **Output** – files that **MUST** be emitted as final artifacts of the build.
-  These are files that will end up in JARs or other packaging, emitted to the
-  target directory, etc. **Packaging tasks** consume these.
+* **Input**
+  * may be compiled or processed
+  * on the build class path
+  * consumed by build tasks
+  * eg. Clojure source files, HAML files, etc.
+* **Output**
+  * may be incorporated into final artifacts
+  * consumed by packaging tasks
+  * eg. HTML files, Java class files, JAR files, etc.
 
 > Note that these roles represent orthogonal concerns and there is usually
 > overlap between them.
 
 Given these two main roles we can divide the build fileset into four components:
 
-| type     | input | output |
-|----------|:-----:|:------:|
-| resource | ✓     | ✓      |
-| source   | ✓     | ✗      |
-| asset    | ✗     | ✓      |
-| cache    | ✗     | ✗      |
+ type     | input | output | example
+----------|:-----:|:------:|:---------
+ resource | ✓     | ✓      | HTML files, Clojure source (when not AOT)
+ source   | ✓     | ✗      | Java source, Clojure source (when AOT)
+ asset    | ✗     | ✓      | ??
+ cache    | ✗     | ✗      | Various files needed during build
 
 ## Fileset Lifecycle
 
