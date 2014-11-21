@@ -67,7 +67,7 @@ asset, source, or resource component.
 > tasks express their intent when creating files by adding these files to one
 > of the four components listed above.
 
-## Temporary Directories
+## Fileset Lifecycle
 
 Foop.
 
