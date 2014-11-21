@@ -13,7 +13,7 @@ brittle.
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
 
-## Fileset Nomenclature
+## Definitions
 
 In developing the model for boot's treatment of the side-effecting nature of
 build tasks, it's helpful to map out the types of tasks and files that comprise
