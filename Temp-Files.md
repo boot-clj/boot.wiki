@@ -60,10 +60,10 @@ corresponding to the four permutations of input and/or output roles:
 
  type         | input? | output? | example
 --------------|:------:|:-------:|:---------
- **resource** | ✓     | ✓      | HTML files, Clojure source (without AOT)
- **source**   | ✓     | ✗      | Java source, Clojure source (with AOT)
- **asset**    | ✗     | ✓      | ??
- **cache**    | ✗     | ✗      | Various files needed during build
+ **resource** | ✓      | ✓       | HTML files, Clojure source (without AOT)
+ **source**   | ✓      | ✗       | Java source, Clojure source (with AOT)
+ **asset**    | ✗      | ✓       | ??
+ **cache**    | ✗      | ✗       | Various files needed during build
 
 The relationship between roles and components is one of consumer and producer.
 
