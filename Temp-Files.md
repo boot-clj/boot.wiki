@@ -52,7 +52,10 @@ them:
 > Note that these roles represent orthogonal concerns. A given file may belong
 > to either or both roles.
 
-Given these two main roles we can divide the build fileset into four components:
+### Fileset Components
+
+Given that files relevant to the build process can be characterized by the two
+main roles listed above, we can divide the build fileset into four components:
 
  type         | input? | output? | example
 --------------|:------:|:-------:|:---------
