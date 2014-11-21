@@ -49,12 +49,23 @@ From a task's point of view files in the build set fulfill two principal roles:
 
 Given these two main roles we can divide the build fileset into four components:
 
- type     | input | output | example
-----------|:-----:|:------:|:---------
- resource | ✓     | ✓      | HTML files, Clojure source (when not AOT)
- source   | ✓     | ✗      | Java source, Clojure source (when AOT)
- asset    | ✗     | ✓      | ??
- cache    | ✗     | ✗      | Various files needed during build
+ type         | input? | output? | example
+--------------|:------:|:-------:|:---------
+ **resource** | ✓     | ✓      | HTML files, Clojure source (when not AOT)
+ **source**   | ✓     | ✗      | Java source, Clojure source (when AOT)
+ **asset**    | ✗     | ✓      | ??
+ **cache**    | ✗     | ✗      | Various files needed during build
+
+The relationship between the roles and the components is one of consumer and
+producer. When a task consumes files from the fileset it is interested in
+obtaining a set of files with the input or output role(s). On the other hand,
+when a task creates files it assigns these roles by adding them to the cache,
+asset, source, or resource component.
+
+> The input/output roles of a file indicate the _intent_ of the entity that
+> created the file. This entity could be the user or another task. Users and
+> tasks express their intent when creating files by adding these files to one
+> of the four components listed above.
 
 ## Fileset Lifecycle
 
