@@ -70,7 +70,8 @@ The relationship between roles and components is one of consumer and producer.
 * **Consumers** – query the fileset for files of a given role, depending on
   the type of task.
 * **Producers** – add files to the given component of the fileset to express
-  their intent with respect to how tasks will use them.
+  their intent with respect to how subsequent tasks in the pipeline will use
+  them.
 
 Tasks are normally both consumer and producer. They consume files from the
 fileset, create artifacts of their own, and add them to the fileset. The files
