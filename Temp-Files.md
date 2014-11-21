@@ -72,10 +72,11 @@ The relationship between roles and components is one of consumer and producer.
 * **Producers** – add files to the given component of the fileset to express
   their intent with respect to how tasks will use them.
 
-> The input/output roles of a file indicate the _intent_ of the entity that
-> created the file. This entity could be the user or another task. Users and
-> tasks express their intent when creating files by adding these files to one
-> of the four components listed above.
+Tasks are normally both consumer and producer. They consume files from the
+fileset, create artifacts of their own, and add them to the fileset. The files
+they add may be consumed by subsequent tasks in the build pipeline, they may
+be emitted to the target directory by boot at the end of the build cycle, or
+they may just sit in a directory until the next cycle.
 
 ## Fileset Lifecycle
 
