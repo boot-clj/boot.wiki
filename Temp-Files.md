@@ -67,10 +67,5 @@ asset, source, or resource component.
 > tasks express their intent when creating files by adding these files to one
 > of the four components listed above.
 
-## Fileset Lifecycle
-
-Foop.
-
-![][fileset diagram]
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
