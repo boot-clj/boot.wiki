@@ -76,7 +76,7 @@ Tasks are normally both consumer and producer. They consume files from the
 fileset, create artifacts of their own, and add them to the fileset. The files
 they add may be consumed by subsequent tasks in the build pipeline, they may
 be emitted to the target directory by boot at the end of the build cycle, or
-they may just sit in a directory until the next cycle. It all depends on the
+they may just sit in the fileset until the next cycle. It all depends on the
 types of tasks in the pipeline and the roles of the files in the fileset.
 
 ## Fileset Lifecycle
