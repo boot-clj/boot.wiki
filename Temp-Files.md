@@ -34,7 +34,8 @@ Boot build processes usually consist of two main types of tasks:
 
 ### Types of Files
 
-From a task's point of view files in the build set fulfill two principal roles:
+From a task's point of view files in the build set fulfill two principal roles,
+these roles expressing the creator of the file's intent:
 
 * **Input**
   * may be compiled or processed
