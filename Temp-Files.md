@@ -59,7 +59,7 @@ main roles listed above, we can divide the build fileset into four components:
 
  type         | input? | output? | example
 --------------|:------:|:-------:|:---------
- **resource** | ✓     | ✓      | HTML files, Clojure source (when not AOT)
+ **resource** | ✓     | ✓      | HTML files, Clojure source (without AOT)
  **source**   | ✓     | ✗      | Java source, Clojure source (when AOT)
  **asset**    | ✗     | ✓      | ??
  **cache**    | ✗     | ✗      | Various files needed during build
