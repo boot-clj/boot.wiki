@@ -40,9 +40,11 @@ From a task's point of view files in the build set fulfill two principal roles:
   * may be compiled or processed
   * on the build class path
   * consumed by build tasks
+  * created by build tasks
 * **Output**
   * may be incorporated into final artifacts
   * consumed by packaging tasks
+  * created by build or packaging tasks
 
 > Note that these roles represent orthogonal concerns and there is usually
 > overlap between them.
