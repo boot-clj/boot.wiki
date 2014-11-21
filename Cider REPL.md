@@ -1,6 +1,6 @@
 When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to use either Cider's middlewares so stack traces in Emacs are nicely formatted etc. Here's how to do it:
 
-> You can add the things below to your `~/.profiles.boot` or per project in `build.boot`. As developers might use different tools `~/.profiles.boot` is usually more sensible.
+> You can add the things below to your `~/.profile.boot` or per project in `build.boot`. As developers might use different tools `~/.profile.boot` is usually more sensible.
 
 **0. Make sure your version of boot is recent by running `boot -u`.**
 
