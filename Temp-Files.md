@@ -66,10 +66,11 @@ corresponding to the four permutations of input and/or output roles:
  **cache**    | ✗     | ✗      | Various files needed during build
 
 The relationship between roles and components is one of consumer and producer.
-When a task consumes files from the fileset it is interested in obtaining a
-set of files with the input or output role(s). On the other hand, when a task
-creates files it assigns these roles by adding them to the cache, asset, source,
-or resource component.
+
+* **Consumers** – query the fileset for files of a given role, depending on
+  the type of task.
+* **Producers** – add files to the given component of the fileset to express
+  their intent with respect to how tasks will use them.
 
 > The input/output roles of a file indicate the _intent_ of the entity that
 > created the file. This entity could be the user or another task. Users and
