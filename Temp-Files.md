@@ -56,11 +56,11 @@ Given these two main roles we can divide the build fileset into four components:
  **asset**    | ✗     | ✓      | ??
  **cache**    | ✗     | ✗      | Various files needed during build
 
-The relationship between the roles and the components is one of consumer and
-producer. When a task consumes files from the fileset it is interested in
-obtaining a set of files with the input or output role(s). On the other hand,
-when a task creates files it assigns these roles by adding them to the cache,
-asset, source, or resource component.
+The relationship between roles and components is one of consumer and producer.
+When a task consumes files from the fileset it is interested in obtaining a
+set of files with the input or output role(s). On the other hand, when a task
+creates files it assigns these roles by adding them to the cache, asset, source,
+or resource component.
 
 > The input/output roles of a file indicate the _intent_ of the entity that
 > created the file. This entity could be the user or another task. Users and
