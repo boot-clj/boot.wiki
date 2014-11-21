@@ -49,8 +49,8 @@ them:
   * consumed by packaging tasks
   * created by build or packaging tasks
 
-> Note that these roles represent orthogonal concerns and there is usually
-> overlap between them.
+> Note that these roles represent orthogonal concerns. A given file may belong
+> to either or both roles.
 
 Given these two main roles we can divide the build fileset into four components:
 
