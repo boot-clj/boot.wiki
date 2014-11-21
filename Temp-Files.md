@@ -55,7 +55,8 @@ them:
 ### Fileset Components
 
 Given that files relevant to the build process can be characterized by the two
-main roles listed above, we can divide the build fileset into four components:
+main roles listed above, we can divide the build fileset into four components,
+corresponding to the four permutations of input and/or output roles:
 
  type         | input? | output? | example
 --------------|:------:|:-------:|:---------
