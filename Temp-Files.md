@@ -43,6 +43,7 @@ them:
   * on the build class path
   * consumed by build tasks
   * created by build tasks
+
 * **Output**
   * may be incorporated into final artifacts
   * consumed by packaging tasks
