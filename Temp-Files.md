@@ -45,6 +45,7 @@ them:
   * created by build tasks
 * **Output**
   * may be incorporated into final artifacts
+  * emitted by boot to the target directory
   * consumed by packaging tasks
   * created by build or packaging tasks
 
