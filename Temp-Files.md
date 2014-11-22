@@ -73,14 +73,10 @@ The relationship between roles and components is one of consumer and producer.
   their intent with respect to how subsequent tasks in the pipeline will use
   them.
 
-Tasks are normally both consumer and producer. They consume files from the
-fileset, create artifacts of their own, and add them to the fileset. The files
-they add may be consumed by subsequent tasks in the build pipeline, they may
-be emitted to the target directory by boot at the end of the build cycle, or
-they may just sit in the fileset until the next cycle. It all depends on the
-types of tasks in the pipeline and the roles of the files in the fileset.
+> Tasks are normally both consumer and producer. They consume files from the
+> fileset, create artifacts of their own, and add them to the fileset.
 
-## Fileset Lifecycle
+## The `TmpFileSet` Object
 
 Foop.
 
