@@ -76,6 +76,10 @@ The relationship between roles and components is one of consumer and producer.
 > Tasks are normally both consumer and producer. They consume files from the
 > fileset, create artifacts of their own, and add them to the fileset.
 
+### Temp Directories
+
+Boot provides managed temporary directories for tasks to create files in.
+
 ## The Fileset Object
 
 Boot provides a reference type, `TmpFileSet`, that coordinates interaction
@@ -86,5 +90,7 @@ with the filesystem. The fileset object is:
   time.
 * **Transactional** – the filesystem can be synced to the fileset at any time.
 
+Task handlers take an immutable fileset object as their argument. They then
+perform some possibly side-effecting work,
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
