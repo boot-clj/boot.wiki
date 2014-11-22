@@ -79,6 +79,9 @@ The relationship between roles and components is one of consumer and producer.
 ## The Fileset Object
 
 Boot provides a reference type, `TmpFileSet`, that coordinates interaction
-with the filesystem.
+with the filesystem. The fileset object has the following characteristics:
+
+* **Immutability** – operations on the fileset object return a new, immutable
+  value.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
