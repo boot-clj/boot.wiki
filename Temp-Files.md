@@ -100,6 +100,7 @@ with the filesystem. The fileset object is:
 * **Transactional** – the filesystem can be synced to the fileset at any time.
 
 Task handlers are passed an immutable fileset object as their argument. They
+query the fileset to obtain a set of files on which they will operate. They
 perform some possibly side-effecting work, perhaps creating files in temp
 directories they own. Then, when their work is complete they add the contents
 of temp directories to the fileset object (obtaining a new immutable fileset),
