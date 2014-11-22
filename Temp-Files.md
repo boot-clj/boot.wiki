@@ -94,7 +94,7 @@ build process they must be added to the _fileset object_, described below.
 Boot provides a reference type, `TmpFileSet`, that coordinates interaction
 with the filesystem. The fileset object is:
 
-* **Immutable** – operations on the fileset return new, immutable values.
+* **Immutable** – operations on the fileset return new values.
 * **Snapshot** – the fileset models the state of the filesystem at a point in
   time.
 * **Transactional** – the filesystem can be synced to the fileset at any time.
