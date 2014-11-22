@@ -82,5 +82,7 @@ Boot provides a reference type, `TmpFileSet`, that coordinates interaction
 with the filesystem. The fileset object has the following characteristics:
 
 * **Immutable** – operations on the fileset return new, immutable values.
+* **Snapshot** – the fileset represents the state of the filesystem at a point
+  in time.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
