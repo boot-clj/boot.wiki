@@ -78,7 +78,10 @@ The relationship between roles and components is one of consumer and producer.
 
 ### Temp Directories
 
-Boot provides managed temporary directories for tasks to create files in.
+An important principle of the boot build process is that tasks do not refer to
+named places in the filesystem. Boot provides managed temporary directories for
+tasks to create files in. These temp directories are anonymous and scoped to
+the task.
 
 ## The Fileset Object
 
