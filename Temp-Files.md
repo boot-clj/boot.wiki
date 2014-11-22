@@ -103,11 +103,9 @@ The fileset lifecycle goes something like this:
 
 1. **Receive** – handler is passed an immutable fileset as its argument.
 2. **Query** – handler obtains a set of files to process from the fileset.
-3. They perform some possibly side-effecting work, perhaps creating files in
-   temp directories they own.
-4. Then, when their work is complete they add the contents of temp directories
-   to the fileset object (obtaining a new immutable fileset),
-5. sync the filesystem to the fileset,
-6. and call the next task handler with the new fileset passed as its argument.
+3. **Work** – handler performs some operation, creating files in temp dirs.
+4. **Add** – add temp files to fileset, obtaining a new immutable value.
+5. **Sync** – sync the underlying filesystem dirs to the fileset.
+6. **Next** – call the next handler, passing it the new immutable fileset.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
