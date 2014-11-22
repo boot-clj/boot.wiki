@@ -80,8 +80,12 @@ The relationship between roles and components is one of consumer and producer.
 
 An important principle of the boot build process is that tasks do not refer
 to named places in the filesystem. Instead, tasks only create files in managed
-temp directories provided by boot. These temp directories are anonymous and
-scoped to the task. In order to communicate these files to the rest of the
+temp directories provided by boot. These temp directories are:
+
+* **Anonymous** – tasks do not specify the location of the temp dir.
+* **Scoped** – tasks do not pass references to temp dirs to other tasks.
+
+In order to communicate files in these temp directories to the rest of the
 build process they must be added to the _fileset object_, described below.
 
 ## The Fileset Object
