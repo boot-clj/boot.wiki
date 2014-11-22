@@ -79,7 +79,7 @@ The relationship between roles and components is one of consumer and producer.
 ### Temp Directories
 
 An important principle of the boot build process is that tasks do not refer
-to named places in the filesystem. Instead, tasks only create files in managed
+to named places in the filesystem. Tasks may only create files in managed
 temp directories provided by boot. These temp directories are:
 
 * **Anonymous** – tasks do not specify the location of the temp dir.
