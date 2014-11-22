@@ -99,12 +99,15 @@ with the filesystem. The fileset object is:
   time.
 * **Transactional** – the filesystem can be synced to the fileset at any time.
 
-Task handlers are passed an immutable fileset object as their argument. They
-query the fileset to obtain a set of files on which they will operate. They
-perform some possibly side-effecting work, perhaps creating files in temp
-directories they own. Then, when their work is complete they add the contents
-of temp directories to the fileset object (obtaining a new immutable fileset),
-sync the filesystem to it, and call the next task handler with the new fileset
-passed to it as its argument.
+The fileset lifecycle goes something like this:
+
+1. Task handlers are passed an immutable fileset object as their argument.
+2. They query the fileset to obtain a set of files on which they will operate.
+3. They perform some possibly side-effecting work, perhaps creating files in
+   temp directories they own.
+4. Then, when their work is complete they add the contents of temp directories
+   to the fileset object (obtaining a new immutable fileset),
+5. sync the filesystem to the fileset,
+6. and call the next task handler with the new fileset passed as its argument.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
