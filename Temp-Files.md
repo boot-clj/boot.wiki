@@ -76,7 +76,7 @@ The relationship between roles and components is one of consumer and producer.
 > Tasks are normally both consumer and producer. They consume files from the
 > fileset, create artifacts of their own, and add them to the fileset.
 
-## The `TmpFileSet` Object
+## The Fileset Object
 
 Foop.
 
