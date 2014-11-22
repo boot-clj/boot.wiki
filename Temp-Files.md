@@ -101,7 +101,7 @@ with the filesystem. The fileset object is:
 
 The fileset lifecycle goes something like this:
 
-1. Task handlers are passed an immutable fileset object as their argument.
+1. **Receive** – handler is passed an immutable fileset as its argument.
 2. They query the fileset to obtain a set of files on which they will operate.
 3. They perform some possibly side-effecting work, perhaps creating files in
    temp directories they own.
