@@ -84,7 +84,7 @@ with the filesystem. The fileset object is:
 * **Immutable** – operations on the fileset return new, immutable values.
 * **Snapshot** – the fileset models the state of the filesystem at a point in
   time.
-* **Transactional** – the filesystem can be synced with the fileset at any time.
+* **Transactional** – the filesystem can be synced to the fileset at any time.
 
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
