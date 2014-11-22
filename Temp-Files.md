@@ -84,6 +84,7 @@ temp directories provided by boot. These temp directories are:
 
 * **Anonymous** – tasks do not specify the location of the temp dir.
 * **Scoped** – tasks do not pass references to temp dirs to other tasks.
+* **Managed** – temp dirs are cleaned up by boot as necessary
 
 In order to communicate files in these temp directories to the rest of the
 build process they must be added to the _fileset object_, described below.
