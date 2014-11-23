@@ -143,6 +143,10 @@ These files are read-only; they're not directly writable by tasks.
   <dt><samp>(input-files fs)</samp></dt>
   <dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
       <code>fs</code> with the input role.</dd>
+
+  <dt><samp>(output-files fs)</samp></dt>
+  <dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
+      <code>fs</code> with the output role.</dd>
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
