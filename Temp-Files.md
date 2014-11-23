@@ -113,10 +113,8 @@ The fileset lifecycle goes something like this:
 The functions that make up the temp dirs API are all in the `boot.core`
 namespace.
 
-### Temp Directories
-
-The only place where tasks are allowed to create or modify files is in temp
-directories provided by boot.
+> The only place where tasks are allowed to create or modify files is in temp
+> directories provided by boot.
 
 <dl>
   <dt><samp>(temp-dir!)</samp></dt>
