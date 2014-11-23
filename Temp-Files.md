@@ -123,10 +123,8 @@ directories provided by boot.
   <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
 </dl>
 
-### Temp Files
-
-The fileset contains `TmpFile` objects representing files in the filesystem.
-These files are read-only; they're not directly writable by tasks.
+> The fileset contains `TmpFile` objects representing files in the filesystem.
+> These files are read-only; they're not directly writable by tasks.
 
 <dl>
   <dt><samp>(tmppath f)</samp></dt>
