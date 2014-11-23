@@ -89,7 +89,7 @@ temp directories provided by boot. These temp directories are:
 In order to communicate files in these temp directories to the rest of the
 build process they must be added to the _fileset object_, described below.
 
-## The Fileset Object
+## Fileset Object
 
 Boot provides a reference type, `TmpFileSet`, that coordinates interaction
 with the filesystem. The fileset object is:
@@ -107,5 +107,15 @@ The fileset lifecycle goes something like this:
 4. **Add** – add temp files to fileset, obtaining a new immutable value.
 5. **Commit** – sync the underlying filesystem dirs to the fileset.
 6. **Next** – call the next handler, passing it the new immutable fileset.
+
+## Temp Directory API
+
+The functions that make up the temp dirs API are all in the `boot.core`
+namespace:
+
+<dl>
+<dt><code>(sadf qwer xvxv)</code></dt>
+<dd>omfg it's a thing</dd>
+</dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
