@@ -141,16 +141,21 @@ These files are read-only; they're not directly writable by tasks.
 
 <dl>
   <dt><samp>(input-files fs)</samp></dt>
-  <dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
-      <code>fs</code> with the input role.</dd>
+  <dd>
+    Returns a set of <code>TmpFile</code> objects corresponding to files in
+    <code>fs</code> with the input role.
+  </dd>
 
   <dt><samp>(output-files fs)</samp></dt>
-  <dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
-      <code>fs</code> with the output role.</dd>
+  <dd>
+    Returns a set of <code>TmpFile</code> objects corresponding to files in
+    <code>fs</code> with the output role.
+  </dd>
 
   <dt><samp>(add-resource! fs ^File dir)</samp></dt>
   <dd>
-    Adds the contents of the <code>dir</code> directory
+    Adds the contents of the <code>dir</code> directory to <code>fs</code> and
+    assigns roles as defined for the resource component above.
   </dd>
 </dl>
 
