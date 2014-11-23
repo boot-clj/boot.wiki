@@ -108,7 +108,7 @@ The fileset lifecycle goes something like this:
 5. **Commit** – sync the underlying filesystem dirs to the fileset.
 6. **Next** – call the next handler, passing it the new immutable fileset.
 
-## Temp Directory API
+## Fileset & Temp Dirs API
 
 The functions that make up the temp dirs API are all in the `boot.core`
 namespace.
@@ -123,8 +123,9 @@ namespace.
 #### Querying a Fileset
 
 <dl>
-<dt><samp>(ls fileset)</samp></dt>
-<dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
+<dt><samp>(input-files fileset)</samp></dt>
+<dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
+    the fileset with the input role.</dd>
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
