@@ -116,16 +116,17 @@ namespace.
 #### Creating Temp Dirs
 
 <dl>
-<dt><samp>(temp-dir!)</samp></dt>
-<dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
+  <dt><samp>(temp-dir!)</samp></dt>
+  <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.
+      Tasks may create or modify files in these directories only.</dd>
 </dl>
 
 #### Querying a Fileset
 
 <dl>
-<dt><samp>(input-files fileset)</samp></dt>
-<dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
-    the fileset with the input role.</dd>
+  <dt><samp>(input-files fileset)</samp></dt>
+  <dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
+      the fileset with the input role.</dd>
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
