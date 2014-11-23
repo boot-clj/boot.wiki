@@ -184,6 +184,12 @@ These files are read-only; they're not directly writable by tasks.
     Replaces the contents of <code>dest-file</code> with the contents of
     <code>src-file</code>. Returns a new fileset object.
   </dd>
+
+  <dt><samp>(commit! fs)</samp></dt>
+  <dd>
+    Syncs the underlying managed directories with the immutable fileset object
+    <code>fs</code>. Returns the fileset object.
+  </dd>
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
