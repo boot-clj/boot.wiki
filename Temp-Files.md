@@ -111,16 +111,20 @@ The fileset lifecycle goes something like this:
 ## Temp Directory API
 
 The functions that make up the temp dirs API are all in the `boot.core`
-namespace:
+namespace.
+
+#### Creating Temp Dirs
 
 <dl>
-
 <dt><samp>(temp-dir!)</samp></dt>
 <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
+</dl>
 
+#### Querying a Fileset
+
+<dl>
 <dt><samp>(ls fileset)</samp></dt>
 <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
-
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
