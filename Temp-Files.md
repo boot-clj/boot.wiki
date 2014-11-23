@@ -113,7 +113,7 @@ The fileset lifecycle goes something like this:
 The functions that make up the temp dirs API are all in the `boot.core`
 namespace.
 
-#### Creating Temp Dirs
+#### Temp Directories
 
 The only place where tasks are allowed to create or modify files is in temp
 directories provided by boot.
@@ -123,7 +123,20 @@ directories provided by boot.
   <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
 </dl>
 
-#### Querying a Fileset
+#### Temp Files
+
+The fileset contains `TmpFile` objects representing files in the filesystem.
+These files are not directly writable by tasks.
+
+<dl>
+  <dt><samp>(tmppath f)</samp></dt>
+  <dd>Returns the path of the f relative to its containing temp dir.</dd>
+
+  <dt><samp>(tmpfile f)</samp></dt>
+  <dd>Returns a `java.io.File` object corresponding to the temp file f.</dd>
+</dl>
+
+#### Fileset
 
 <dl>
   <dt><samp>(input-files fileset)</samp></dt>
