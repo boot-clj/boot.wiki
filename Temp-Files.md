@@ -155,7 +155,8 @@ These files are read-only; they're not directly writable by tasks.
   <dt><samp>(add-resource! fs ^File dir)</samp></dt>
   <dd>
     Adds the contents of the <code>dir</code> directory to <code>fs</code> and
-    assigns roles as defined for the resource component above.
+    assigns roles as defined for the resource component above. Paths of added
+    files are relative to <code>dir</code>.
   </dd>
 </dl>
 
