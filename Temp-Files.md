@@ -115,10 +115,12 @@ namespace.
 
 #### Creating Temp Dirs
 
+The only place where tasks are allowed to create or modify files is in temp
+directories provided by boot.
+
 <dl>
   <dt><samp>(temp-dir!)</samp></dt>
-  <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.
-      Tasks may create or modify files in these directories only.</dd>
+  <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
 </dl>
 
 #### Querying a Fileset
