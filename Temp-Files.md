@@ -113,16 +113,20 @@ The fileset lifecycle goes something like this:
 The functions that make up the temp dirs API are all in the `boot.core`
 namespace.
 
-> The only place where tasks are allowed to create or modify files is in temp
-> directories provided by boot.
+### Temp Directories
+
+The only place where tasks are allowed to create or modify files is in temp
+directories provided by boot.
 
 <dl>
   <dt><samp>(temp-dir!)</samp></dt>
   <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
 </dl>
 
-> The fileset contains `TmpFile` objects representing files in the filesystem.
-> These files are read-only; they're not directly writable by tasks.
+### Temp Files
+
+The fileset contains `TmpFile` objects representing files in the filesystem.
+These files are read-only; they're not directly writable by tasks.
 
 <dl>
   <dt><samp>(tmppath f)</samp></dt>
@@ -133,7 +137,9 @@ namespace.
       file <code>f</code>.</dd>
 </dl>
 
-### Fileset
+### Fileset Query
+
+Obtain temp files from the fileset by their roles.
 
 <dl>
   <dt><samp>(input-files fs)</samp></dt>
@@ -147,7 +153,13 @@ namespace.
     Returns a set of <code>TmpFile</code> objects corresponding to files in
     <code>fs</code> with the output role.
   </dd>
+</dl>
 
+### Manipulate Fileset
+
+Fileset operations return new immutable fileset objects.
+
+<dl>
   <dt><samp>(add-resource! fs ^File dir)</samp></dt>
   <dd>
     Adds the contents of the <code>dir</code> directory to <code>fs</code> and
@@ -180,7 +192,14 @@ namespace.
     Replaces the contents of <code>dest-tmpfile</code> with the contents of
     <code>src-file</code>. Returns a new fileset object.
   </dd>
+</dl>
 
+### Sync Fileset to Disk
+
+The fileset may be "synced" to the filesystem at any time. This rebuilds the
+underlying directories based on the state of the immutable fileset object.
+
+<dl>
   <dt><samp>(commit! fs)</samp></dt>
   <dd>
     Syncs the underlying managed directories with the immutable fileset object
