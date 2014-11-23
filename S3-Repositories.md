@@ -10,6 +10,6 @@ You can resolve dependencies in S3 repositories with a call to `set-env!` that i
           :dependencies ''[[acme/s3library "1.0.0"]])
 ```
 
-This loads `acme/s3library` from S3.
+This loads `acme/s3library` JAR from the S3 repository.
 
 > **Note:** The `:username` and `:passphrase` keys in the repository settings correspond to the AWS account access and secret keys, respectively.
