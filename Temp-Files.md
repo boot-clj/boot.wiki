@@ -158,6 +158,20 @@ These files are read-only; they're not directly writable by tasks.
     assigns roles as defined for the resource component above. Paths of added
     files are relative to <code>dir</code>.
   </dd>
+
+  <dt><samp>(add-source! fs ^File dir)</samp></dt>
+  <dd>
+    Adds the contents of the <code>dir</code> directory to <code>fs</code> and
+    assigns roles as defined for the source component above. Paths of added
+    files are relative to <code>dir</code>.
+  </dd>
+
+  <dt><samp>(add-asset! fs ^File dir)</samp></dt>
+  <dd>
+    Adds the contents of the <code>dir</code> directory to <code>fs</code> and
+    assigns roles as defined for the asset component above. Paths of added
+    files are relative to <code>dir</code>.
+  </dd>
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
