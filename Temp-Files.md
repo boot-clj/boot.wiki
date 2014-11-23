@@ -130,7 +130,7 @@ These files are not directly writable by tasks.
 
 <dl>
   <dt><samp>(tmppath f)</samp></dt>
-  <dd>Returns the path of <samp>f<samp> relative to its containing temp dir.</dd>
+  <dd>Returns the path of <samp>f</samp> relative to its containing temp dir.</dd>
 
   <dt><samp>(tmpfile f)</samp></dt>
   <dd>Returns a <code>java.io.File</code> object corresponding to the temp
