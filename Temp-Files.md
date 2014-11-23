@@ -133,7 +133,8 @@ These files are not directly writable by tasks.
   <dd>Returns the path of the f relative to its containing temp dir.</dd>
 
   <dt><samp>(tmpfile f)</samp></dt>
-  <dd>Returns a `java.io.File` object corresponding to the temp file f.</dd>
+  <dd>Returns a <code>java.io.File</code> object corresponding to the temp
+      file f.</dd>
 </dl>
 
 #### Fileset
