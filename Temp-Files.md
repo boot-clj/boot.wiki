@@ -147,6 +147,11 @@ These files are read-only; they're not directly writable by tasks.
   <dt><samp>(output-files fs)</samp></dt>
   <dd>Returns a set of <code>TmpFile</code> objects corresponding to files in
       <code>fs</code> with the output role.</dd>
+
+  <dt><samp>(add-resource! fs ^File dir)</samp></dt>
+  <dd>
+    Adds the contents of the <code>dir</code> directory
+  </dd>
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
