@@ -181,7 +181,7 @@ These files are read-only; they're not directly writable by tasks.
 
   <dt><samp>(cp! fs ^File src-file ^TmpFile dest-tmpfile)</samp></dt>
   <dd>
-    Replaces the contents of <code>dest-file</code> with the contents of
+    Replaces the contents of <code>dest-tmpfile</code> with the contents of
     <code>src-file</code>. Returns a new fileset object.
   </dd>
 
