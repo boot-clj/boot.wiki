@@ -114,7 +114,7 @@ The functions that make up the temp dirs API are all in the `boot.core`
 namespace:
 
 <dl>
-<dt><b><code>(temp-dir!)</code></b></dt>
+<dt><code>(temp-dir!)</code></dt>
 <dd>omfg it's a thing</dd>
 </dl>
 
