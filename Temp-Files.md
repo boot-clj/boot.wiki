@@ -1,4 +1,6 @@
 
+[fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeG1BYmJkVWdwdWM
+
 Build workflows necessarily involve the filesystem because it's not practical
 to send file contents around in memory as function arguments, and because we
 want to be able to leverage existing JVM tooling that generally operates on
@@ -309,5 +311,3 @@ underlying directories based on the state of the immutable fileset object.
     <code>fs</code>. Returns the fileset object.
   </dd>
 </dl>
-
-[fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeG1BYmJkVWdwdWM
