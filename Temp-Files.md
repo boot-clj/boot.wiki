@@ -261,34 +261,34 @@ Obtain temp files from the fileset by their roles.
 Fileset operations return new immutable fileset objects.
 
 <dl>
-  <dt><samp>(add-resource! fs ^File dir)</samp></dt>
+  <dt><samp>(add-resource fs ^File dir)</samp></dt>
   <dd>
     Adds the contents of the <code>dir</code> directory to <code>fs</code> and
     assigns roles as defined for the resource component above. Paths of added
     files are relative to <code>dir</code>. Returns a new fileset object.
   </dd>
 
-  <dt><samp>(add-source! fs ^File dir)</samp></dt>
+  <dt><samp>(add-source fs ^File dir)</samp></dt>
   <dd>
     Adds the contents of the <code>dir</code> directory to <code>fs</code> and
     assigns roles as defined for the source component above. Paths of added
     files are relative to <code>dir</code>. Returns a new fileset object.
   </dd>
 
-  <dt><samp>(add-asset! fs ^File dir)</samp></dt>
+  <dt><samp>(add-asset fs ^File dir)</samp></dt>
   <dd>
     Adds the contents of the <code>dir</code> directory to <code>fs</code> and
     assigns roles as defined for the asset component above. Paths of added
     files are relative to <code>dir</code>. Returns a new fileset object.
   </dd>
 
-  <dt><samp>(rm! fs tmpfiles)</samp></dt>
+  <dt><samp>(rm fs tmpfiles)</samp></dt>
   <dd>
     Removes the <code>TmpFile</code>s in <code>tmpfiles</code> from the fileset
     <code>fs</code>. Returns a new fileset object.
   </dd>
 
-  <dt><samp>(cp! fs ^File src-file ^TmpFile dest-tmpfile)</samp></dt>
+  <dt><samp>(cp fs ^File src-file ^TmpFile dest-tmpfile)</samp></dt>
   <dd>
     Replaces the contents of <code>dest-tmpfile</code> with the contents of
     <code>src-file</code>. Returns a new fileset object.
