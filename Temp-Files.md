@@ -37,16 +37,16 @@ where
   <dt><samp>F<sub>user</sub></samp></dt>
   <dd>User's project files (the <code>build.boot</code> file, sources, assets, etc).</dd>
 
-  <dt>J<sub>cp</sub></dt>
+  <dt><samp>J<sub>cp</sub></samp></dt>
   <dd>JARs on the classpath (the <em>immutable</em> classpath).</dd>
 
-  <dt>F<sub>cp</sub></dt>
+  <dt><samp>F<sub>cp</sub></samp></dt>
   <dd>Files in directories on the classpath (the <em>mutable</em> classpath).</dd>
 
-  <dt>F<sub>asset</sub></dt>
+  <dt><samp>F<sub>asset</sub></samp></dt>
   <dd>Files in directories not on the classpath that the program might need.</dd>
 
-  <dt>E</dt>
+  <dt><samp>E</samp></dt>
   <dd>The Clojure environment in memory.</dd>
 </dl>
 
