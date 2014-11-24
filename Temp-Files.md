@@ -31,7 +31,12 @@ This can be expressed in terms of input and output:
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
 </blockquote>
 
-where <em>F<sub>user</sub></em>
+where
+
+<dl>
+  <dt>F<sub>user</sub></dt>
+  <dd>User's project files (the <code>build.boot</code> file plus others).</dd>
+</dl>
 
 <blockquote>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
