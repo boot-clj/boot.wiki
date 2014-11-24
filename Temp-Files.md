@@ -308,8 +308,4 @@ underlying directories based on the state of the immutable fileset object.
   </dd>
 </dl>
 
-## Examples
-
-Here are some example tasks demonstrating various fileset usage patterns.
-
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeHE4M0dJUEJldUE
