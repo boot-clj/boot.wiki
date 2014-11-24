@@ -96,7 +96,7 @@ or, equivalently:
   <em>fileset</em> &rarr; <code>FILESET OPERATION</code> &rarr; <em>fileset’</em>
 </samp>
 
-Note that the operations on the filesystem value return new values.
+Note that the operations on fileset values return new values.
 
 > The underlying filesystem is not, of course, immutable. The fileset
 > protocol provides a `commit!` method to sync the filesystem with an
