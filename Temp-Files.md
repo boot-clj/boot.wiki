@@ -61,9 +61,13 @@ This process can be described as a transformation:
 
 <samp>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
-  &rarr; <code>PROCESS</code> &rarr;
+  &rarr; <code>TASK</code> &rarr;
   <em>J<sub>cp</sub></em> + <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em> + <em>E’</em>
 </samp>
+
+## The Boot Fileset
+
+Foop.
 
 ## Definitions
 
