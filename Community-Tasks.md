@@ -6,3 +6,4 @@
 * Sass Compiler Task For Boot 2 [mathias/boot-sassc](https://github.com/mathias/boot-sassc)
 * Garden Task [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden)
 * Elastic Beanstalk [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk)
+* Cljx task [Deraen/boot-cljx](https://github.com/Deraen/boot-cljx)

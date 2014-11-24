@@ -112,7 +112,7 @@ The fileset lifecycle goes something like this:
 
 ## Fileset & Temp Dirs API
 
-The functions that make up the temp dirs API are all in the `boot.core`
+The functions that make up the temp dirs API are all in the [boot.core](https://github.com/boot-clj/boot/blob/master/boot/core/src/boot/core.clj)
 namespace.
 
 #### Temp Directories
