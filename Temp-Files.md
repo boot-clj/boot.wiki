@@ -26,10 +26,10 @@ of bootstrapping that needs to be done:
 
 This can be expressed in terms of input and output:
 
-<code>
+<samp>
   <em>F<sub>user</sub></em> &rarr; <code>BOOTSTRAP</code> &rarr;
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
-</code>
+</samp>
 
 where
 
