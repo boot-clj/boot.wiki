@@ -78,10 +78,11 @@ systems.
 ### The Boot Fileset
 
 Boot provides a fileset record type to manage the parts of the process that
-involve interaction with the filesystem: an in-memory representation of the
-state of the files in <samp><em>F<sub>cp</sub></em></samp> and
-<samp><em>F<sub>asset</sub></em></samp> at a point in time. The file-related
-parts of the process above can be described as:
+involve interaction with the filesystem: an in-memory, immutable representation
+of the state of the files in <samp><em>F<sub>cp</sub></em></samp> and
+<samp><em>F<sub>asset</sub></em></samp> at a point in time.
+
+The file-related parts of the process above can be described as:
 
 <samp>
   <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em>
@@ -89,14 +90,13 @@ parts of the process above can be described as:
   <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em>
 </samp>
 
-The fileset object is immutable, so operations on the fileset return new values.
-The transformation above can be described as a sequence of
+or,
 
 <samp>
   <em>fileset</em> &rarr; <code>FILESET OPERATION</code> &rarr; <em>fileset’</em>
 </samp>
 
-transformations.
+Note that the operations on the filesystem value return new values.
 
 > The underlying filesystem is not, of course, immutable. The fileset
 > protocol provides a `commit!` method to sync the filesystem with an
