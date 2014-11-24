@@ -110,13 +110,11 @@ This abstraction provides the basis for a number of desirable characteristics:
 * **Filesets are values, not places**: they can be anonymous and scoped.
 * **Tasks can hold onto a value** and `commit!` at a later time.
 * **The flow of files is a sequence of values**, with occasional `commit!`s.
-* **The build environment is decoupled from the project**: the user's source
-  directories are not part of the build environment or on the classpath.
 
 These characteristics allow boot to exploit efficiencies such as the use of
 hard links, structural sharing, and copying without exposing implementation
 details to the rest of the program. This also facilitates fine-grained control
-over the classpath: impossible to accomplish without this layer of indirection.
+over the classpath.
 
 ## Definitions
 
