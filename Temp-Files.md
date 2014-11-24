@@ -45,6 +45,9 @@ where
 
   <dt>F<sub>asset</sub></dt>
   <dd>Files in directories not on the classpath that the program might need.</dd>
+
+  <dt>E</dt>
+  <dd>The Clojure environment in memory.</dd>
 </dl>
 
 <blockquote>
