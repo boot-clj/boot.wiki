@@ -99,6 +99,10 @@ transformations. The underlying filesystem is not, of course, immutable. The
 fileset protocol provides a `commit!` method to sync the filesystem with an
 in-memory filesystem object.
 
+### Fileset Benefits
+
+Foop.
+
 ## Definitions
 
 In developing the model for boot's treatment of the side-effecting nature of
