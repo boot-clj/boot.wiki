@@ -13,6 +13,11 @@ brittle.
 To aid in task composition, and to alleviate the difficulty inherent in
 coordinating globally addressable places, boot does things differently.
 
+## Overview
+
+Boot is more than just a build tool. **Boot is a framework for writing programs
+in Clojure to bootstrap other Clojure applications.**
+
 ## Definitions
 
 In developing the model for boot's treatment of the side-effecting nature of
