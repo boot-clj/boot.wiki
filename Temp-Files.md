@@ -67,13 +67,22 @@ This process can be described as a transformation:
 
 ### The Boot Fileset
 
-Boot provides a fileset reference type to manage the parts of the above
+Boot provides a fileset record type to manage the parts of the above
 transformation that relate to files:
 
 <samp>
   <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em>
   &rarr; <code>FILESET OPERATIONS</code> &rarr;
   <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em>
+</samp>
+
+The fileset object is immutable; pperations on the fileset return new values.
+The fileset object represents the state of the files in <samp><em>F<sub>cp</sub></em></samp>
+and <samp><em>F<sub>asset</sub></em></samp> at an instant in time. So, the 
+transformation above can be described as follows:
+
+<samp>
+  <em>fileset</em> &rarr; <code>FILESET-OPERATION</code> &rarr; <em>fileset’</em>
 </samp>
 
 
@@ -155,7 +164,7 @@ build process they must be added to the _fileset object_, described below.
 
 ## Fileset Object
 
-Boot provides a reference type, `TmpFileSet`, that coordinates interaction
+Boot provides a record type, `TmpFileSet`, that coordinates interaction
 with the filesystem. The fileset object is:
 
 * **Immutable** – operations on the fileset return new values.
