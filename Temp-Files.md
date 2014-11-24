@@ -50,6 +50,10 @@ where
   <dd>The Clojure environment in memory.</dd>
 </dl>
 
+Of course, the line between bootstrapping and computing proper isn't clearly
+delineated. Most of the time the bootstrapping process will be extended (via
+[[Tasks]]).
+
 <samp>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
   &rarr; <code>PROCESS</code> &rarr;
