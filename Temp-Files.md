@@ -19,6 +19,7 @@ Boot is more than just a build tool. **Boot is a framework for bootstrapping
 Clojure applications.** The process can be described in terms of process flow:
 
 <blockquote>
+  <em>F<sub>user</sub></em> &rarr; <code>BOOTSTRAP</code> &rarr;
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
   &rarr; <code>PROCESS</code> &rarr;
   <em>J<sub>cp</sub></em> + <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em> + <em>E’</em>
