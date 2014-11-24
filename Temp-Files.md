@@ -96,8 +96,9 @@ The transformation above can be described as a sequence of
 
 transformations.
 
-> The underlying filesystem is not, of course, immutable. The fileset protocol
-> provides a `commit!` method to sync the filesystem with an in-memory filesystem object.
+> The underlying filesystem is not, of course, immutable. The fileset
+> protocol provides a `commit!` method to sync the filesystem with an
+> in-memory filesystem object.
 
 ### Benefits
 
