@@ -16,7 +16,13 @@ coordinating globally addressable places, boot does things differently.
 ## Overview
 
 Boot is more than just a build tool. **Boot is a framework for bootstrapping
-Clojure applications.**
+Clojure applications.** The process can be described in terms of process flow:
+
+_build tools_
+
+<code>
+  C<sub>i</sub>
+</code>
 
 ## Definitions
 
