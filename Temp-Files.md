@@ -19,8 +19,7 @@ Boot is more than just a build tool. **Boot is a framework for bootstrapping
 Clojure applications.** Since Clojure programs run on the JVM there is a lot
 of bootstrapping that needs to be done:
 
-* **Dependencies** – fetch JARs from Maven repos, etc. (the "immutable"
-  classpath).
+* **Dependencies** – fetch JARs from Maven (the "immutable" classpath).
 * **Classpath files** – add directories to the classpath (the "mutable"
   classpath).
 
