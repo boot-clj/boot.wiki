@@ -113,7 +113,9 @@ This abstraction provides the basis for a number of desirable characteristics:
 
 These characteristics allow boot to exploit efficiencies such as the use of
 hard links, structural sharing, and copying without exposing implementation
-details to the rest of the program.
+details to the rest of the program. Additionally,
+
+* **The build environment is decoupled from the project source directories**
 
 ## Definitions
 
