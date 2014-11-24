@@ -15,8 +15,8 @@ coordinating globally addressable places, boot does things differently.
 
 ## Overview
 
-Boot is more than just a build tool. **Boot is a framework for writing programs
-in Clojure to bootstrap other Clojure applications.**
+Boot is more than just a build tool. **Boot is a framework for bootstrapping
+Clojure applications.**
 
 ## Definitions
 
