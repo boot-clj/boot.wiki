@@ -68,6 +68,11 @@ This process can be described as a transformation:
   <em>J<sub>cp</sub></em> + <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em> + <em>E’</em>
 </samp>
 
+In any case, the JARs on the classpath can not be modified and the environment
+is simply the result of evaluating Clojure expressions. Lisp already provides
+the abstractions we need there. Files, however, remain a sticking point in most
+systems.
+
 ### The Boot Fileset
 
 Boot provides a fileset record type to manage the parts of the above
