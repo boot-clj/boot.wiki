@@ -67,7 +67,13 @@ This process can be described as a transformation:
 
 ### The Boot Fileset
 
-Foop.
+Boot provides a fileset reference type to manage the transformation
+
+<samp>
+  <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> &rarr;
+  <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em>
+</samp>
+
 
 ## Definitions
 
