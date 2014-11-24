@@ -20,9 +20,9 @@ Clojure applications.** The process can be described in terms of process flow:
 
 _build tools_
 
-<code>
-  C<sub>i</sub>
-</code>
+<samp>
+  <em>C<sub>i</sub></em>
+</samp>
 
 ## Definitions
 
