@@ -80,7 +80,8 @@ systems.
 Boot provides a fileset record type to manage the parts of the process that
 involve interaction with the filesystem: an in-memory representation of the
 state of the files in <samp><em>F<sub>cp</sub></em></samp> and
-<samp><em>F<sub>asset</sub></em></samp> at a point in time.
+<samp><em>F<sub>asset</sub></em></samp> at a point in time. The file-related
+parts of the process above can be described as:
 
 <samp>
   <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em>
