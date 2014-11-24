@@ -36,6 +36,9 @@ where
 <dl>
   <dt>F<sub>user</sub></dt>
   <dd>User's project files (the <code>build.boot</code> file plus others).</dd>
+
+  <dt>J<sub>cp</sub></dt>
+  <dd>JARs on the classpath (the <em>immutable</em> classpath).</dd>
 </dl>
 
 <blockquote>
