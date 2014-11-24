@@ -34,7 +34,7 @@ This can be expressed in terms of input and output:
 where
 
 <dl>
-  <dt>F<sub>user</sub></dt>
+  <dt><samp>F<sub>user</sub></samp></dt>
   <dd>User's project files (the <code>build.boot</code> file, sources, assets, etc).</dd>
 
   <dt>J<sub>cp</sub></dt>
