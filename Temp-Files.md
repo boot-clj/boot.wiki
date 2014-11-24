@@ -76,9 +76,10 @@ transformation that relate to files:
   <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em>
 </samp>
 
-The fileset object is immutable; operations on the fileset return new values.
-The fileset object represents the state of the files in <samp><em>F<sub>cp</sub></em></samp>
-and <samp><em>F<sub>asset</sub></em></samp> at an instant in time. 
+The fileset object is an in-memory representation of the state of the files in
+<samp><em>F<sub>cp</sub></em></samp> and <samp><em>F<sub>asset</sub></em></samp>
+at an instant in time. The fileset object is immutable, so operations on the
+fileset return new values.
 
 The transformation above can be described as a sequence of
 
@@ -86,7 +87,9 @@ The transformation above can be described as a sequence of
   <em>fileset</em> &rarr; <code>FILESET OPERATION</code> &rarr; <em>fileset’</em>
 </samp>
 
-transformations.
+transformations. The underlying filesystem is not, of course, immutable. The
+fileset protocol provides a `commit!` method to sync the filesystem with an
+in-memory filesystem object.
 
 ## Definitions
 
