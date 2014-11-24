@@ -18,8 +18,6 @@ coordinating globally addressable places, boot does things differently.
 Boot is more than just a build tool. **Boot is a framework for bootstrapping
 Clojure applications.** The process can be described in terms of process flow:
 
-_build tools_
-
 <blockquote>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
   &rarr; <code>PROCESS</code> &rarr;
