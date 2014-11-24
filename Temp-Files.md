@@ -24,6 +24,8 @@ of bootstrapping that needs to be done:
   classpath).
 * **Environment** – prepare the Clojure environment to run the program.
 
+This can be expressed in terms of input and output:
+
 <blockquote>
   <em>F<sub>user</sub></em> &rarr; <code>BOOTSTRAP</code> &rarr;
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
