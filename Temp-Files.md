@@ -52,8 +52,10 @@ where
 
 Of course, the line between bootstrapping and computing proper isn't clearly
 delineated. Most of the time the bootstrapping process will be extended (via
-[[Tasks]]) to set things up for a specific application. In terms of input and
-output you have:
+[[Tasks]]) to set things up and launch a specific application or build specific
+artifacts.
+
+In terms of input and output you have:
 
 <samp>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
