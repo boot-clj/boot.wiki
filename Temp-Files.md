@@ -16,7 +16,13 @@ coordinating globally addressable places, boot does things differently.
 ## Overview
 
 Boot is more than just a build tool. **Boot is a framework for bootstrapping
-Clojure applications.** The process can be described in terms of process flow:
+Clojure applications.** Since Clojure programs run on the JVM there is a lot
+of bootstrapping that needs to be done:
+
+* **Dependencies** – fetch JARs from Maven repositories, etc. (the "immutable"
+  classpath).
+* **Classpath files** – add directories to the classpath (the "mutable"
+  classpath).
 
 <blockquote>
   <em>F<sub>user</sub></em> &rarr; <code>BOOTSTRAP</code> &rarr;
