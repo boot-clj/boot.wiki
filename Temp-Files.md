@@ -103,8 +103,8 @@ Note that the operations on fileset values return new values.
 
 The boot build process is essentially a pipeline of middleware, similar to
 the [Ring servlet] architecture, or [Clojure transducers]. Where Ring handlers
-take a request map and return a response map, task handlers take and return a
-fileset object.
+take a request map and return a response map, task handlers take and return
+fileset objects.
 
 ![][fileset diagram]
 
