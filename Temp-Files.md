@@ -31,6 +31,8 @@ This can be expressed in terms of input and output:
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
 </blockquote>
 
+where <em>F<sub>user</sub></em>
+
 <blockquote>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
   &rarr; <code>PROCESS</code> &rarr;
