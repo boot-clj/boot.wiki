@@ -1,6 +1,4 @@
 
-![][fileset diagram]
-
 Build workflows necessarily involve the filesystem because it's not practical
 to send file contents around in memory as function arguments, and because we
 want to be able to leverage existing JVM tooling that generally operates on
@@ -101,9 +99,22 @@ Note that the operations on fileset values return new values.
 > protocol provides a `commit!` method to sync the filesystem with an
 > in-memory filesystem object.
 
+### The Task Model
+
+The boot build process is essentially a pipeline of middleware, similar to
+the [Ring servlet] architecture, or [Clojure transducers]. Where Ring handlers
+take a request map and return a response map, task handlers take and return a
+fileset object.
+
+![][fileset diagram]
+
+The middleware approach combined with the immutable fileset messaging between
+handlers provides a basis for creating powerful, composable modules.
+
 ### Benefits
 
-This abstraction provides the basis for a number of desirable characteristics:
+The fileset abstraction provides the basis for a number of desirable
+characteristics:
 
 * **Filesets are values, not places**: they can be anonymous and scoped.
 * **Tasks can hold onto a value** and `commit!` at a later time.
@@ -310,3 +321,5 @@ underlying directories based on the state of the immutable fileset object.
 </dl>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
+[Ring servlet]: https://github.com/ring-clojure/ring
+[Clojure transducers]: http://clojure.org/transducers
