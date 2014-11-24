@@ -65,7 +65,7 @@ This process can be described as a transformation:
   <em>J<sub>cp</sub></em> + <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em> + <em>E’</em>
 </samp>
 
-## The Boot Fileset
+### The Boot Fileset
 
 Foop.
 
