@@ -39,6 +39,9 @@ where
 
   <dt>J<sub>cp</sub></dt>
   <dd>JARs on the classpath (the <em>immutable</em> classpath).</dd>
+
+  <dt>F<sub>cp</sub></dt>
+  <dd>Files in directories on the classpath (the <em>mutable</em> classpath).</dd>
 </dl>
 
 <blockquote>
