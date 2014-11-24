@@ -1,4 +1,3 @@
-# Temp Files
 
 ![][fileset diagram]
 
