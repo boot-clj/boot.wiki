@@ -22,6 +22,7 @@ of bootstrapping that needs to be done:
 * **Dependencies** – fetch JARs from Maven (the "immutable" classpath).
 * **Classpath files** – add directories to the classpath (the "mutable"
   classpath).
+* **Environment** – prepare Clojure environment to run the program.
 
 <blockquote>
   <em>F<sub>user</sub></em> &rarr; <code>BOOTSTRAP</code> &rarr;
