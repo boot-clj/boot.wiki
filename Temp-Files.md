@@ -104,10 +104,10 @@ transformations.
 
 This abstraction provides the basis for a number of desirable characteristics:
 
-* Filesets are values, not places, so they can be anonymous.
-* Fileset values are properly scoped: they can be lexical, global, or dynamic.
+* **Filesets are values, not places**, so they can be anonymous.
+* **Fileset values are properly scoped**: they can be lexical, global, or dynamic.
 * Tasks can close over fileset values.
-* They can hold onto a particular value and `commit!` at any time.
+* Tasks can hold onto a value and `commit!` at a later time.
 * The flow of files through the build process is expressed as a sequence of
   transformations of values, with occasional `commit!`s.
 * Access to files is mediated by the filesystem protocol, so boot can exploit
