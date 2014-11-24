@@ -77,8 +77,8 @@ systems.
 
 ### The Boot Fileset
 
-Boot provides a fileset record type to manage the parts of the above
-transformation that relate to files:
+Boot provides a fileset record type to manage the parts of the process that
+involve interaction with the filesystem:
 
 <samp>
   <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em>
