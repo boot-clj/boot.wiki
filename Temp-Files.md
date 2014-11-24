@@ -21,8 +21,8 @@ Clojure applications.** The process can be described in terms of process flow:
 _build tools_
 
 <blockquote>
-  <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em> &rarr;
-  <code>[BUILD]</code>
+  <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
+  &rarr; <code>PROCESS</code> &rarr;
   <em>J<sub>cp</sub></em> + <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em> + <em>E’</em>
 </blockquote>
 
