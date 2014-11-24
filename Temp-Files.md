@@ -82,7 +82,7 @@ and <samp><em>F<sub>asset</sub></em></samp> at an instant in time. So, the
 transformation above can be described as follows:
 
 <samp>
-  <em>fileset</em> &rarr; <code>FILESET-OPERATION</code> &rarr; <em>fileset’</em>
+  <em>fileset</em> &rarr; <code>FILESET OPERATION</code> &rarr; <em>fileset’</em>
 </samp>
 
 
