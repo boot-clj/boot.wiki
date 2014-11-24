@@ -107,9 +107,10 @@ This abstraction provides the basis for a number of desirable characteristics:
 * **Filesets are values, not places**: they can be anonymous and scoped.
 * **Tasks can hold onto a value** and `commit!` at a later time.
 * **The flow of files is a sequence of values**, with occasional `commit!`s.
-* Access to files is mediated by the filesystem protocol, so boot can exploit
-  efficiencies such as hard links and copying without exposing implementation
-  details.
+
+These characteristics allow boot to exploit efficiencies such as the use of
+hard links, structural sharing, and copying without exposing implementation
+details to the rest of the program.
 
 ## Definitions
 
