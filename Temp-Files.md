@@ -115,7 +115,8 @@ These characteristics allow boot to exploit efficiencies such as the use of
 hard links, structural sharing, and copying without exposing implementation
 details to the rest of the program. Additionally,
 
-* **The build environment is decoupled from the project source directories**
+* **The build environment is decoupled from the project**: the user's source
+  directories are not on the classpath.
 
 ## Definitions
 
