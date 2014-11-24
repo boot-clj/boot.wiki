@@ -67,10 +67,12 @@ This process can be described as a transformation:
 
 ### The Boot Fileset
 
-Boot provides a fileset reference type to manage the transformation
+Boot provides a fileset reference type to manage the parts of the above
+transformation that relate to files:
 
 <samp>
-  <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> &rarr;
+  <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em>
+  &rarr; <code>FILESET OPERATIONS</code> &rarr;
   <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em>
 </samp>
 
