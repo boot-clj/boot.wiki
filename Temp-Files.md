@@ -80,12 +80,13 @@ The fileset object is immutable; operations on the fileset return new values.
 The fileset object represents the state of the files in <samp><em>F<sub>cp</sub></em></samp>
 and <samp><em>F<sub>asset</sub></em></samp> at an instant in time. 
 
-The transformation above can be described as a sequence of the following:
+The transformation above can be described as a sequence of
 
 <samp>
   <em>fileset</em> &rarr; <code>FILESET OPERATION</code> &rarr; <em>fileset’</em>
 </samp>
 
+transformations.
 
 ## Definitions
 
