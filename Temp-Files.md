@@ -110,20 +110,13 @@ This abstraction provides the basis for a number of desirable characteristics:
 * **Filesets are values, not places**: they can be anonymous and scoped.
 * **Tasks can hold onto a value** and `commit!` at a later time.
 * **The flow of files is a sequence of values**, with occasional `commit!`s.
-
-These characteristics allow boot to exploit efficiencies such as the use of
-hard links, structural sharing, and copying without exposing implementation
-details to the rest of the program. Additionally,
-
 * **The build environment is decoupled from the project**: the user's source
   directories are not part of the build environment or on the classpath.
 
-The project source files are copied into temporary directories by a background
-thread running a filesystem watch service. This means that any file in the
-fileset may be removed or added to the fileset without harming the user's
-actual project source files. Directories may be added to or removed from the
-set of watched dirs, effectively adding or removing them from the classpath
-(impossible to accomplish without this layer of indirection).
+These characteristics allow boot to exploit efficiencies such as the use of
+hard links, structural sharing, and copying without exposing implementation
+details to the rest of the program. This also facilitates fine-grained control
+over the classpath: impossible to accomplish without this layer of indirection.
 
 ## Definitions
 
