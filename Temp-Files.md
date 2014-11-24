@@ -22,7 +22,7 @@ _build tools_
 
 <blockquote>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em> &rarr;
-  asdf
+  <em>J<sub>cp</sub></em> + <em>F'<sub>cp</sub></em> + <em>F'<sub>asset</sub></em> + <em>E'</em>
 </blockquote>
 
 ## Definitions
