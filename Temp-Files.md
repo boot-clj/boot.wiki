@@ -42,6 +42,9 @@ where
 
   <dt>F<sub>cp</sub></dt>
   <dd>Files in directories on the classpath (the <em>mutable</em> classpath).</dd>
+
+  <dt>F<sub>asset</sub></dt>
+  <dd>Files in directories not on the classpath that the program might need.</dd>
 </dl>
 
 <blockquote>
