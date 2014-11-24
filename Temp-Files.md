@@ -24,6 +24,9 @@ of bootstrapping that needs to be done:
   classpath).
 * **Environment** – prepare the Clojure environment to run the program.
 
+Managing interactions with the filesystem is a key component of the this
+process in boot.
+
 ### Bootstrapping Clojure
 
 The bootstrapping process can be expressed in terms of input and output:
