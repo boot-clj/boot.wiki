@@ -118,6 +118,11 @@ details to the rest of the program. Additionally,
 * **The build environment is decoupled from the project**: the user's source
   directories are not on the classpath.
 
+The project source files are copied into temporary directories by a background
+thread running a filesystem watch service. This means that any file in the
+fileset may be removed or added to the fileset without harming the user's
+actual project source files.
+
 ## Definitions
 
 In developing the model for boot's treatment of the side-effecting nature of
