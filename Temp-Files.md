@@ -113,8 +113,7 @@ This abstraction provides the basis for a number of desirable characteristics:
 
 These characteristics allow boot to exploit efficiencies such as the use of
 hard links, structural sharing, and copying without exposing implementation
-details to the rest of the program. This also facilitates fine-grained control
-over the classpath.
+details to the rest of the program.
 
 ## Definitions
 
