@@ -1,5 +1,5 @@
 
-[fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeG1BYmJkVWdwdWM
+![][fileset diagram]
 
 Build workflows necessarily involve the filesystem because it's not practical
 to send file contents around in memory as function arguments, and because we
@@ -211,8 +211,6 @@ The fileset lifecycle goes something like this:
 5. **Commit** – sync the underlying filesystem dirs to the fileset.
 6. **Next** – call the next handler, passing it the new immutable fileset.
 
-![][fileset diagram]
-
 ## Fileset & Temp Dirs API
 
 The functions that make up the temp dirs API are all in the [boot.core](https://github.com/boot-clj/boot/blob/master/boot/core/src/boot/core.clj)
@@ -311,3 +309,5 @@ underlying directories based on the state of the immutable fileset object.
     <code>fs</code>. Returns the fileset object.
   </dd>
 </dl>
+
+[fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYeG1BYmJkVWdwdWM
