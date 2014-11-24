@@ -50,11 +50,11 @@ where
   <dd>The Clojure environment in memory.</dd>
 </dl>
 
-<blockquote>
+<samp>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
   &rarr; <code>PROCESS</code> &rarr;
   <em>J<sub>cp</sub></em> + <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em> + <em>E’</em>
-</blockquote>
+</samp>
 
 ## Definitions
 
