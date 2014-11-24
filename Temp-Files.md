@@ -68,7 +68,7 @@ This process can be described as a transformation:
 </samp>
 
 In any case, the JARs on the classpath can not be modified and the environment
-is simply the result of evaluating Clojure expressions. Lisp already provides
+is simply the result of evaluating Clojure expressions; Lisp already provides
 the abstractions we need there. Files, however, remain a sticking point in most
 systems.
 
