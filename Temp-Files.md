@@ -21,7 +21,7 @@ Clojure applications.** The process can be described in terms of process flow:
 _build tools_
 
 <blockquote>
-  <em>C<sub>i</sub></em>
+  <em>JAR<sub>cp</sub></em> + <em>FILE<sub>cp</sub></em> + <em>FILE<sub>asset</sub></em>
 </blockquote>
 
 ## Definitions
