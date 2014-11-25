@@ -11,8 +11,8 @@ as much of this work as possible at build time, as this frees consumers from
 having to know or care how to perform this work correctly.
 
 This demands a highly flexible, composable architecture. Ideally, the build
-process consists of self-contained, modular components that can be combined
-in different ways to handle the specific requirements of the project at hand.
+process consists of self-contained, modular components combined in different
+ways to handle the specific requirements of the project at hand.
 
 ## Overview
 
