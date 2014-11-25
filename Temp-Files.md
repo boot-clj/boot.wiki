@@ -355,9 +355,9 @@ case.
           (doseq [in lc-files]                     ; [7]
             (let [in-file  (c/tmpfile in)          ; [7.i]
                   in-path  (c/tmppath in)          ; [7.ii]
-                  out-path (lc->uc in-path)        ;  |
-                  out-file (io/file tmp out-path)] ;  |
-              (compile-lc! in-file out-file))))    ;  V
+                  out-path (lc->uc in-path)        ; [7.iii]
+                  out-file (io/file tmp out-path)] ; [7.iv]
+              (compile-lc! in-file out-file))))    ; [7.v]
         (next-handler (c/commit! (c/add-resource fileset tmp))))))) ; [8]
 ```
 
