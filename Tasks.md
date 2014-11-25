@@ -41,7 +41,7 @@ In boot tasks provide the middleware functionality.
 
 * **Tasks are middleware factories** – functions that return middleware.
 
-* **Middleware take and return handlers** – they compose with the `comp` function.
+* **Middleware return handlers** – they can be composed with `comp`.
 
 ![][fileset diagram]
 
