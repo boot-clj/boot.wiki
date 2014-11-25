@@ -379,16 +379,21 @@ the interesting stuff happens:
    that have changed, but for simplicity we will just rebuild everything.
 
 5. We query the fileset, obtaining a set of input files. (This is a build-type
-   task, so we consume files with the input role.)
+   task, so we consume files with the input role.) Note that this returns a
+   set of `TmpFile` objects.
 
 6. We then filter the input files, keeping only the `.lc` files–the sources we
-   will be compiling.
+   will be compiling. Note that this returns a set of `TmpFile` objects.
 
-7. Then, for each `.lc` file we create a corresponding file in the temp dir,
-   such that the file in the temp dir has the same relative path, and compile
-   the `.lc` file.
+7. Then, we compile each of the filtered input files, producing output files
+   in the temp dir.
 
-   1. foo
+   1. Obtain a reference to the underlying source file so the compiler can
+      read it.
+   2. Get the path of the source file relative to the fileset root.
+   3. Compute the path of the output file relative to the temp dir.
+   4. Create a `java.io.File` object for the compiler to write to.
+   5. Invoke the compiler to compile the source file.
 
 8. At this point the temp dir contains the compiled `.uc` files. We add these
    to the fileset object's resource component, commit the changes to disk, and
