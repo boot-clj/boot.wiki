@@ -236,9 +236,10 @@ directories provided by boot.
   <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
 </dl>
 
-#### Temp Files
+#### TmpFile Operations
 
-The fileset is a tree of `TmpFile` objects. **The underlying files are read-only.**
+The fileset is a tree of `TmpFile` objects. **Remember: the underlying files
+are read-only.**
 
 <dl>
   <dt><samp>(tmppath f)</samp></dt>
@@ -249,9 +250,9 @@ The fileset is a tree of `TmpFile` objects. **The underlying files are read-only
   <code>f</code>.</dd>
 </dl>
 
-#### Fileset Query
+#### Fileset Queries
 
-Obtain temp files from the fileset by their roles.
+Obtain sets of temp files from the fileset according to their roles.
 
 <dl>
   <dt><samp>(user-files fs)</samp></dt>
