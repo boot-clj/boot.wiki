@@ -75,9 +75,9 @@ From top to bottom:
    from the classpath.
 
 3. **Initial fileset object** – When a build is started an initial fileset
-   object is created and populated with the project files in the temporary
-   directories. This initial fileset is passed to the outermost middleware
-   in the build pipeline for processing.
+   object is created by boot and populated with the project files in the
+   temporary directories. This initial fileset is passed to the outermost
+   middleware in the build pipeline for processing.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
