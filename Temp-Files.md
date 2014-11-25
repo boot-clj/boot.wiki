@@ -123,7 +123,10 @@ These characteristics allow boot to exploit efficiencies such as the use of
 hard links, structural sharing, and copying without exposing implementation
 details to the rest of the program.
 
-* **Filesets are snapshots of the classpath boot is building**
+* **Filesets are snapshots of the classpath boot is building**: they contain
+  the files that will end up in the JAR or the classpath of the application
+  and cleanly separate build files from those that will end up in the final
+  artifacts.
 
 ## Definitions
 
