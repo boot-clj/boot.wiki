@@ -346,17 +346,18 @@ case.
   "Compile .lc files."
   []
   (let [tmp (c/temp-dir!)]
-    (c/with-pre-wrap fileset
-      (c/empty-dir! tmp)
-      (let [in-files (c/input-files fileset)
-            lc-files (c/by-ext [".lc"] in-files)]
-        (doseq [in lc-files]
-          (let [in-file  (c/tmpfile in)
-                in-path  (c/tmppath in)
-                out-path (lc->uc in-path)
-                out-file (io/file tmp out-path)]
-            (compile-lc! in-file out-file)))
-        (-> fileset (c/add-resource tmp) c/commit!)))))
+    (fn middleware [next-handler]
+      (fn handler [fileset]
+        (c/empty-dir! tmp)
+        (let [in-files (c/input-files fileset)
+              lc-files (c/by-ext [".lc"] in-files)]
+          (doseq [in lc-files]
+            (let [in-file  (c/tmpfile in)
+                  in-path  (c/tmppath in)
+                  out-path (lc->uc in-path)
+                  out-file (io/file tmp out-path)]
+              (compile-lc! in-file out-file)))
+          (-> fileset (c/add-resource tmp) c/commit! next-handler))))))
 ```
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
