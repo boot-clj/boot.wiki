@@ -27,6 +27,16 @@ layers of middleware (the concentric circles). The request is handled by the
 view (the black circle in the center), where it becomes the response. It then
 percolates back through the middleware and is sent off to the client.
 
+What's so great about this setup?
+
+* **Middleware can be composed uniformly:** any two middleware can be composed
+  using normal function composition to form new middleware that can then be
+  further composed, etc.
+
+* **Handlers are decoupled from each other:** the only communication between
+  handlers occurrs via immutable request/response maps. A handler neither
+  knows nor cares what the next handler in the stack does or how it operates.
+
 ![][fileset diagram]
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
