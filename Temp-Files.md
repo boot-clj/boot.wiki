@@ -113,8 +113,7 @@ handlers provides a basis for creating powerful, composable modules.
 
 ### Benefits
 
-The fileset abstraction provides the basis for a number of desirable
-characteristics:
+The fileset abstraction has a number of desirable characteristics:
 
 * **Filesets are values, not places**: they can be anonymous and scoped.
 * **Tasks can hold onto a value** and `commit!` at a later time.
@@ -123,6 +122,8 @@ characteristics:
 These characteristics allow boot to exploit efficiencies such as the use of
 hard links, structural sharing, and copying without exposing implementation
 details to the rest of the program.
+
+* **Filesets are snapshots of the classpath boot is building**
 
 ## Definitions
 
