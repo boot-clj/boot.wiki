@@ -92,7 +92,7 @@ From top to bottom:
 5. **Final artifacts emitted** – The boot handler copies artifacts from the
    fileset into the target directory, removing any stale artifacts that may be
    present there from a previous build. The fileset is then returned back up
-   the middleware stack.
+   the stack.
 
 6. **Middleware post-processing** – Finally, as the fileset percolates back up
    through the middleware layers, each handler has an opportunity to perform
