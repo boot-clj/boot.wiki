@@ -230,8 +230,7 @@ with the filesystem. The fileset object is:
 ## Fileset & Temp Dirs API
 
 The functions that make up the temp dirs API are all in the [boot.core](https://github.com/boot-clj/boot/blob/master/boot/core/src/boot/core.clj)
-namespace. _These functions may have hidden side effects. They are not intended
-to be used inside STM transactions._
+namespace.
 
 #### Temp Directories
 
@@ -309,7 +308,8 @@ directories where the fileset is persisted. **These directories are read-only.**
 
 #### Fileset Operations
 
-Fileset operations return new immutable fileset objects.
+Fileset operations return new immutable fileset objects. _These functions may
+have hidden side effects. They are not intended to be used in STM transactions._
 
 <dl>
   <dt><samp>(add-resource fs ^File dir)</samp></dt>
