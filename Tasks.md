@@ -89,7 +89,12 @@ From top to bottom:
 5. **Final artifacts emitted** – The boot handler syncs artifacts from the
    fileset to the target directory, removing any stale artifacts that may be
    present from a previous build. The fileset is then returned back up the
-   stack for post processing.
+   middleware stack.
+
+6. **Middleware post-processing** – Finally, as the fileset percolates back up
+   through the middleware layers, each handler has an opportunity to perform
+   some side effects. _The fileset must not be modified during this phase of
+   the build cycle!_
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
