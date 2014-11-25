@@ -72,7 +72,9 @@ From top to bottom:
    directories managed by boot whenever they are modified. Note that the
    actual project directories are not on the JVM's classpath–only these
    temporary directories are. This effectively decouples the project files
-   from the classpath. _Note that this is not the `watch` task. This is a
+   from the classpath.
+   
+   _Note that this is not the `watch` task. This is a
    background thread used internally by boot and does not initiate a build
    when files change._
 
