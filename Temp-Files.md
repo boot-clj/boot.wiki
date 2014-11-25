@@ -325,7 +325,7 @@ To demonstrate how filesets are used, consider a task that compiles files with
 the `.lc` extension to `.uc` by converting all lower case characters to upper
 case.
 
-```clojure
+<samp>
 (require
   '[clojure.java.io :as io]
   '[boot.core       :as core])
@@ -350,7 +350,7 @@ case.
                         (.replaceAll "\\.lc$" ".uc"))]
             (compile-lc! (c/file in) (io/file tmp out))))
         (-> fileset (c/add-resource tmp) c/commit!)))))
-```
+</samp>
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
