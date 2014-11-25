@@ -353,8 +353,8 @@ case.
         (let [in-files (c/input-files fileset) ; [5]
               lc-files (c/by-ext [".lc"] in-files)] ; [6]
           (doseq [in lc-files]                     ; [7]
-            (let [in-file  (c/tmpfile in)          ;  |
-                  in-path  (c/tmppath in)          ;  |
+            (let [in-file  (c/tmpfile in)          ; [7.i]
+                  in-path  (c/tmppath in)          ; [7.ii]
                   out-path (lc->uc in-path)        ;  |
                   out-file (io/file tmp out-path)] ;  |
               (compile-lc! in-file out-file))))    ;  V
@@ -387,6 +387,7 @@ the interesting stuff happens:
 7. Then, for each `.lc` file we create a corresponding file in the temp dir,
    such that the file in the temp dir has the same relative path, and compile
    the `.lc` file.
+
    1. foo
 
 8. At this point the temp dir contains the compiled `.uc` files. We add these
