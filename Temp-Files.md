@@ -238,8 +238,8 @@ directories provided by boot.
 
 #### Temp Files
 
-The fileset contains `TmpFile` objects representing files in the filesystem.
-These files are read-only; they're not directly writable by tasks.
+The fileset is a tree of `TmpFile` objects representing files in the filesystem.
+**The underlying files are read-only.**
 
 <dl>
   <dt><samp>(tmppath f)</samp></dt>
