@@ -387,7 +387,7 @@ the interesting stuff happens:
 7. Then, for each `.lc` file we create a corresponding file in the temp dir,
    such that the file in the temp dir has the same relative path, and compile
    the `.lc` file.
-   a. foo
+   1. foo
 
 8. At this point the temp dir contains the compiled `.uc` files. We add these
    to the fileset object's resource component, commit the changes to disk, and
