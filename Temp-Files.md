@@ -258,9 +258,12 @@ Obtain temp files from the fileset by their roles.
   <dt><samp>(user-files fs)</samp></dt>
   <dd>
     Returns a set of <code>TmpFile</code> objects corresponding to files in
-    <code>fs</code> that were created by the user as part of the project. Note
-    that these are not the actual files from the project–they are temp files
-    that are kept in sync with the user's files.
+    <code>fs</code> that were created by the user as part of the project.
+
+    <blockquote>
+      <b>Note:</b> these are not the actual files from the project–they are
+      temp files that are kept in sync with the user's files.
+    </blockquote>
   </dd>
 
   <dt><samp>(input-files fs)</samp></dt>
@@ -289,8 +292,8 @@ directories where the fileset is persisted.
     user's source, resource, and asset directories.
 
     <blockquote>
-      <b>Note:</b> that these are not the actual user directories–they are
-      temp dirs that are kept in sync with the user's project directories.
+      <b>Note:</b> these are not the actual user directories–they are temp
+      dirs that are kept in sync with the user's project directories.
     </blockquote>
   </dd>
 
