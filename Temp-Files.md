@@ -401,10 +401,18 @@ the interesting stuff happens:
 
    5. Invoke the compiler to compile the source file.
 
-8. At this point the temp dir contains the compiled `.uc` files. We add these
-   to the fileset object's resource component, commit the changes to disk, and
-   pass the resulting immutable fileset object to the next task handler and 
-   return this result.
+8. At this point the temp dir contains the compiled `.uc` files, but the
+   fileset object does not include them.
+
+9. We add the contents of the temp dir to the resources component of the
+   fileset, obtaining a new fileset value.
+
+10. We commit the new fileset to disk, syncing the underlying boot-managed
+    directories to it. The classpath now contains our output files. This
+    returns the fileset object.
+
+11. Finally, we call the next handler, passing it the fileset object, and we
+    return the result.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
