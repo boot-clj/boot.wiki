@@ -37,7 +37,7 @@ What's so great about this setup?
   handlers occurrs via immutable request/response maps. A handler neither
   knows nor cares what the next handler in the stack does or how it operates.
 
-### Boot Middleware Model
+### Boot Task Model
 
 In boot tasks provide the middleware functionality.
 
@@ -103,6 +103,17 @@ From top to bottom:
    side effects, if applicable.
 
    _Tasks don't modify the fileset during the post-processing phase._
+
+Tasks are first-class Clojure objects–functions, to be precise. There is no
+hidden magic or fancy footwork involved. As such, they are as flexible as Lisp.
+
+| What it is in Leiningen | What it is in boot |
+|-------------------------|--------------------|
+| task                    | task               |
+| subtask                 | task               |
+| plugin                  | task               |
+| middleware              | task               |
+| profile                 | task               |
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
