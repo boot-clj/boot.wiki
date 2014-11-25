@@ -307,7 +307,7 @@ directories where the fileset is persisted. **These directories are read-only.**
   </dd>
 </dl>
 
-#### Manipulate Fileset
+#### Fileset Operations
 
 Fileset operations return new immutable fileset objects.
 
