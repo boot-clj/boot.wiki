@@ -107,13 +107,14 @@ From top to bottom:
 Tasks are first-class Clojure objects–functions, to be precise. There is no
 hidden magic or fancy footwork involved. As such, they are as flexible as Lisp.
 
-| What it is in Leiningen | What it is in boot |
-|-------------------------|--------------------|
-| task                    | task               |
-| subtask                 | task               |
-| plugin                  | task               |
-| middleware              | task               |
-| profile                 | task               |
+| Leiningen   | Boot |
+|-------------|------|
+| task        | task |
+| subtask     | task |
+| plugin      | task |
+| middleware  | task |
+| profile     | task |
+| injections  | task |
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
