@@ -72,10 +72,11 @@ From top to bottom:
    directories managed by boot whenever they are modified. Note that the
    actual project directories are not on the JVM's classpath–only these
    temporary directories are. This effectively decouples the project files
-   from the classpath (for example, directories can be added _or removed_
-   from the classpath at runtime by adding or removing them from the set
-   of watched directories; the actual directories on the classpath are fixed,
-   but their contents change as these watched directories are shuffled around).
+   from the classpath 
+
+   > For example, directories can be added _or removed_ from the classpath at runtime by adding or removing them from the set
+   > of watched directories; the actual directories on the classpath are fixed
+   > but their contents change as these watched directories are shuffled around.
 
 3. **Initial fileset object** – When a build is started an initial fileset
    object is created by boot and populated with the project files in the
