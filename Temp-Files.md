@@ -356,8 +356,8 @@ case.
                   in-path  (c/tmppath in)
                   out-path (lc->uc in-path)
                   out-file (io/file tmp out-path)]
-              (compile-lc! in-file out-file)))
-          (next-handler (c/commit! (c/add-resource fileset tmp))))))))
+              (compile-lc! in-file out-file))))
+        (next-handler (c/commit! (c/add-resource fileset tmp)))))))
 ```
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
