@@ -53,6 +53,8 @@ In boot tasks provide the middleware functionality.
   when called and return a fileset (the result of applying the next handler,
   usually).
 
+Boot process flow:
+
 ![][fileset diagram]
 
 The diagram above illustrates how a pipeline of task middleware processes a
