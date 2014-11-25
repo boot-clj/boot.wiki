@@ -360,7 +360,7 @@ case.
               (compile-lc! in-file out-file)))      ; [7.v]
           (-> fileset                               ; [8]
               (c/add-resource tmp)                  ; [9]
-              c/commit                              ; [10]
+              c/commit!                             ; [10]
               next-handler))))))                    ; [11]
 ```
 
