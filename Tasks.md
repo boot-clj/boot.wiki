@@ -20,8 +20,16 @@ Boot adopts a model based on another architecture that has proven to be
 flexible, powerful, and modular in demanding real-world use: [Ring][Ring servlet]
 middleware.
 
+![][ring diagram]
+
+The diagram above shows how a web request (the orange arrow) is processed by
+layers of middleware (the concentric circles). The request is handled by the
+view (the black circle in the center), where it becomes the response. It then
+percolates back through the middleware and is sent off to the client.
+
 ![][fileset diagram]
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
+[ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
 [Clojure transducers]: http://clojure.org/transducers
