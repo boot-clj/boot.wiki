@@ -79,6 +79,18 @@ From top to bottom:
    temporary directories. This initial fileset is passed to the outermost
    middleware in the build pipeline for processing.
 
+4. **Middleware processing** – Each layer of middleware processes an immutable
+   fileset in turn. New files are created in anonymous temporary directories
+   that are local to the task and managed by boot. These files can be added to
+   the fileset resulting in a new immutable fileset object. The fileset is then
+   committed to disk and passed to the next handler in the pipeline for further
+   processing.
+
+5. **Final artifacts emitted** – The boot handler syncs artifacts from the
+   fileset to the target directory, removing any stale artifacts that may be
+   present from a previous build. The fileset is then returned back up the
+   stack for post processing.
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
