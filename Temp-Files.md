@@ -74,8 +74,8 @@ a transformation:
 
 In any case, the JARs on the classpath cannot be modified and the environment
 is simply the result of evaluating Clojure expressions; Lisp already provides
-the abstractions we need there. Files, however, remain a sticking point in most
-systems.
+the abstractions we need there. It is not clear, however, exactly how the
+set of input files <samp><sm>F</em></samp> become output files <samp><em>F’</em></samp>.
 
 ### The Boot Fileset
 
