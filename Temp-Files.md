@@ -74,9 +74,9 @@ a transformation:
 
 In any case, the JARs on the classpath cannot be modified and the environment
 is simply the result of evaluating Clojure expressions; Lisp already provides
-the abstractions we need to manage those. It is not clear, however, exactly how
-the <samp><em>F</em> &rarr; <em>F’</em></samp> transformation can be performed
-in a Lispy, functional way.
+the abstractions we need to manage those. Boot adds the fileset abstraction
+to frame the <samp><em>F</em> &rarr; <em>F’</em></samp> transformation in a
+Lispy, functional way.
 
 ### The Boot Fileset
 
