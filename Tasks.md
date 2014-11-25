@@ -79,8 +79,8 @@ From top to bottom:
    temporary directories. This initial fileset is passed to the outermost
    middleware in the build pipeline for processing.
 
-4. **Middleware processing** – Each layer of middleware processes an immutable
-   fileset in turn. New files are created in anonymous temporary directories
+4. **Middleware processing** – Each layer of middleware is passed an immutable
+   fileset object for processing. New files are created in anonymous temporary directories
    that are local to the task and managed by boot. These files can be added to
    the fileset resulting in new immutable fileset objects. The fileset is at
    some point committed to disk and passed to the next handler in the pipeline
