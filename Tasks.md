@@ -84,10 +84,10 @@ From top to bottom:
    the fileset to obtain a new immutable fileset object which can then be committed
    to disk and passed to the next handler in the pipeline.
 
-5. **Final artifacts emitted** – The boot handler syncs artifacts from the
-   fileset to the target directory, removing any stale artifacts that may be
-   present from a previous build. The fileset is then returned back up the
-   middleware stack.
+5. **Final artifacts emitted** – The boot handler copies artifacts from the
+   fileset into the target directory, removing any stale artifacts that may be
+   present there from a previous build. The fileset is then returned back up
+   the middleware stack.
 
 6. **Middleware post-processing** – Finally, as the fileset percolates back up
    through the middleware layers, each handler has an opportunity to perform
