@@ -59,7 +59,7 @@ delineated. Most of the time the bootstrapping process will be extended (via
 [[Tasks]]) to set things up and launch a specific application or build specific
 artifacts.
 
-This process can be described as a transformation:
+This process of creating an artifact for deployment or distribution can be described as a transformation:
 
 <samp>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
