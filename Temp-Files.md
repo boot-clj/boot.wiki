@@ -230,7 +230,7 @@ with the filesystem. The fileset object is:
 ## Fileset & Temp Dirs API
 
 The functions that make up the temp dirs API are all in the [boot.core](https://github.com/boot-clj/boot/blob/master/boot/core/src/boot/core.clj)
-namespace. _These functions may have hidden side effects. They're not intended
+namespace. _These functions may have hidden side effects. They are not intended
 to be used inside STM transactions._
 
 #### Temp Directories
