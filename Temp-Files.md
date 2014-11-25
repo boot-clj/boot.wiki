@@ -374,9 +374,8 @@ the interesting stuff happens:
 
 3. Inside the handler, the first thing we do is empty the temp dir, ensuring
    that stale files from previous builds are removed. A more sophisticated
-   implementation might instead track dependencies and recompile only the
-   source files that have changed, but for simplicity we will just rebuild
-   everything.
+   implementation could track dependencies and recompile only the source files
+   that have changed, but for simplicity we will just rebuild everything.
 
 4. We query the fileset, obtaining a set of input files. (This is a build-type
    task, so we consume files with the input role.)
