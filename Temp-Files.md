@@ -393,9 +393,8 @@ the interesting stuff happens:
    not yet incorporated into the fileset object.
 9. We add the contents of the temp dir to the resources component of the
    fileset, obtaining a new fileset value.
-10. We commit the new fileset to disk, syncing the underlying boot-managed
-    directories to it, returning the fileset object. _The output files are
-    now on the classpath._
+10. We commit the fileset to disk, returning the fileset object. _The output
+    files are now on the classpath._
 11. Finally, we pass the fileset to the next handler, returning the result.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
