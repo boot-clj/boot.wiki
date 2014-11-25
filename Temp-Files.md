@@ -224,8 +224,8 @@ with the filesystem. The fileset object is:
 * **Snapshot** – the fileset models the state of the filesystem at a point in
   time.
 * **Transactional** – the filesystem can be synced to the fileset at any time.
-* **Overlay** – files in the fileset are identified by unique paths relative
-  to the fileset root.
+* **Overlay** – files are identified by unique paths relative to the fileset
+  root.
 
 ## Fileset & Temp Dirs API
 
