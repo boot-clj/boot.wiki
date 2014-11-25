@@ -279,6 +279,9 @@ Obtain temp files from the fileset by their roles.
 It is also possible to obtain references to the underlying boot-managed temp
 directories where the fileset is persisted.
 
+> **Warning**: These directories should be considered read-only. Creating or
+> modifying files or subdirectories here will result in undefined behavior.
+
 <dl>
   <dt><samp>(user-dirs fs)</samp></dt>
   <dd>
@@ -300,9 +303,6 @@ directories where the fileset is persisted.
     directories in <code>fs</code> containing files with the output role.
   </dd>
 </dl>
-
-> **Warning**: These directories should be considered read-only. Creating or
-> modifying files or subdirectories here will result in undefined behavior.
 
 #### Manipulate Fileset
 
