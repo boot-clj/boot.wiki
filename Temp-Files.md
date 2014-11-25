@@ -236,7 +236,7 @@ directories provided by boot.
   <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
 </dl>
 
-#### TmpFile Operations
+#### TmpFiles
 
 The fileset is a tree of `TmpFile` objects. **Remember: the underlying files
 are read-only.**
@@ -259,11 +259,8 @@ Obtain sets of temp files from the fileset according to their roles.
   <dd>
     Returns a set of <code>TmpFile</code> objects corresponding to files in
     <code>fs</code> that were created by the user as part of the project.
-
-    <blockquote>
-      <b>Note:</b> these are not the actual files from the project–they are
-      temp files that are kept in sync with the user's files.
-    </blockquote>
+    <em>These are not the actual files from the project–they are temp files
+    that boot keeps synced with the user's files.</em>
   </dd>
 
   <dt><samp>(input-files fs)</samp></dt>
