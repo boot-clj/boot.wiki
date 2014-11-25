@@ -362,7 +362,13 @@ case.
 ```
 
 The first two functions are just helper functions, representing processes that
-might be running in [[Pods]] in a real-world task.
+might be running in [[Pods]] in a real-world task. The task definition is where
+the interesting stuff happens:
+
+1. First, we obtain a temporary directory in which the task can create files.
+   This is bound locally and closed over by the middleware the task returns,
+   so the task can reuse the temp dir across build iterations.
+2. Following the [ring][Ring servlet] pattern our task returns middleware.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
