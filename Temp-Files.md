@@ -348,10 +348,9 @@ case.
   (let [tmp (c/temp-dir!)]
     (c/with-pre-wrap fileset
       (c/empty-dir! tmp)
-      (let [in-files (->> fileset
-                          c/input-files
-                          (c/by-ext [".lc"]))]
-        (doseq [in in-files]
+      (let [in-files (c/input-files fileset)
+            lc-files (c/by-ext [".lc"] in-files)]
+        (doseq [in lc-files]
           (let [in-file  (c/tmpfile in)
                 in-path  (c/tmppath in)
                 out-path (lc->uc in-path)
