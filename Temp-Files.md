@@ -337,7 +337,7 @@ case.
     io/make-parents
     (spit (.toUpperCase (slurp in-file)))))
 
-(c/deftask compile-lc
+(c/deftask lc
   "Compile .lc files."
   []
   (let [tmp (c/temp-dir!)]
