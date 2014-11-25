@@ -390,9 +390,13 @@ the interesting stuff happens:
 
    1. Obtain a reference to the underlying source file so the compiler can
       read it.
+
    2. Get the path of the source file relative to the fileset root.
+
    3. Compute the path of the output file relative to the temp dir.
+
    4. Create a `java.io.File` object for the compiler to write to.
+
    5. Invoke the compiler to compile the source file.
 
 8. At this point the temp dir contains the compiled `.uc` files. We add these
