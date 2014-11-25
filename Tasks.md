@@ -43,7 +43,8 @@ In boot tasks provide the middleware functionality.
   may take configuration arguments and create state that is closed over by the
   middleware they return.
 
-* **Middleware return handlers** – they can be composed with `comp`.
+* **Middleware return handlers** – middleware expect a handler when called and
+  return a handler. Middleware are composed using `comp`.
 
 * **Handlers process a fileset** – the equivalent of Ring's immutable maps.
 
