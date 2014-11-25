@@ -353,11 +353,11 @@ case.
         (let [in-files (c/input-files fileset) ; [5]
               lc-files (c/by-ext [".lc"] in-files)] ; [6]
           (doseq [in lc-files]                     ; [7]
-            (let [in-file  (c/tmpfile in)          ;
-                  in-path  (c/tmppath in)          ;
-                  out-path (lc->uc in-path)        ;
-                  out-file (io/file tmp out-path)] ;
-              (compile-lc! in-file out-file))))    ;
+            (let [in-file  (c/tmpfile in)          ;  |
+                  in-path  (c/tmppath in)          ;  |
+                  out-path (lc->uc in-path)        ;  |
+                  out-file (io/file tmp out-path)] ;  |
+              (compile-lc! in-file out-file))))    ;  V
         (next-handler (c/commit! (c/add-resource fileset tmp))))))) ; [8]
 ```
 
