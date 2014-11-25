@@ -287,10 +287,10 @@ directories where the fileset is persisted.
   <dd>
     Returns a set of <code>java.io.File</code> objects corresponding to the
     user's source, resource, and asset directories.
+
     <blockquote>
-    <b>Note:</b> that these are not
-    the actual user directories–they are temp dirs that are kept in sync with
-    the user's project directories.
+      <b>Note:</b> that these are not the actual user directories–they are
+      temp dirs that are kept in sync with the user's project directories.
     </blockquote>
   </dd>
 
