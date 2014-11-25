@@ -396,8 +396,8 @@ the interesting stuff happens:
 10. We commit the new fileset to disk, syncing the underlying boot-managed
     directories to it. The classpath now contains our output files. This
     returns the fileset object.
-11. Finally, we call the next handler, passing it the fileset object, and we
-    return the result.
+11. Finally, we pass the fileset to the next handler, returning the result to
+    the previous handler.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
