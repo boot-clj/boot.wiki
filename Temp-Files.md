@@ -361,6 +361,9 @@ case.
         (next-handler (c/commit! (c/add-resource fileset tmp)))))))
 ```
 
+The first two functions are just helper functions, representing processes that
+might be running in [[Pods]] in a real-world task.
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
 [Clojure transducers]: http://clojure.org/transducers
