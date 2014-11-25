@@ -371,46 +371,31 @@ the interesting stuff happens:
 1. First, we obtain a temporary directory in which the task can create files.
    This is bound locally and closed over by the middleware the task returns,
    so the task can reuse the temp dir across build iterations.
-
 2. Tasks return middleware (similar to [Ring][Ring servlet] middleware).
-
 3. Task middleware return handlers (similar to [Ring][Ring servlet] handlers).
-
 4. Inside the handler, the first thing we do is empty the temp dir, ensuring
    that stale files from previous builds are removed. A more sophisticated
    implementation could track dependencies and recompile only the source files
    that have changed, but for simplicity we will just rebuild everything.
-
 5. We query the fileset, obtaining a set of input files. (This is a build-type
    task, so we consume files with the input role.) Note that this returns a
    set of `TmpFile` objects.
-
 6. We then filter the input files, keeping only the `.lc` files–the sources we
    will be compiling. Note that this returns a set of `TmpFile` objects.
-
 7. Then, we compile each of the filtered input files, producing output files
    in the temp dir.
-
    1. Get a reference to the underlying source file.
-
    2. Get the path of the source file relative to the fileset root.
-
    3. Compute the path of the output file relative to the temp dir.
-
    4. Create a `java.io.File` object for the compiler to write to.
-
    5. Invoke the compiler to compile the source file.
-
 8. At this point the temp dir contains the compiled `.uc` files, but the
    fileset object does not include them.
-
 9. We add the contents of the temp dir to the resources component of the
    fileset, obtaining a new fileset value.
-
 10. We commit the new fileset to disk, syncing the underlying boot-managed
     directories to it. The classpath now contains our output files. This
     returns the fileset object.
-
 11. Finally, we call the next handler, passing it the fileset object, and we
     return the result.
 
