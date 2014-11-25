@@ -54,7 +54,9 @@ In boot tasks provide the middleware functionality.
 ![][fileset diagram]
 
 The diagram above illustrates how a pipeline of task middleware processes a
-build.
+build. This could happen as a single command line invocation, as a series of
+incremental builds using the `watch` task, or even from the REPL via the `boot`
+macro.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
