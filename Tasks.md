@@ -8,7 +8,7 @@ fully leverage the richness of the platform we must be able to integrate all
 of the various components and technologies that comprise a modern application
 or library into a package that can be easily consumed. It is important to do
 as much of this work as possible at build time, as this frees consumers from
-the chore of knowing or caring how to perform this work correctly.
+having to know or care how to perform this work correctly.
 
 This kind of build process demands a highly flexible, composable architecture.
 Ideally, the build process consists of self-contained, modular components that
