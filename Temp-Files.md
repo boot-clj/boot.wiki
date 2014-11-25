@@ -338,6 +338,10 @@ case.
     io/make-parents
     (spit (.toUpperCase (slurp in-file)))))
 
+(defn- lc->uc
+  [path]
+  (.replaceAll path "\\.lc$" ".uc"))
+
 (c/deftask lc
   "Compile .lc files."
   []
@@ -348,9 +352,11 @@ case.
                           c/input-files
                           (c/by-ext [".lc"]))]
         (doseq [in in-files]
-          (let [out (-> (c/tmppath in)
-                        (.replaceAll "\\.lc$" ".uc"))]
-            (compile-lc! (c/file in) (io/file tmp out))))
+          (let [in-file  (c/tmpfile in)
+                in-path  (c/tmppath in)
+                out-path (lc->uc in-path)
+                out-file (io/file tmp out-path)]
+            (compile-lc! in-file out-file)))
         (-> fileset (c/add-resource tmp) c/commit!)))))
 ```
 
