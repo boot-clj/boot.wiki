@@ -74,7 +74,7 @@ From top to bottom:
    temporary directories are. This effectively decouples the project files
    from the classpath.
    
-   _Note that this is not the same as the `watch` task. This is a background
+   _Note that this is not the same as the <samp>watch</samp> task. This is a background
    thread used internally by boot. No tasks are run when these files change._
 
 3. **Initial fileset object** – When a build is started an initial fileset
