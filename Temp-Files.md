@@ -348,17 +348,17 @@ case.
   []
   (let [tmp (c/temp-dir!)] ; [1]
     (fn middleware [next-handler] ; [2]
-      (fn handler [fileset]
-        (c/empty-dir! tmp) ; [3]
-        (let [in-files (c/input-files fileset) ; [4]
-              lc-files (c/by-ext [".lc"] in-files)] ; [5]
-          (doseq [in lc-files] ; [6]
-            (let [in-file  (c/tmpfile in)
-                  in-path  (c/tmppath in)
-                  out-path (lc->uc in-path)
-                  out-file (io/file tmp out-path)]
-              (compile-lc! in-file out-file))))
-        (next-handler (c/commit! (c/add-resource fileset tmp))))))) ; [7]
+      (fn handler [fileset] ; [3]
+        (c/empty-dir! tmp) ; [4]
+        (let [in-files (c/input-files fileset) ; [5]
+              lc-files (c/by-ext [".lc"] in-files)] ; [6]
+          (doseq [in lc-files]                     ; [7]
+            (let [in-file  (c/tmpfile in)          ;
+                  in-path  (c/tmppath in)          ;
+                  out-path (lc->uc in-path)        ;
+                  out-file (io/file tmp out-path)] ;
+              (compile-lc! in-file out-file))))    ;
+        (next-handler (c/commit! (c/add-resource fileset tmp))))))) ; [8]
 ```
 
 The first two functions are just helper functions, representing processes that
@@ -369,25 +369,26 @@ the interesting stuff happens:
    This is bound locally and closed over by the middleware the task returns,
    so the task can reuse the temp dir across build iterations.
 
-2. Following the [Ring servlet] pattern our task returns middleware, and
-   middleware return handlers.
+2. Tasks return middleware (similar to [Ring][Ring servlet] middleware).
 
-3. Inside the handler, the first thing we do is empty the temp dir, ensuring
+3. Task middleware return handlers (similar to [Ring][Ring servlet] handlers).
+
+4. Inside the handler, the first thing we do is empty the temp dir, ensuring
    that stale files from previous builds are removed. A more sophisticated
    implementation could track dependencies and recompile only the source files
    that have changed, but for simplicity we will just rebuild everything.
 
-4. We query the fileset, obtaining a set of input files. (This is a build-type
+5. We query the fileset, obtaining a set of input files. (This is a build-type
    task, so we consume files with the input role.)
 
-5. We then filter the input files, keeping only the `.lc` files–the sources we
+6. We then filter the input files, keeping only the `.lc` files–the sources we
    will be compiling.
 
-6. Then, for each `.lc` file we create a corresponding file in the temp dir,
+7. Then, for each `.lc` file we create a corresponding file in the temp dir,
    such that the file in the temp dir has the same relative path, and compile
    the `.lc` file.
 
-7. At this point the temp dir contains the compiled `.uc` files. We add these
+8. At this point the temp dir contains the compiled `.uc` files. We add these
    to the fileset object's resource component, commit the changes to disk, and
    pass the resulting immutable fileset object to the next task handler and 
    return this result.
