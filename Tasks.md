@@ -18,8 +18,9 @@ ways to handle the specific requirements of the project at hand.
 
 Boot adopts a model based on another architecture that has proven to be
 flexible, powerful, and modular in demanding real-world use: [Ring][Ring servlet]
-middleware. This pattern consists of functional composition of small,
-single-purpose transducer-like processes, forming "handler stacks".
+middleware.
+
+![][fileset diagram]
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
