@@ -327,11 +327,12 @@ case.
 
 ```clojure
 (ns acme.boot-lc
+  {:boot/export-tasks true}
   (:require
     [boot.core       :as c]
     [clojure.java.io :as io]))
   
-(defn compile-lc!
+(defn- compile-lc!
   [in-file out-file]
   (doto out-file
     io/make-parents
