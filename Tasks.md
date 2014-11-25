@@ -37,6 +37,8 @@ What's so great about this setup?
   handlers occurrs via immutable request/response maps. A handler neither
   knows nor cares what the next handler in the stack does or how it operates.
 
+### Boot Middleware Model
+
 In boot tasks provide the middleware functionality.
 
 * **Tasks are middleware factories** – functions that return middleware. They
