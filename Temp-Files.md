@@ -280,9 +280,9 @@ Obtain temp files from the fileset by their roles.
 </dl>
 
 It is also possible to obtain references to the underlying boot-managed temp
-directories where the fileset is persisted.  **These directories should be
-considered read-only. Creating or modifying files or subdirectories here will
-result in undefined behavior.**
+directories where the fileset is persisted.  **These directories are read-only.
+Creating or modifying files or subdirectories here will result in undefined
+behavior.**
 
 <dl>
   <dt><samp>(user-dirs fs)</samp></dt>
