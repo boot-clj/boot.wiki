@@ -319,6 +319,47 @@ underlying directories based on the state of the immutable fileset object.
   </dd>
 </dl>
 
+## Examples
+
+To demonstrate how filesets are used, consider a task that compiles files with
+the `.lc` extension to `.uc` by converting all lower case characters to upper
+case.
+
+```clojure
+(require
+  '[clojure.java.io :as io]
+  '[boot.core       :as core])
+  
+(defn compile-lc*
+  [in-file out-file]
+  (doto out-file
+    io/make-parents
+    (spit (.toUpperCase (slurp in-file)))))
+
+(defn transpose
+  [& colls]
+  (apply map vector colls))
+
+(core/deftask compile-lc
+  "Compile .lc files."
+  []
+  (let [tmp (core/temp-dir!)]
+    (fn middleware [next-handler]
+      (fn handler [fileset]
+        (core/empty-dir! tmp)
+        (let [in-files  (->> fileset
+                             core/input-files
+                             (core/by-ext [".lc"])
+                             (map core/tmppath))
+              out-files (map #(.replaceAll % "\\.lc$" ".uc") in-files)]
+          (doseq [[in out] (transpose in-files out-files)]
+            (compile-lc* in out))
+          (-> fileset
+              (core/add-resource tmp)
+              core/commit!
+              next-task))))))
+```
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
 [Clojure transducers]: http://clojure.org/transducers
