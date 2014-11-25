@@ -327,8 +327,8 @@ case.
 
 ```clojure
 (require
-  '[clojure.java.io :as io]
-  '[boot.core       :as core])
+  '[boot.core       :as c]
+  '[clojure.java.io :as io])
   
 (defn compile-lc!
   [in-file out-file]
