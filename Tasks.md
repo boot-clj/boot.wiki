@@ -72,7 +72,9 @@ From top to bottom:
    directories managed by boot whenever they are modified. Note that the
    actual project directories are not on the JVM's classpath–only these
    temporary directories are. This effectively decouples the project files
-   from the classpath.
+   from the classpath. _Note that this is not the `watch` task. This is a
+   background thread used internally by boot and does not initiate a build
+   when files change._
 
 3. **Initial fileset object** – When a build is started an initial fileset
    object is created by boot and populated with the project files in the
