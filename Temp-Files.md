@@ -74,8 +74,8 @@ a transformation:
 
 In any case, the JARs on the classpath cannot be modified and the environment
 is simply the result of evaluating Clojure expressions; Lisp already provides
-the abstractions we need there. It is not clear, however, exactly how the
-<samp><em>F</em></samp>s become <samp><em>F’</em></samp>s.
+the abstractions we need. It is not clear, however, exactly how
+<samp><em>F</em> &rarr; <em>F’</em></samp> in a functional way.
 
 ### The Boot Fileset
 
