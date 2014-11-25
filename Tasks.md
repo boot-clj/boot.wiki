@@ -67,6 +67,13 @@ From top to bottom:
    the resource, source, and asset directories which are read-only (boot never
    molests these files in any way or creates files here).
 
+2. **Directory watch service** – Uses the native filesystem events API to
+   monitor the project directories. Project files are copied into temporary
+   directories managed by boot whenever they are modified. Note that the
+   actual project directories are not on the JVM's classpath–only these
+   temporary directories are. This effectively decouples the project files
+   from the classpath.
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
