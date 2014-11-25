@@ -95,7 +95,7 @@ From top to bottom:
 
 6. **Middleware post-processing** – Finally, as the fileset percolates back up
    through the middleware layers, each handler has an opportunity to perform
-   some side effects. _Tasks don't modify the fileset in this phase._
+   side effects, if applicable. _Tasks don't modify the fileset in this phase._
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
