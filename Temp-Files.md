@@ -347,14 +347,16 @@ Fileset operations return new immutable fileset objects.
 
 #### Sync Fileset to Disk
 
-The fileset may be "synced" to the filesystem at any time. This rebuilds the
-underlying directories based on the state of the immutable fileset object.
+The fileset may be "synced" to the filesystem at any time. This is the only
+way for tasks to effect mutation of the classpath or communicate files to
+other tasks in the pipeline.
 
 <dl>
   <dt><samp>(commit! fs)</samp></dt>
   <dd>
     Syncs the underlying managed directories with the immutable fileset object
-    <code>fs</code>. Returns the fileset object.
+    <code>fs</code>, rebuilding the underlying directories according to its
+    internal state. Returns the fileset object.
   </dd>
 </dl>
 
