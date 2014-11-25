@@ -340,17 +340,16 @@ case.
   "Compile .lc files."
   []
   (let [tmp (c/temp-dir!)]
-    (fn middleware [next-handler]
-      (fn handler [fileset]
-        (c/empty-dir! tmp)
-        (let [in-files (->> fileset
-                            c/input-files
-                            (c/by-ext [".lc"]))]
-          (doseq [in in-files]
-            (let [out-path (-> (c/tmppath in)
-                               (.replaceAll "\\.lc$" ".uc"))]
-              (compile-lc! (c/file in) (io/file tmp out-path))))
-          (-> fileset (c/add-resource tmp) c/commit! next-handler))))))
+    (c/with-pre-wrap fileset
+      (c/empty-dir! tmp)
+      (let [in-files (->> fileset
+                          c/input-files
+                          (c/by-ext [".lc"]))]
+        (doseq [in in-files]
+          (let [out-path (-> (c/tmppath in)
+                             (.replaceAll "\\.lc$" ".uc"))]
+            (compile-lc! (c/file in) (io/file tmp out-path))))
+        (-> fileset (c/add-resource tmp) c/commit!)))))
 ```
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
