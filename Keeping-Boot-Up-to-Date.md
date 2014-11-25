@@ -3,8 +3,6 @@ Boot consists of two parts: the `boot.sh` or `boot.exe` executable and the core 
 > Boot is currently alpha status, so you may need to re-download the executable from time to time 
 > until we cut a stable release.
 
-Latest release: [![Clojars Project](http://clojars.org/boot/latest-version.svg)](https://clojars.org/boot)
-
 ### Which Version Do I Have?
 
 To see which version of boot you're running:
