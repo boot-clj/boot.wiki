@@ -286,9 +286,12 @@ directories where the fileset is persisted.
   <dt><samp>(user-dirs fs)</samp></dt>
   <dd>
     Returns a set of <code>java.io.File</code> objects corresponding to the
-    user's source, resource, and asset directories. Note that these are not
+    user's source, resource, and asset directories.
+    <blockquote>
+    Note that these are not
     the actual user directories–they are temp dirs that are kept in sync with
     the user's project directories.
+    </blockquote>
   </dd>
 
   <dt><samp>(input-dirs fs)</samp></dt>
