@@ -48,7 +48,8 @@ In boot tasks provide the middleware functionality.
 
 * **Handlers process a fileset** – immutable [[fileset|Temp-Files]] objects
   serve the role of Ring's request and response maps. Handlers expect a fileset
-  when called and return a fileset (the result of applying the next handler).
+  when called and return a fileset (the result of applying the next handler,
+  usually).
 
 ![][fileset diagram]
 
