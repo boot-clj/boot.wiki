@@ -368,7 +368,8 @@ the interesting stuff happens:
 1. First, we obtain a temporary directory in which the task can create files.
    This is bound locally and closed over by the middleware the task returns,
    so the task can reuse the temp dir across build iterations.
-2. Following the [Ring servlet] pattern our task returns middleware.
+2. Following the [Ring servlet] pattern our task returns middleware, and
+   middleware return handlers.
 3. Inside the handler, the first thing we do is empty the temp dir, ensuring
    that stale files from previous builds are removed. A more sophisticated
    implementation might instead track dependencies and recompile only the
