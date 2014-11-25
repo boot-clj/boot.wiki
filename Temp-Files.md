@@ -346,9 +346,9 @@ case.
                           c/input-files
                           (c/by-ext [".lc"]))]
         (doseq [in in-files]
-          (let [out-path (-> (c/tmppath in)
-                             (.replaceAll "\\.lc$" ".uc"))]
-            (compile-lc! (c/file in) (io/file tmp out-path))))
+          (let [out (-> (c/tmppath in)
+                        (.replaceAll "\\.lc$" ".uc"))]
+            (compile-lc! (c/file in) (io/file tmp out))))
         (-> fileset (c/add-resource tmp) c/commit!)))))
 ```
 
