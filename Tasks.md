@@ -53,6 +53,9 @@ In boot tasks provide the middleware functionality.
 
 ![][fileset diagram]
 
+The diagram above illustrates how a pipeline of task middleware processes a
+build.
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
