@@ -245,8 +245,8 @@ The fileset is a tree of `TmpFile` objects. **The underlying files are read-only
   <dd>Returns the path of <code>f</code> relative to its containing temp dir.</dd>
 
   <dt><samp>(tmpfile f)</samp></dt>
-  <dd>Returns the underlying <code>java.io.File</code> object corresponding to
-      the temp file <code>f</code>.</dd>
+  <dd>Returns the underlying <code>java.io.File</code> object for the temp file
+  <code>f</code>.</dd>
 </dl>
 
 #### Fileset Query
