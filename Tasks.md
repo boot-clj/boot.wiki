@@ -43,6 +43,8 @@ In boot tasks provide the middleware functionality.
 
 * **Middleware return handlers** – they can be composed with `comp`.
 
+* **Handlers process a fileset** – the equivalent of Ring's immutable maps.
+
 ![][fileset diagram]
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
