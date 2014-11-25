@@ -387,7 +387,7 @@ the interesting stuff happens:
    1. Get a reference to the underlying source file.
    2. Get the path of the source file relative to the fileset root.
    3. Compute the path of the output file relative to the temp dir.
-   4. Create the output file in the temp dir with the computed relative path.
+   4. Create an output file in the temp dir with the computed relative path.
    5. Invoke the compiler to compile the source file.
 8. At this point the temp dir contains the compiled `.uc` files, but they are
    not yet incorporated into the fileset object.
