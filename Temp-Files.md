@@ -108,6 +108,15 @@ fileset objects.
 
 ![][fileset diagram]
 
+The fileset lifecycle goes something like this:
+
+1. **Receive** – handler is passed an immutable fileset as its argument.
+2. **Query** – handler obtains a set of files to process from the fileset.
+3. **Work** – handler performs some operation, creating files in temp dirs.
+4. **Add** – add temp files to fileset, obtaining a new immutable value.
+5. **Commit** – sync the underlying filesystem dirs to the fileset.
+6. **Next** – call the next handler, passing it the new immutable fileset.
+
 The middleware approach combined with the immutable fileset messaging between
 handlers provides a basis for creating powerful, composable modules.
 
@@ -122,11 +131,6 @@ The fileset abstraction has a number of desirable characteristics:
 These characteristics allow boot to exploit efficiencies such as the use of
 hard links, structural sharing, and copying without exposing implementation
 details to the rest of the program.
-
-* **Filesets are snapshots of the classpath boot is building**: they contain
-  the files that will end up in the JAR or the classpath of the application
-  and cleanly separate build files from those that will end up in the final
-  artifacts.
 
 ## Definitions
 
@@ -215,15 +219,6 @@ with the filesystem. The fileset object is:
 * **Transactional** – the filesystem can be synced to the fileset at any time.
 * **Overlay** – files in the fileset are identified by unique paths relative
   to the fileset root.
-
-The fileset lifecycle goes something like this:
-
-1. **Receive** – handler is passed an immutable fileset as its argument.
-2. **Query** – handler obtains a set of files to process from the fileset.
-3. **Work** – handler performs some operation, creating files in temp dirs.
-4. **Add** – add temp files to fileset, obtaining a new immutable value.
-5. **Commit** – sync the underlying filesystem dirs to the fileset.
-6. **Next** – call the next handler, passing it the new immutable fileset.
 
 ## Fileset & Temp Dirs API
 
