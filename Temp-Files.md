@@ -326,9 +326,10 @@ the `.lc` extension to `.uc` by converting all lower case characters to upper
 case.
 
 ```clojure
-(require
-  '[boot.core       :as c]
-  '[clojure.java.io :as io])
+(ns acme.boot-lc
+  (:require
+    [boot.core       :as c]
+    [clojure.java.io :as io]))
   
 (defn compile-lc!
   [in-file out-file]
