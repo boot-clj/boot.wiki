@@ -59,7 +59,7 @@ delineated. Most of the time the bootstrapping process will be extended (via
 [[Tasks]]) to set things up and launch a specific application or build specific
 artifacts.
 
-This process can be described as a transformation:
+This process of creating an artifact for deployment or distribution can be described as a transformation:
 
 <samp>
   <em>J<sub>cp</sub></em> + <em>F<sub>cp</sub></em> + <em>F<sub>asset</sub></em> + <em>E</em>
@@ -67,7 +67,7 @@ This process can be described as a transformation:
   <em>J<sub>cp</sub></em> + <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em> + <em>E’</em>
 </samp>
 
-In any case, the JARs on the classpath can not be modified and the environment
+In any case, the JARs on the classpath cannot be modified and the environment
 is simply the result of evaluating Clojure expressions; Lisp already provides
 the abstractions we need there. Files, however, remain a sticking point in most
 systems.
@@ -95,9 +95,9 @@ or, equivalently:
 
 Note that the operations on fileset values return new values.
 
-> The underlying filesystem is not, of course, immutable. The fileset
-> protocol provides a `commit!` method to sync the filesystem with an
-> in-memory filesystem object.
+> The underlying filesystem is not immutable. The fileset
+> protocol provides a `commit!` method to sync a given immutable 
+> fileset with the underlying mutable filesystem.
 
 ### The Task Model
 
