@@ -346,19 +346,19 @@ case.
 (c/deftask lc
   "Compile .lc files."
   []
-  (let [tmp (c/temp-dir!)]
-    (fn middleware [next-handler]
+  (let [tmp (c/temp-dir!)] ; [1]
+    (fn middleware [next-handler] ; [2]
       (fn handler [fileset]
-        (c/empty-dir! tmp)
-        (let [in-files (c/input-files fileset)
-              lc-files (c/by-ext [".lc"] in-files)]
-          (doseq [in lc-files]
+        (c/empty-dir! tmp) ; [3]
+        (let [in-files (c/input-files fileset) ; [4]
+              lc-files (c/by-ext [".lc"] in-files)] ; [5]
+          (doseq [in lc-files] ; [6]
             (let [in-file  (c/tmpfile in)
                   in-path  (c/tmppath in)
                   out-path (lc->uc in-path)
                   out-file (io/file tmp out-path)]
               (compile-lc! in-file out-file))))
-        (next-handler (c/commit! (c/add-resource fileset tmp)))))))
+        (next-handler (c/commit! (c/add-resource fileset tmp))))))) ; [7]
 ```
 
 The first two functions are just helper functions, representing processes that
