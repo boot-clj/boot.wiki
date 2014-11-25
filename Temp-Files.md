@@ -93,7 +93,7 @@ The file-related parts of the process above can be described as:
   <em>F’<sub>cp</sub></em> + <em>F’<sub>asset</sub></em>
 </samp>
 
-or, equivalently:
+or, equivalently, as a chain of:
 
 <samp>
   <em>fileset</em> &rarr; <code>FILESET OPERATION</code> &rarr; <em>fileset’</em>
