@@ -104,17 +104,7 @@ From top to bottom:
 
    _Tasks don't modify the fileset during the post-processing phase._
 
-Tasks are first-class Clojure objects–functions, to be precise. There is no
-hidden magic or fancy footwork involved. As such, they are as flexible as Lisp.
 
-| Leiningen   | Boot  |
-|-------------|-------|
-| tasks       | tasks |
-| subtasks    | tasks |
-| plugins     | tasks |
-| middleware  | tasks |
-| profiles    | tasks |
-| injections  | tasks |
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
