@@ -283,12 +283,9 @@ directories where the fileset is persisted. **These directories are read-only.**
   <dt><samp>(user-dirs fs)</samp></dt>
   <dd>
     Returns a set of <code>java.io.File</code> objects corresponding to the
-    user's source, resource, and asset directories.
-
-    <blockquote>
-      <b>Note:</b> these are not the actual user directories–they are temp
-      dirs that are kept in sync with the user's project directories.
-    </blockquote>
+    user's source, resource, and asset directories. <em>These are not the
+    actual user directories–they are temp dirs that boot keeps synced with
+    the user's project directories.</em>
   </dd>
 
   <dt><samp>(input-dirs fs)</samp></dt>
