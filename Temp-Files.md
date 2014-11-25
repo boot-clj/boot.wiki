@@ -96,8 +96,9 @@ or, equivalently:
 Note that the operations on fileset values return new values.
 
 > The underlying filesystem is not immutable. The fileset
-> protocol provides a `commit!` method to sync a given immutable 
-> fileset with the underlying mutable filesystem.
+> protocol provides a `commit!` method to sync a given immutable
+> fileset with the underlying mutable filesystem. This overwrites
+> the files on disk to reflect the state of the fileset object.
 
 ### The Task Model
 
