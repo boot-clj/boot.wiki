@@ -39,9 +39,9 @@ What's so great about this setup?
 
 In boot tasks provide the middleware functionality.
 
-* **Tasks are middleware factories** – functions that return middleware. The
-  task may take configuration arguments and create state that is closed over
-  by the middleware they return.
+* **Tasks are middleware factories** – functions that return middleware. They
+  may take configuration arguments and create state that is closed over by the
+  middleware they return.
 
 * **Middleware return handlers** – they can be composed with `comp`.
 
