@@ -368,20 +368,26 @@ the interesting stuff happens:
 1. First, we obtain a temporary directory in which the task can create files.
    This is bound locally and closed over by the middleware the task returns,
    so the task can reuse the temp dir across build iterations.
+
 2. Following the [Ring servlet] pattern our task returns middleware, and
    middleware return handlers.
+
 3. Inside the handler, the first thing we do is empty the temp dir, ensuring
    that stale files from previous builds are removed. A more sophisticated
    implementation might instead track dependencies and recompile only the
    source files that have changed, but for simplicity we will just rebuild
    everything.
+
 4. We query the fileset, obtaining a set of input files. (This is a build-type
    task, so we consume files with the input role.)
+
 5. We then filter the input files, keeping only the `.lc` files–the sources we
    will be compiling.
+
 6. Then, for each `.lc` file we create a corresponding file in the temp dir,
    such that the file in the temp dir has the same relative path, and compile
    the `.lc` file.
+
 7. At this point the temp dir contains the compiled `.uc` files. We add these
    to the fileset object's resource component, commit the changes to disk, and
    pass the resulting immutable fileset object to the next task handler and 
