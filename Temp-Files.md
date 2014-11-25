@@ -238,8 +238,7 @@ directories provided by boot.
 
 #### TmpFiles
 
-The fileset is a tree of `TmpFile` objects. **Remember: the underlying files
-are read-only.**
+The fileset is a tree of `TmpFile` objects. **The underlying files are read-only.**
 
 <dl>
   <dt><samp>(tmppath f)</samp></dt>
