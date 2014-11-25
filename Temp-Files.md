@@ -268,6 +268,12 @@ Obtain temp files from the fileset by their roles.
   </dd>
 </dl>
 
+It is also possible to obtain references to the underlying boot-managed temp
+directories where the fileset is persisted.
+
+> **Warning**: These directories should be considered read-only. Creating or
+> modifying files or subdirectories here will result in undefined behavior.
+
 #### Manipulate Fileset
 
 Fileset operations return new immutable fileset objects.
