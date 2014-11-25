@@ -60,12 +60,12 @@ macro.
 
 From top to bottom:
 
-1. The blue folders represent the various directories containing build files
-   that comprise the project. These are divided into two categories: the target
-   directory is write-only (boot only creates final artifacts here, it never
-   reads from any files this directory contains), and the resource, source,
-   and asset directories which are read-only (boot never molests these files
-   in any way or creates files here).
+1. **Project directories** – The blue folders represent the various directories
+   containing build files that comprise the project. These are divided into
+   two categories: the target directory is write-only (boot only creates final
+   artifacts here, it never reads from any files this directory contains), and
+   the resource, source, and asset directories which are read-only (boot never
+   molests these files in any way or creates files here).
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
