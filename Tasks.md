@@ -79,9 +79,10 @@ From top to bottom:
    files change._
 
 3. **Initial fileset object** – When a build is started an initial fileset
-   object is created by boot and populated with the project files in the
-   temporary directories. This initial fileset is passed to the outermost
-   middleware in the build pipeline for processing.
+   object is created by boot and populated with project files from the
+   temporary directories (only those files that are part of the project; no
+   files created by previous builds are included). This initial fileset is
+   passed to the outermost middleware in the build pipeline for processing.
 
 4. **Middleware processing** – Each layer of middleware is passed a fileset object for processing. New files are created in anonymous temporary directories
    that are local to the task and managed by boot. These files can be added to
