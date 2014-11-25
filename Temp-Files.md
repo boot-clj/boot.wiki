@@ -343,9 +343,9 @@ case.
     (fn middleware [next-handler]
       (fn handler [fileset]
         (c/empty-dir! tmp)
-        (let [in-files  (->> fileset
-                             c/input-files
-                             (c/by-ext [".lc"]))]
+        (let [in-files (->> fileset
+                            c/input-files
+                            (c/by-ext [".lc"]))]
           (doseq [in in-files]
             (let [out-path (-> (c/tmppath in)
                                (.replaceAll "\\.lc$" ".uc"))]
