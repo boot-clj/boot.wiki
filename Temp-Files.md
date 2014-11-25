@@ -389,8 +389,8 @@ the interesting stuff happens:
    3. Compute the path of the output file relative to the temp dir.
    4. Create a `java.io.File` object for the compiler to write to.
    5. Invoke the compiler to compile the source file.
-8. At this point the temp dir contains the compiled `.uc` files, but the
-   fileset object does not include them.
+8. At this point the temp dir contains the compiled `.uc` files, but they are
+   not yet incorporated into the fileset object.
 9. We add the contents of the temp dir to the resources component of the
    fileset, obtaining a new fileset value.
 10. We commit the new fileset to disk, syncing the underlying boot-managed
