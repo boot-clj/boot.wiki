@@ -279,7 +279,7 @@ Obtain temp files from the fileset by their roles.
 It is also possible to obtain references to the underlying boot-managed temp
 directories where the fileset is persisted.
 
-> **Warning**: These directories should be considered read-only. Creating or
+> **Warning:** These directories should be considered read-only. Creating or
 > modifying files or subdirectories here will result in undefined behavior.
 
 <dl>
@@ -288,7 +288,7 @@ directories where the fileset is persisted.
     Returns a set of <code>java.io.File</code> objects corresponding to the
     user's source, resource, and asset directories.
     <blockquote>
-    Note that these are not
+    <b>Note:</b> that these are not
     the actual user directories–they are temp dirs that are kept in sync with
     the user's project directories.
     </blockquote>
