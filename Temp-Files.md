@@ -388,8 +388,7 @@ the interesting stuff happens:
 7. Then, we compile each of the filtered input files, producing output files
    in the temp dir.
 
-   1. Obtain a reference to the underlying source file so the compiler can
-      read it.
+   1. Get a reference to the underlying source file.
 
    2. Get the path of the source file relative to the fileset root.
 
