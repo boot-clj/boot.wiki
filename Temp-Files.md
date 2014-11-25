@@ -255,6 +255,14 @@ These files are read-only; they're not directly writable by tasks.
 Obtain temp files from the fileset by their roles.
 
 <dl>
+  <dt><samp>(user-files fs)</samp></dt>
+  <dd>
+    Returns a set of <code>TmpFile</code> objects corresponding to files in
+    <code>fs</code> that were created by the user as part of the project. Note
+    that these are not the actual files from the project–they are temp files
+    that are kept in sync with the user's files.
+  </dd>
+
   <dt><samp>(input-files fs)</samp></dt>
   <dd>
     Returns a set of <code>TmpFile</code> objects corresponding to files in
@@ -270,6 +278,28 @@ Obtain temp files from the fileset by their roles.
 
 It is also possible to obtain references to the underlying boot-managed temp
 directories where the fileset is persisted.
+
+<dl>
+  <dt><samp>(user-dirs fs)</samp></dt>
+  <dd>
+    Returns a set of <code>java.io.File</code> objects corresponding to the
+    user's source, resource, and asset directories. Note that these are not
+    the actual user directories–they are temp dirs that are kept in sync with
+    the user's project directories.
+  </dd>
+
+  <dt><samp>(input-dirs fs)</samp></dt>
+  <dd>
+    Returns a set of <code>java.io.File</code> objects corresponding to
+    directories in <code>fs</code> containing files with the input role.
+  </dd>
+
+  <dt><samp>(output-dirs fs)</samp></dt>
+  <dd>
+    Returns a set of <code>java.io.File</code> objects corresponding to
+    directories in <code>fs</code> containing files with the output role.
+  </dd>
+</dl>
 
 > **Warning**: These directories should be considered read-only. Creating or
 > modifying files or subdirectories here will result in undefined behavior.
