@@ -227,6 +227,9 @@ with the filesystem. The fileset object is:
 * **Overlay** – files are identified by unique paths relative to the fileset
   root.
 
+> **Note:** Fileset operations below may perform hidden side effects. None of
+> the following API is intended for use inside STM transactions.
+
 ## Fileset & Temp Dirs API
 
 The functions that make up the temp dirs API are all in the [boot.core](https://github.com/boot-clj/boot/blob/master/boot/core/src/boot/core.clj)
