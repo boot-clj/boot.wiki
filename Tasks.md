@@ -13,4 +13,4 @@ having to know or care how to perform this work correctly.
 This kind of build process demands a highly flexible, composable architecture.
 Ideally, the build process consists of self-contained, modular components that
 can be combined in different ways to achieve the specific build process that's
-needed for a specific project.
+needed for the specific project at hand.
