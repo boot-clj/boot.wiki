@@ -17,8 +17,8 @@ ways to handle the specific requirements of the project at hand.
 ## Overview
 
 Boot adopts a model based on another architecture that has proven itself to
-be flexible, powerful, and modular in demanding real-world use: [Ring][Ring
-servlet] middleware.
+be flexible, powerful, and modular in demanding real-world use: [Ring][Ring servlet]
+middleware.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
