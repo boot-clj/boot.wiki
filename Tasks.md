@@ -10,10 +10,9 @@ or library into a package that can be easily consumed. It is important to do
 as much of this work as possible at build time, as this frees consumers from
 having to know or care how to perform this work correctly.
 
-This kind of build process demands a highly flexible, composable architecture.
-Ideally, the build process consists of self-contained, modular components that
-can be combined in different ways to achieve the specific build process that's
-needed for the specific project at hand.
+This demands a highly flexible, composable architecture. Ideally, the build
+process consists of self-contained, modular components that can be combined
+in different ways to handle the specific requirements of the project at hand.
 
 ## Overview
 
