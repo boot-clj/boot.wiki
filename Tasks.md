@@ -37,6 +37,12 @@ What's so great about this setup?
   handlers occurrs via immutable request/response maps. A handler neither
   knows nor cares what the next handler in the stack does or how it operates.
 
+In boot tasks provide the middleware functionality.
+
+* **Tasks are middleware factories** – functions that return middleware.
+
+* **Middleware take and return handlers** – middleware are composed using `comp`.
+
 ![][fileset diagram]
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
