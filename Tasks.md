@@ -305,7 +305,9 @@ next handler repeatedly:
             (.printStackTrace error)))))))
 ```
 
-There are a couple of interesting things to notice about this task:
+The annotated lines in the above task serve to reset the boot environment
+between iterations. Control tasks need to perform this operation explicitly
+because unlike normal tasks, they do not return control back up the stack.
 
 1. **<samp>reset-build!</samp>** – restores boot's internal warning counters
    etc. to initial states in preparation for the next build iteration.
