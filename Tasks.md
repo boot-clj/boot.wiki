@@ -155,11 +155,9 @@ All tasks have the following anatomical structure:
 
 Boot tasks are intended to be used from the command line, from a REPL, in the
 project's `build.boot` file, or from regular Clojure namespaces. This requires
-support for two conceptually different calling conventions:
+support for two conceptually different calling conventions: with command line
+options and optargs, and as s-expressions with argument values.
 
-* **Command line** – long and short options, option arguments.
-
-* **Lisp expression** – function calls, argument values.
 
 ## The Null Task
 
