@@ -166,6 +166,9 @@ options and optargs, and as s-expressions with argument values.
   (prn {:an-option an-option, :other-option other-option})
   identity)
 ```
+```bash
+$ boot options -a foo -o bar
+```
 
 
 ## The Null Task
