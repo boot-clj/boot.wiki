@@ -217,7 +217,8 @@ The `with-post-wrap` macro eliminates some boilerplate:
 ```
 
 The macro passes the incoming fileset object to the next handler, binds the
-result, evaluates the body, and returns the bound result back up the stack.
+result, evaluates the body for side effects, and returns the bound result back
+up the stack.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
