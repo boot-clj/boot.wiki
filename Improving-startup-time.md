@@ -6,7 +6,7 @@ In the meantime, users can set options locally to significantly improve boot's s
 
 ### Alan's Tests
 
-On 11/126/2014 I tried three different `BOOT_JVM_OPTIONS` using the following setup:
+On 11/26/2014 I tried three different `BOOT_JVM_OPTIONS` using the following setup:
 
 * MacBookPro10,2 running OS X 10.10.1
 * Java 1.8.0_25
