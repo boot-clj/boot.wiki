@@ -166,8 +166,8 @@ Pre tasks have the following structure:
   "A pre task."
   [...]
   (let [...]
-    (fn middleware [next-handler]
-      (fn handler [fileset]
+    (fn [next-handler]
+      (fn [fileset]
         ... ; work is done here
         (next-handler (commit! (... fileset)))))))
 ```
@@ -197,8 +197,8 @@ Post tasks generally look like this:
   "A post task."
   [...]
   (let [...]
-    (fn middleware [next-handler]
-      (fn handler [fileset]
+    (fn [next-handler]
+      (fn [fileset]
         (let [result (next-handler fileset)]
           ... ; side effects are performed here
           result)))))
