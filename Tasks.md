@@ -106,7 +106,10 @@ From top to bottom:
 
 ### The Role of Tasks in Boot
 
-What roles are appropriate for tasks to perform in boot? Pretty much everything!
+What roles are appropriate for tasks to perform in boot? Just about any
+process or operation can be provided as a task. The functionality of Leiningen
+tasks, subtasks, plugins, middleware, profiles, injections, etc. can all be
+implemented in boot by simply writing a task.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
