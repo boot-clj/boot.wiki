@@ -158,6 +158,7 @@ project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions: with command line
 options and optargs, and as s-expressions with argument values.
 
+The `deftask` macro defines functions that can be called either way.
 
 ## The Null Task
 
