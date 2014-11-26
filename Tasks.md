@@ -121,16 +121,17 @@ of best-practices to follow.
 A typical task will have the following structure:
 
 ```clojure
-(deftask foop
-  "Task docstring."
-  []
-  (let []
-    (fn middleware [next-handler]
-      (fn handler [fileset]
-        ...
-        (let [result (next-handler fileset)]
-          ...
-          result)))))
+(deftask foop                                   ; [1]
+  "Task docstring."                             ; [2]
+  [...]                                         ; [3]
+  (let [...]                                    ; [4]
+    (fn middleware [next-handler]               ; [5]
+      (fn handler [fileset]                     ; [6]
+        ...                                     ; [7]
+        (let [fileset' (... fileset)            ; [8]
+              result   (next-handler fileset')] ; [9]
+          ...                                   ; [10]
+          result)))))                           ; [11]
 ```
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
