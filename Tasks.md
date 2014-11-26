@@ -220,6 +220,44 @@ The macro passes the incoming fileset object to the next handler, binds the
 result, evaluates the body for side effects, and returns the bound result back
 up the stack.
 
+### Pre-Post Composition
+
+Tasks that work in both pre and post phases may sometimes be decomposed into
+separate pre and post tasks:
+
+```clojure
+(deftask pre-post1
+  "A pre-post task."
+  [...]
+  (let [...]
+    (fn [next-handler]
+      (fn [fileset]
+        ... ; work is done here
+        (let [fileset' (... fileset)
+              fileset' (commit! fileset')
+              result   (next-handler fileset')]
+          ... ; side effects are performed here
+          result)))))
+```
+
+can be decomposed into two separate tasks:
+
+```clojure
+(deftask pre-post1
+  "A pre-post task."
+  [...]
+  (let [...]
+    (comp
+      (with-pre-wrap fileset
+        ... ; work is done here
+        (commit! (... fileset)))
+      (with-post-wrap fileset
+        ... ; side effects are performed here
+        ))))
+```
+
+This sometimes results in cleaner code, but sometimes this does not.
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
