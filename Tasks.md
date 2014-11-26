@@ -174,10 +174,11 @@ a function that is equivalent to `clojure.core/identity`.
 
 Most tasks do their work either before or after calling the next task in the
 stack. These are called _pre_ and _post_ tasks. Boot provides macros that make
-creating these kinds of tasks easier by eliminating some boilerplate. They
-also inject assertions that ensure that fileset objects are correctly passed
-down the stack and that the fileset is not manipulated as it percolates back
-up through the middleware.
+creating these kinds of tasks easier by eliminating some boilerplate.
+
+They also inject assertions that ensure that fileset objects are correctly
+passed down the stack and that the fileset is not manipulated as it percolates
+back up through the middleware.
 
 ### Pre Tasks
 
