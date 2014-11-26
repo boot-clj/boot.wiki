@@ -306,8 +306,9 @@ next handler repeatedly:
 ```
 
 The annotated lines above serve to reset the build state between iterations.
-Control tasks need to perform this operation explicitly because unlike normal
-tasks, they do not return control back up the stack.
+Normally, this is handled automatically by boot. Control tasks, however, need
+to perform these operations explicitly because unlike normal tasks they do not
+return control back up the stack.
 
 1. **<samp>reset-build!</samp>** – restores boot's internal warning counters
    etc. to initial states in preparation for the next build iteration.
