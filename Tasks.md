@@ -176,6 +176,14 @@ boot.user=> (options "-a" "foo")
 boot.user=> (options :an-option :foo)
 {:an-option :foo}
 ```
+```clojure
+boot.user=> (options "-ccfa" "foo")
+{:counter 2, :flag true, :an-option :foo}
+```
+```clojure
+boot.user=> (options :counter 2, :flag true, :an-option :foo)
+{:counter 2, :flag true, :an-option :foo}
+```
 
 
 ## The Null Task
