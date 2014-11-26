@@ -295,8 +295,9 @@ next handler repeatedly:
     (fn [fileset]
       (while true
         (Thread/sleep 5000)
-        (try (next-handler (commit! fileset))
-             (catch Throwable t (.printStackTrace t)))))))
+        (reset-build!)
+        (try (next-handler (commit! (reset-fileset! fileset)))
+             (catch Throwable error (.printStackTrace error)))))))
 ```
 
 There are a few interesting things to notice about this task:
