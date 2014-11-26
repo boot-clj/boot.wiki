@@ -154,7 +154,35 @@ All tasks have the following anatomical structure:
 ## Pre and Post Tasks
 
 Most tasks do their work either before or after calling the next task in the
-pipeline. These are called _pre_ and _post_ tasks.
+pipeline. These are called _pre_ and _post_ tasks. Boot provides macros that
+make creating these tasks easier by eliminating some boilerplate.
+
+Pre tasks have the following structure:
+
+```clojure
+(deftask pre1
+  "A pretask."
+  [...]
+  (let [...]
+    (fn middleware [next-handler]
+      (fn handler [fileset]
+        ... ; work is done here
+        (next-handler (commit! (... fileset)))))))
+```
+
+Post tasks generally look like this:
+
+```clojure
+(deftask post1
+  "A pretask."
+  [...]
+  (let [...]
+    (fn middleware [next-handler]
+      (fn handler [fileset]
+        (let [result (next-handler fileset)]
+          ... ; work is done here
+          result)))))
+```
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
