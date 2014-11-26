@@ -104,7 +104,9 @@ From top to bottom:
 
    _Tasks don't modify the fileset during the post-processing phase._
 
+### The Role of Tasks in Boot
 
+Foop.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
