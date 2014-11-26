@@ -129,9 +129,10 @@ All tasks have the following anatomical structure:
       (fn handler [fileset]                     ; [6]
         ...                                     ; [7]
         (let [fileset' (... fileset)            ; [8]
-              result   (next-handler fileset')] ; [9]
-          ...                                   ; [10]
-          result)))))                           ; [11]
+              fileset' (commit! fileset')       ; [9]
+              result   (next-handler fileset')] ; [10]
+          ...                                   ; [11]
+          result)))))                           ; [12]
 ```
 
 1. **The <samp>deftask</samp> macro** – defines a task. Similar to Clojure's
@@ -145,6 +146,14 @@ All tasks have the following anatomical structure:
 7. **Pre-processing** – tasks can process files from the fileset and create
    their own files in temporary directories. Most build tasks do their work
    here.
+8. **Fileset operations** – files created during the build can be added to the
+   fileset object, obtaining a new, immutable fileset.
+9. **Commit fileset** – syncs the underlying filesystem to the state of the
+   immutable fileset object.
+10. **Call next handler** – this passes control to the next handler, producing
+    the result that this handler will return up the stack later.
+10. **Post-processing** – tasks can perform side effects here. Access to the
+    final state of the build is provided via the fileset object 
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
