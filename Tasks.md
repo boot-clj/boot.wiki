@@ -125,10 +125,8 @@ A typical task will have the following structure:
   "Task docstring."
   []
   (let []
-    (fn middleware
-      [next-handler]
-      (fn handler
-        [fileset]
+    (fn middleware [next-handler]
+      (fn handler [fileset]
         ...
         (let [result (next-handler fileset)]
           ...
