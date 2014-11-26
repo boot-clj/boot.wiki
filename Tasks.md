@@ -168,8 +168,7 @@ You could write one:
 ```
 
 Conveniently, there already is such a thing: [clojure.core/identity][identity].
-That is to say, `(null-task)` evaluates to a function that does the same thing
-as `clojure.core/identity`.
+That is to say, `(null-task)` evaluates to a function equivalent to `clojure.core/identity`.
 
 ## Pre and Post Tasks
 
