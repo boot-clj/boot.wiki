@@ -143,7 +143,8 @@ All tasks have the following anatomical structure:
 5. **Middleware** – middleware take the next handler function as arguments.
 6. **Handler** – handlers take immutable fileset objects as arguments.
 7. **Pre-processing** – tasks can process files from the fileset and create
-   their own files in temporary directories provided by boot.
+   their own files in temporary directories. Most build tasks do their work
+   here.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
