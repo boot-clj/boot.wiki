@@ -143,7 +143,7 @@ All tasks have the following anatomical structure:
 6. **Handler** – handlers take immutable fileset objects as arguments.
 7. **Pre-processing** – build tasks will do most of their work here.
 8. **Fileset operations** – files can be added or removed to obtain a new fileset.
-9. **Commit fileset** – syncs the underlying filesystem to the fileset object.
+9. **Commit to disk** – the underlying filesystem is synced to the fileset object.
 10. **Call next handler** – the next handler continues the build process.
 11. **Post-processing** – tasks can perform only side effects here.
 12. **Return** – the next handler's result is passed back up the stack.
