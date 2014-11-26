@@ -151,6 +151,11 @@ All tasks have the following anatomical structure:
 11. **Post-processing** – tasks can perform only side effects here.
 12. **Return** – the next handler's result is passed back up the stack.
 
+## Argument DSL
+
+Boot tasks are intended to be used from the command line, from a REPL, in the
+project's `build.boot` file, or from regular Clojure namespaces.
+
 ## The Null Task
 
 A decent starting point in the exploration of tasks is the _null task_–a task
