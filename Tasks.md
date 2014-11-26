@@ -158,7 +158,11 @@ project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions: with command line
 options and optargs, and as s-expressions with argument values.
 
-The `deftask` macro defines functions that can be called either way.
+The `deftask` macro defines functions that can be called either way:
+
+* **Tasks are functions of keyword arguments only** – this establishes a direct
+  correspondence between sexp and cli calling (cli long option names map to
+  sexp keyword options).
 
 ## The Null Task
 
