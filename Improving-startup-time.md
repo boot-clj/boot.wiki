@@ -9,7 +9,7 @@ In the meantime, users can set options locally to significantly improve boot's s
 On 11/26/2014 I tried three different `BOOT_JVM_OPTIONS` using the following setup:
 
 * MacBookPro10,2 running OS X 10.10.1
-* Java 1.8.0_25
+* Oracle JDK 1.8.0_25
 * boot 2.0.0-pre27
 
 I started boot 10 times for each option value and averaged the results.  The snippet I ran to test was:
