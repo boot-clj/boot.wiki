@@ -240,7 +240,7 @@ separate pre and post tasks:
           result)))))
 ```
 
-can be decomposed into two separate tasks:
+could be rewritten as:
 
 ```clojure
 (deftask pre-post1
