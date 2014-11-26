@@ -157,7 +157,7 @@ Boot tasks are intended to be used from the command line, from a REPL, in the
 project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions:
 
-* **Command line**
+* **Command line** – long and short options, option arguments read as strings
 
 * **Lisp expression**
 
