@@ -116,7 +116,7 @@ The rest of this document will demonstrate how these various patterns translate
 to the world of tasks, and some general guidelines are presented as a basic set
 of best-practices to follow.
 
-## Define a Task
+## The Anatomy of a Task
 
 Foop.
 
