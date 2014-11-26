@@ -151,6 +151,11 @@ All tasks have the following anatomical structure:
 11. **Post-processing** – tasks can perform only side effects here.
 12. **Return** – the next handler's result is passed back up the stack.
 
+## Pre and Post Tasks
+
+Most tasks do their work either before or after calling the next task in the
+pipeline. These are called _pre_ and _post_ tasks.
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
