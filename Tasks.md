@@ -115,6 +115,10 @@ The rest of this document will demonstrate how these various patterns translate
 to the world of tasks, and some general guidelines are presented as a basic set
 of best-practices to follow.
 
+## Define a Task
+
+Foop.
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
