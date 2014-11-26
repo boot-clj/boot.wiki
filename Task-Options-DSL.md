@@ -39,6 +39,18 @@ boot.user=> (options "-ccfa" "foo" "-o" "bar")
 boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
 {:counter 2, :flag true, :an-option :foo, :other-option "bar"}
 ```
+```clojure
+boot.user=> (options "-h")
+Demonstrate the task options DSL.
+
+Options:
+  -h, --help              Print this help info.
+  -a, --an-option VAL     Set the option to VAL.
+  -c, --counter           Increase the counter.
+  -f, --flag              Enable flag.
+  -o, --other-option VAL  Set the other option to VAL.
+nil
+```
 
 ## Overview
 
@@ -46,5 +58,7 @@ Boot tasks are defined with the `deftask` macro. This macro defines functions
 that can be called with either keyword arguments or command-line arguments as
 strings. Boot exploits this property of tasks when pipelines are created on
 the command line–the command line is directly transformed into function calls.
+
+The `deftask` macro
 
 
