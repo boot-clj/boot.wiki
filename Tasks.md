@@ -138,6 +138,8 @@ All tasks have the following anatomical structure:
    `defn`.
 2. **Docstring** – describes the purpose of the task. _This is required._
 3. **Task arguments** – these are described in detail below.
+4. **Local state** – tasks can be stateful; local bindings are in the closures
+   of the middleware they return.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
