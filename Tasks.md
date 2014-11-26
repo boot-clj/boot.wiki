@@ -305,14 +305,15 @@ next handler repeatedly:
             (.printStackTrace error)))))))
 ```
 
-There are a few interesting things to notice about this task:
+There are a couple of interesting things to notice about this task:
 
 1. **<samp>reset-build!</samp>** – restores boot's internal warning counters
    etc. to initial states in preparation for the next build iteration.
 
 2. **<samp>reset-fileset</samp>** – returns a new fileset reflecting changes
    to the user's project directories. This is needed because user files may
-   change between iterations.
+   change between iterations. Files in the fileset created by tasks that ran
+   earlier in the pipeline are kept.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
