@@ -151,41 +151,6 @@ All tasks have the following anatomical structure:
 11. **Post-processing** – tasks can perform only side effects here.
 12. **Return** – the next handler's result is passed back up the stack.
 
-## Task Options DSL
-
-Boot tasks are intended to be used from the command line, from a REPL, in the
-project's `build.boot` file, or from regular Clojure namespaces. This requires
-support for two conceptually different calling conventions: with command line
-options and optargs, and as s-expressions with argument values.
-
-```clojure
-(deftask options
-  "Demonstrate the task options DSL."
-  [a an-option    VAL kw   "The option."
-   c counter          int  "The counter."
-   f flag             bool "Enable flag."
-   o other-option VAL str  "The other option."]
-  *opts*)
-```
-
-```clojure
-boot.user=> (options "-a" "foo")
-{:an-option :foo}
-```
-```clojure
-boot.user=> (options :an-option :foo)
-{:an-option :foo}
-```
-```clojure
-boot.user=> (options "-ccfa" "foo" "-o" "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
-```
-```clojure
-boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
-```
-
-
 ## The Null Task
 
 A decent starting point in the exploration of tasks is the _null task_–a task
