@@ -139,8 +139,7 @@ All tasks have the following anatomical structure:
    `defn`.
 2. **Docstring** – describes the purpose of the task. _This is required._
 3. **Task arguments** – these are described in detail below.
-4. **Local state** – local bindings are in the closures of the middleware
-   tasks return.
+4. **Local state** – local bindings are closed over by middleware.
 5. **Middleware** – middleware take the next handler function as arguments.
 6. **Handler** – handlers take immutable fileset objects as arguments.
 7. **Pre-processing** – tasks can process files from the fileset and create
