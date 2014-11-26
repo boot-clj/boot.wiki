@@ -200,7 +200,7 @@ Post tasks generally look like this:
     (fn middleware [next-handler]
       (fn handler [fileset]
         (let [result (next-handler fileset)]
-          ... ; work is done here
+          ... ; side effects are performed here
           result)))))
 ```
 
@@ -212,7 +212,7 @@ The `with-post-wrap` macro eliminates some boilerplate:
   [...]
   (let [...]
     (with-post-wrap fileset
-      ... ; work is done here
+      ... ; side effects are performed here
       )))
 ```
 
