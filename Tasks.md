@@ -146,8 +146,7 @@ All tasks have the following anatomical structure:
 8. **Fileset operations** – files can be added or removed to obtain a new fileset.
 9. **Commit fileset** – syncs the underlying filesystem to the fileset object.
 10. **Call next handler** – the next handler continues the build process.
-11. **Post-processing** – tasks can perform side effects here. Access to the
-    final state of the build can be inspected via the `result` fileset.
+11. **Post-processing** – tasks can perform only side effects here.
 12. **Return the fileset** – the final state of the build is passed back up
     the stack.
 
