@@ -51,6 +51,21 @@ Options:
   -o, --other-option VAL  Set the other option to VAL.
 nil
 ```
+```clojure
+boot.user=> (doc options)
+-------------------------
+boot.user/options
+([& {:keys [help an-option counter flag other-option], :as *opts*}])
+  Demonstrate the task options DSL.
+
+  Keyword Args:
+    :help          bool  Print this help info.
+    :an-option     kw    The option.
+    :counter       int   The counter.
+    :flag          bool  Enable flag.
+    :other-option  str   The other option.
+nil
+```
 
 ## Overview
 
