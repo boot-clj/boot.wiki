@@ -256,7 +256,7 @@ can be decomposed into two separate tasks:
         ))))
 ```
 
-This sometimes results in cleaner code, but sometimes this does not.
+This decomposition can sometimes result in cleaner code.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
