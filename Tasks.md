@@ -307,7 +307,8 @@ next handler repeatedly:
 
 There are a few interesting things to notice about this task:
 
-1. **<samp>reset-build!</samp>**
+1. **<samp>reset-build!</samp>** – restores boot's internal warning counters
+   etc. to initial states in preparation for the next build iteration.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
