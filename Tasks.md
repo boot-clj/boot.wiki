@@ -163,14 +163,20 @@ options and optargs, and as s-expressions with argument values.
   "Demonstrate the task options DSL."
   [a an-option    VAL kw  "The option."
    o other-option VAL str "The other option."]
-  (prn {:an-option an-option, :other-option other-option})
-  identity)
+  {:an-option an-option, :other-option other-option})
 ```
-```bash
-$ boot options -a foo -o bar
+
+```clojure
+boot.user=> (options "-a" "foo" "-o" "bar")
+{:an-option :foo :other-option "bar"}
 ```
 ```clojure
-{:an-option :foo, :other-option "bar"}
+boot.user=> (options "--an-option" "foo" "--other-option" "bar")
+{:an-option :foo :other-option "bar"}
+```
+```clojure
+boot.user=> (options :an-option :foo :other-option "bar")
+{:an-option :foo :other-option "bar"}
 ```
 
 
