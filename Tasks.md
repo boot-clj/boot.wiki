@@ -158,11 +158,15 @@ project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions: with command line
 options and optargs, and as s-expressions with argument values.
 
-The `deftask` macro defines functions that can be called either way:
+```clojure
+(deftask options
+  "Demonstrate the task options DSL."
+  [a an-option    VAL kw  "The option."
+   o other-option VAL sym "The other option."]
+  (prn {:an-option an-option, :other-option other-option})
+  identity)
+```
 
-* **Tasks are functions of keyword arguments only** – this establishes a
-  direct mapping between s-expression and command line: long-options map to
-  keywords.
 
 ## The Null Task
 
