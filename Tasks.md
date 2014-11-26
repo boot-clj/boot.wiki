@@ -24,8 +24,8 @@ middleware.
 
 The diagram above shows how a web request (the orange arrow) is processed by
 layers of middleware (the concentric circles). The request is handled by the
-view (the black circle in the center), where it becomes the response. It then
-percolates back through the middleware and is sent off to the client.
+view (the black circle in the center), where it becomes the response, which
+then percolates back through the middleware and is sent off to the client.
 
 What's so great about this setup?
 
