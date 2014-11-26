@@ -167,8 +167,8 @@ You could write one:
       (next-task fileset))))
 ```
 
-But conveniently you don't have to, because there already is such a thing:
-`(null-task)` evaluates to a function that is equivalent to `clojure.core/identity`.
+Conveniently enough, there already is such a thing: `(null-task)` evaluates to
+a function that is equivalent to `clojure.core/identity`.
 
 ## Pre and Post Tasks
 
