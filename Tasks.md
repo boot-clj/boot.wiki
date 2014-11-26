@@ -142,13 +142,9 @@ All tasks have the following anatomical structure:
 4. **Local state** – local bindings are closed over by task middleware.
 5. **Middleware** – middleware take the next handler function as arguments.
 6. **Handler** – handlers take immutable fileset objects as arguments.
-7. **Pre-processing** – tasks can process files from the fileset and create
-   their own files in temporary directories. Most build tasks do their work
-   here.
-8. **Fileset operations** – files created during the build can be added to the
-   fileset object, obtaining a new, immutable fileset.
-9. **Commit fileset** – syncs the underlying filesystem to the state of the
-   immutable fileset object.
+7. **Pre-processing** – build tasks will do most of their work here.
+8. **Fileset operations** – files can be added or removed to obtain a new fileset.
+9. **Commit fileset** – syncs the underlying filesystem to the fileset object.
 10. **Call next handler** – this passes control to the next handler, producing
     the result that this handler will return up the stack later.
 11. **Post-processing** – tasks can perform side effects here. Access to the
