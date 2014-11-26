@@ -24,6 +24,10 @@ boot.user=> (options "-a" "foo")
 {:an-option :foo}
 ```
 ```clojure
+boot.user=> (options "--an-option" "foo")
+{:an-option :foo}
+```
+```clojure
 boot.user=> (options :an-option :foo)
 {:an-option :foo}
 ```
