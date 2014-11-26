@@ -5,12 +5,12 @@ support for two conceptually different calling conventions: with command line
 options and optargs, and as s-expressions with argument values.
 
 To get an idea of how this correspondence works consider the following simple
-example task:
+example task (you can start a boot REPL and type this in):
 
 ```clojure
 (deftask options
   "Demonstrate the task options DSL."
-  [a an-option    VAL kw   "The option."
+  [a an-option VAL    kw   "The option."
    c counter          int  "The counter."
    f flag             bool "Enable flag."
    o other-option VAL str  "The other option."]
