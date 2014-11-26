@@ -69,7 +69,7 @@ From top to bottom:
    two categories:
 
    * **The target directory** is write-only (boot only creates final
-     artifacts here, it never reads from any files this directory contains)
+     artifacts here, it never reads from any files this directory contains).
 
    * **The resource, source, and asset directories** are read-only (boot never
      molests these directories or the files they contain in any way).
