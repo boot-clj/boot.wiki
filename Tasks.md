@@ -154,7 +154,7 @@ All tasks have the following anatomical structure:
 ## The Null Task
 
 A decent starting point in the exploration of tasks is the _null task_–a task
-that just passes through to the next one without doing anything.
+that just passes through to the next task without doing anything itself.
 
 You could write one:
 
@@ -167,7 +167,8 @@ You could write one:
       (next-task fileset))))
 ```
 
-Luckily there is already such a function in Clojure: `clojure.core/identity`.
+Conveniently, there already is such a thing: [clojure.core/identity][identity].
+That is to say, `(null-task)` evaluates to a function equivalent to `identity`.
 
 ## Pre and Post Tasks
 
@@ -280,3 +281,4 @@ This decomposition can sometimes result in cleaner code.
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
 [Clojure transducers]: http://clojure.org/transducers
+[identity]: https://github.com/clojure/clojure/blob/clojure-1.6.0/src/clj/clojure/core.clj#L1380-L1384
