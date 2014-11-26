@@ -161,8 +161,8 @@ options and optargs, and as s-expressions with argument values.
 The `deftask` macro defines functions that can be called either way:
 
 * **Tasks are functions of keyword arguments only** – this establishes a
-  direct mapping between s-expression and command line calling conventions
-  (option names map to keyword options).
+  direct mapping between s-expression and command line: long-options map to
+  keywords.
 
 ## The Null Task
 
