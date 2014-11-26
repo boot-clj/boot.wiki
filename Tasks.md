@@ -113,7 +113,7 @@ implemented in boot as modular, composable tasks.
 
 The rest of this document will demonstrate how these various patterns translate
 to the world of tasks, and some general guidelines are presented as a basic set
-of best-practices.
+of best-practices to follow.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
