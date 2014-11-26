@@ -184,8 +184,8 @@ The `with-pre-wrap` macro equivalent is a bit simpler:
       (commit! (... fileset)))))
 ```
 
-Note that the macro binds the fileset passed to the hander, the body is then
-evaluated and the result passed to the next handler.
+Note that the macro binds the fileset passed to the hander, evaluates the body,
+and passes the result to the next handler.
 
 ### Post Tasks
 
