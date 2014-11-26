@@ -168,8 +168,8 @@ options and optargs, and as s-expressions with argument values.
 
 ```clojure
 boot.user=> (options "-a" "foo" "-o" "bar")
-{:an-option :foo :other-option "bar"}
 ```
+<samp>{:an-option :foo :other-option "bar"}</samp>
 ```clojure
 boot.user=> (options "--an-option" "foo" "--other-option" "bar")
 {:an-option :foo :other-option "bar"}
