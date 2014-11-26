@@ -299,8 +299,8 @@ next handler repeatedly:
         (try
           (-> fileset
               reset-fileset ; [2]
-              commit!       ; [3]
-              next-handler) ; [4]
+              commit!
+              next-handler)
           (catch Throwable error
             (.printStackTrace error)))))))
 ```
