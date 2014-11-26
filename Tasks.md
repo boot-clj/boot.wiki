@@ -118,7 +118,7 @@ of best-practices to follow.
 
 ## Task Anatomy
 
-A typical task will have the following structure:
+All tasks have the following anatomical structure:
 
 ```clojure
 (deftask foop                                   ; [1]
@@ -133,6 +133,10 @@ A typical task will have the following structure:
           ...                                   ; [10]
           result)))))                           ; [11]
 ```
+
+1. **The <samp>deftask</samp> macro** – defines a task. Similar to the Clojure
+   `defn` macro semantically.
+2. **Docstring** – describes the purpose of the task. _This is required._
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
