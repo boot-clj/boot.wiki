@@ -295,12 +295,19 @@ next handler repeatedly:
     (fn [fileset]
       (while true
         (Thread/sleep 5000)
-        (reset-build!)
-        (try (next-handler (commit! (reset-fileset! fileset)))
-             (catch Throwable error (.printStackTrace error)))))))
+        (reset-build!)      ; [1]
+        (try
+          (-> fileset
+              reset-fileset ; [2]
+              commit!       ; [3]
+              next-handler) ; [4]
+          (catch Throwable error
+            (.printStackTrace error)))))))
 ```
 
 There are a few interesting things to notice about this task:
+
+1. **<samp>reset-build!</samp>**
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
