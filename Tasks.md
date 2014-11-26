@@ -151,6 +151,22 @@ All tasks have the following anatomical structure:
 11. **Post-processing** – tasks can perform only side effects here.
 12. **Return** – the next handler's result is passed back up the stack.
 
+## The Null Task
+
+A decent starting point in the exploration of tasks is the "null task"–a task
+that doesn't do anything. You could write one:
+
+```clojure
+(deftask null-task
+  "Does nothing."
+  []
+  (fn [next-task]
+    (fn [fileset]
+      (next-task fileset))))
+```
+
+Luckily there is already such a function in Clojure: `clojure.core/identity`.
+
 ## Pre and Post Tasks
 
 Most tasks do their work either before or after calling the next task in the
