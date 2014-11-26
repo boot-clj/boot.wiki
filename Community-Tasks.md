@@ -1,5 +1,7 @@
 ## Tasks for Boot 2 by the Community
 
+Please feel free to edit this page and add your tasks!
+
 | Description               | Link |
 |---------------------------|------|
 | Clojurescript Compiler    | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs) |
