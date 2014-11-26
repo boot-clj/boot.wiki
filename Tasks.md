@@ -174,7 +174,10 @@ a function that is equivalent to `clojure.core/identity`.
 
 Most tasks do their work either before or after calling the next task in the
 stack. These are called _pre_ and _post_ tasks. Boot provides macros that make
-creating these kinds of tasks easier by eliminating some boilerplate.
+creating these kinds of tasks easier by eliminating some boilerplate. They
+also inject assertions that ensure that fileset objects are correctly passed
+down the stack and that the fileset is not manipulated as it percolates back
+up through the middleware.
 
 ### Pre Tasks
 
@@ -239,7 +242,7 @@ The macro passes the incoming fileset object to the next handler, binds the
 result, evaluates the body for side effects, and returns the bound result back
 up the stack.
 
-### Pre-Post Composition
+### Pre-Post Decomposition
 
 Tasks that work in both pre and post phases may sometimes be decomposed into
 separate pre and post tasks:
