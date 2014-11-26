@@ -151,10 +151,11 @@ All tasks have the following anatomical structure:
 11. **Post-processing** – tasks can perform only side effects here.
 12. **Return** – the next handler's result is passed back up the stack.
 
-## Argument DSL
+## Task Options DSL
 
 Boot tasks are intended to be used from the command line, from a REPL, in the
-project's `build.boot` file, or from regular Clojure namespaces.
+project's `build.boot` file, or from regular Clojure namespaces. This involves
+support for two conceptually different calling conventions:
 
 ## The Null Task
 
