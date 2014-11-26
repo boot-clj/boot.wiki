@@ -68,11 +68,12 @@ From top to bottom:
    containing build files that comprise the project. These are divided into
    two categories:
 
-   * **The target directory** is write-only (boot only creates final
-     artifacts here, it never reads from any files this directory contains).
+   * **The target directory** is write-only. Boot creates final artifacts
+     here, but it never reads from any of the files in this directory. This
+     directory is owned by boot–boot may delete files here at any time.
 
-   * **The resource, source, and asset directories** are read-only (boot never
-     molests these directories or the files they contain in any way).
+   * **The resource, source, and asset directories** are read-only. Boot will
+     not molest these directories or the files they contain in any way.
 
 2. **Directory watch service** – Uses the native filesystem events API to
    monitor the project directories. Project files are copied into temporary
