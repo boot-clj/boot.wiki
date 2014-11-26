@@ -152,8 +152,10 @@ All tasks have the following anatomical structure:
    immutable fileset object.
 10. **Call next handler** – this passes control to the next handler, producing
     the result that this handler will return up the stack later.
-10. **Post-processing** – tasks can perform side effects here. Access to the
-    final state of the build is provided via the fileset object 
+11. **Post-processing** – tasks can perform side effects here. Access to the
+    final state of the build can be inspected via the `result` fileset.
+12. **Return the fileset** – the final state of the build is passed back up
+    the stack.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
