@@ -66,10 +66,13 @@ From top to bottom:
 
 1. **Project directories** – The blue folders represent the various directories
    containing build files that comprise the project. These are divided into
-   two categories: the target directory is write-only (boot only creates final
-   artifacts here, it never reads from any files this directory contains), and
-   the resource, source, and asset directories which are read-only (boot never
-   molests these directories or the files they contain in any way).
+   two categories:
+
+   * **The target directory** is write-only (boot only creates final
+     artifacts here, it never reads from any files this directory contains)
+
+   * **The resource, source, and asset directories** are read-only (boot never
+     molests these directories or the files they contain in any way).
 
 2. **Directory watch service** – Uses the native filesystem events API to
    monitor the project directories. Project files are copied into temporary
