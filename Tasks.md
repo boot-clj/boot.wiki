@@ -118,7 +118,22 @@ of best-practices to follow.
 
 ## Task Anatomy
 
-Foop.
+A typical task will have the following structure:
+
+```clojure
+(deftask foop
+  "Task docstring."
+  []
+  (let []
+    (fn middleware
+      [next-handler]
+      (fn handler
+        [fileset]
+        ...
+        (let [result (next-handler fileset)]
+          ...
+          result)))))
+```
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
