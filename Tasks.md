@@ -155,8 +155,7 @@ All tasks have the following anatomical structure:
 
 Most tasks do their work either before or after calling the next task in the
 stack. These are called _pre_ and _post_ tasks. Boot provides macros that make
-creating these kinds of tasks easier by eliminating some boilerplate, and safer
-by shimming in some type checking between tasks.
+creating these kinds of tasks easier by eliminating some boilerplate.
 
 ### Pre Tasks
 
