@@ -136,7 +136,7 @@ All tasks have the following anatomical structure:
 ```
 
 1. **The <samp>deftask</samp> macro** – defines a named task.
-2. **Docstring** – describes the purpose of the task. _This is required._
+2. **Docstring** – describes the purpose of the task.
 3. **Task arguments** – these are described in detail below.
 4. **Local state** – local bindings are closed over by task middleware.
 5. **Middleware** – middleware take the next handler function as arguments.
