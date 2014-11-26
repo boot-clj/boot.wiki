@@ -184,8 +184,9 @@ The `with-pre-wrap` macro equivalent is a bit simpler:
       (commit! (... fileset)))))
 ```
 
-Note that the macro binds the fileset passed to the hander, evaluates the body,
-and passes the result to the next handler.
+The macro binds the fileset passed to the hander and evaluates the body, and
+passes the result to the next handler. The value returned by the next handler
+is then returned back up the stack.
 
 ### Post Tasks
 
@@ -202,6 +203,21 @@ Post tasks generally look like this:
           ... ; work is done here
           result)))))
 ```
+
+The `with-post-wrap` macro eliminates some boilerplate:
+
+```clojure
+(deftask post1
+  "A post task."
+  [...]
+  (let [...]
+    (with-post-wrap fileset
+      ... ; work is done here
+      )))
+```
+
+The macro passes the incoming fileset object to the next handler, binds the
+result, evaluates the body, and returns the bound result back up the stack.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
