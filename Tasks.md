@@ -157,11 +157,13 @@ Most tasks do their work either before or after calling the next task in the
 stack. These are called _pre_ and _post_ tasks. Boot provides macros that make
 creating these kinds of tasks easier by eliminating some boilerplate.
 
+### Pre Tasks
+
 Pre tasks have the following structure:
 
 ```clojure
 (deftask pre1
-  "A pretask."
+  "A pre task."
   [...]
   (let [...]
     (fn middleware [next-handler]
@@ -170,11 +172,28 @@ Pre tasks have the following structure:
         (next-handler (commit! (... fileset)))))))
 ```
 
+The `with-pre-wrap` macro equivalent is a bit simpler:
+
+```clojure
+(deftask pre1
+  "A pre task."
+  [...]
+  (let [...]
+    (with-pre-wrap fileset
+      ... ; work is done here
+      (commit! (... fileset)))))
+```
+
+Note that the macro binds the fileset passed to the hander, the body is then
+evaluated and the result passed to the next handler.
+
+### Post Tasks
+
 Post tasks generally look like this:
 
 ```clojure
 (deftask post1
-  "A pretask."
+  "A post task."
   [...]
   (let [...]
     (fn middleware [next-handler]
