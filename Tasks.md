@@ -162,12 +162,15 @@ options and optargs, and as s-expressions with argument values.
 (deftask options
   "Demonstrate the task options DSL."
   [a an-option    VAL kw  "The option."
-   o other-option VAL sym "The other option."]
+   o other-option VAL str "The other option."]
   (prn {:an-option an-option, :other-option other-option})
   identity)
 ```
 ```bash
 $ boot options -a foo -o bar
+```
+```clojure
+{:an-option :foo, :other-option "bar"}
 ```
 
 
