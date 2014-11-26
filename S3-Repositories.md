@@ -2,13 +2,13 @@ Boot supports resolving dependencies from S3 repositories with [s3-wagon-private
 
 To resolve private artifacts in S3, add the S3 wagon to `:wagons` and the private repository to `:repositories`:
 
-```
+```clojure
 (set-env!
- :wagons       '[[s3-wagon-private "1.1.2"]]
+ :wagons       ''[[s3-wagon-private "1.1.2"]]
  :repositories #(conj % '["private-repo" {:url "s3p://acme/repo/"
                                           :username "AKIA2489AE28488"
                                           :passphrase "98b0b104ca1211e19a6c"}])
- :dependencies '[[acme/s3library "1.0.0"]])
+ :dependencies ''[[acme/s3library "1.0.0"]])
 ```
 
 This loads `acme/s3library` JAR from the S3 repository.  By `conj`-ing the new repository into `:repositories` we retain Maven Central, Clojars, and whatever other repositories were previously added.
