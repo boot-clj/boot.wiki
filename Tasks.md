@@ -91,7 +91,7 @@ From top to bottom:
 4. **Middleware pre-processing** – Each layer of middleware is passed a
    fileset object for processing. New files are created in anonymous temporary
    directories that are local to the task and managed by boot. These files
-   can be added to the fileset to obtain a new immutable fileset object which
+   can be added to the fileset to obtain a new immutable fileset object, which
    can then be committed to disk and passed to the next handler in the pipeline.
 
 5. **Final artifacts emitted** – The boot handler copies artifacts from the
