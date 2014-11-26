@@ -147,8 +147,7 @@ All tasks have the following anatomical structure:
 9. **Commit fileset** – syncs the underlying filesystem to the fileset object.
 10. **Call next handler** – the next handler continues the build process.
 11. **Post-processing** – tasks can perform only side effects here.
-12. **Return the fileset** – the final state of the build is passed back up
-    the stack.
+12. **Return** – the next handler's result is passed back up the stack.
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
