@@ -154,8 +154,8 @@ All tasks have the following anatomical structure:
 ## Pre and Post Tasks
 
 Most tasks do their work either before or after calling the next task in the
-pipeline. These are called _pre_ and _post_ tasks. Boot provides macros that
-make creating these tasks easier by eliminating some boilerplate.
+stack. These are called _pre_ and _post_ tasks. Boot provides macros that make
+creating these kinds of tasks easier by eliminating some boilerplate.
 
 Pre tasks have the following structure:
 
