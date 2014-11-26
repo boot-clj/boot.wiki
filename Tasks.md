@@ -299,7 +299,7 @@ next handler repeatedly:
              (catch Throwable t (.printStackTrace t)))))))
 ```
 
-There are a few interesting things about this task:
+There are a few interesting things to notice about this task:
 
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
