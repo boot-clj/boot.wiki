@@ -161,22 +161,20 @@ options and optargs, and as s-expressions with argument values.
 ```clojure
 (deftask options
   "Demonstrate the task options DSL."
-  [a an-option    VAL kw  "The option."
-   o other-option VAL str "The other option."]
-  {:an-option an-option, :other-option other-option})
+  [a an-option    VAL kw   "The option."
+   c counter          int  "The counter."
+   f flag             bool "Enable flag."
+   o other-option VAL str  "The other option."]
+  *opts*)
 ```
 
 ```clojure
-boot.user=> (options "-a" "foo" "-o" "bar")
-{:an-option :foo, :other-option "bar"}
+boot.user=> (options "-a" "foo")
+{:an-option :foo}
 ```
 ```clojure
-boot.user=> (options "--an-option" "foo" "--other-option" "bar")
-{:an-option :foo, :other-option "bar"}
-```
-```clojure
-boot.user=> (options :an-option :foo :other-option "bar")
-{:an-option :foo, :other-option "bar"}
+boot.user=> (options :an-option :foo)
+{:an-option :foo}
 ```
 
 
