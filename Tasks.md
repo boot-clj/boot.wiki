@@ -281,6 +281,26 @@ could be rewritten as:
 
 This decomposition can sometimes result in cleaner code.
 
+## Control Tasks
+
+Some tasks serve to control the build process by varying how or when they call
+the next task in the stack. One could imagine a `repeat` task that calls the
+next handler repeatedly:
+
+```clojure
+(deftask repeat
+  "Run repeatedly every 5s."
+  []
+  (fn [next-handler]
+    (fn [fileset]
+      (while true
+        (Thread/sleep 5000)
+        (try (next-handler (commit! fileset))
+             (catch Throwable t (.printStackTrace t)))))))
+```
+
+There are a few interesting things about this task:
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [ring diagram]: http://i.stack.imgur.com/hb8dB.png
 [Ring servlet]: https://github.com/ring-clojure/ring
