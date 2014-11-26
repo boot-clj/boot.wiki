@@ -154,8 +154,12 @@ All tasks have the following anatomical structure:
 ## Task Options DSL
 
 Boot tasks are intended to be used from the command line, from a REPL, in the
-project's `build.boot` file, or from regular Clojure namespaces. This involves
+project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions:
+
+* **Command line**
+
+* **Lisp expression**
 
 ## The Null Task
 
