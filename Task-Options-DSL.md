@@ -4,6 +4,9 @@ project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions: with command line
 options and optargs, and as s-expressions with argument values.
 
+To get an idea of how this correspondence works consider the following simple
+example task:
+
 ```clojure
 (deftask options
   "Demonstrate the task options DSL."
