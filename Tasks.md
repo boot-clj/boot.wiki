@@ -153,8 +153,10 @@ All tasks have the following anatomical structure:
 
 ## The Null Task
 
-A decent starting point in the exploration of tasks is the "null task"–a task
-that doesn't do anything. You could write one:
+A decent starting point in the exploration of tasks is the _null task_–a task
+that just passes through to the next one without doing anything.
+
+You could write one:
 
 ```clojure
 (deftask null-task
