@@ -90,4 +90,6 @@ represented by a number of symbols and a string:
    1  2   3   4          5
 ```
 
+1. **Short option** – one-character, must be unique (`h` is reserved by boot)
+
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
