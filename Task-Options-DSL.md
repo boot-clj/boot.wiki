@@ -2,7 +2,7 @@
 Boot tasks are intended to be used from the command line, from a REPL, in the
 project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions: with command line
-options and optargs, and as s-expressions with argument values.
+options and optargs, and as s-expressions in Clojure with argument values.
 
 ## Example
 
