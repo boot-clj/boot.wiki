@@ -72,7 +72,7 @@ boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
 Boot tasks are defined with the `deftask` macro. This macro defines functions
 that can be called with either keyword arguments or command-line arguments as
 strings. Boot exploits this property of tasks when pipelines are created on
-the command line–the command line is directly transformed into function calls.
+the command line.
 
 The `deftask` macro
 
