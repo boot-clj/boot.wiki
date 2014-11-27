@@ -101,7 +101,9 @@ represented by a number of symbols and a string:
 
 ### Optargs
 
-Foop.
+The [optarg] is an optional placeholder that indicates that the associated
+option takes a required argument. This is in contrast with flag or counter
+type options that take no arguments.
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
