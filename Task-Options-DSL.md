@@ -74,7 +74,7 @@ that can be called with either keyword arguments or command-line arguments as
 strings. Boot exploits this property of tasks when pipelines are created on
 the command line.
 
-> **Note:** Tasks take _only_ kwargs / command line options. They do not take
-> positional arguments of any kind.
+> **Note:** Tasks take _only_ keyword arguments / command line options. They
+> do not take positional parameters of any kind.
 
 
