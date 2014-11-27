@@ -10,7 +10,7 @@ provide good usage and help documentation in both environments.
 ## Example
 
 To get an idea of how this correspondence works consider the following simple
-example task (you can start a boot REPL and type this in):
+example task (you can start a boot REPL and type it in):
 
 ```clojure
 (deftask options
