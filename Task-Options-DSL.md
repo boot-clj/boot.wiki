@@ -105,19 +105,9 @@ The [optarg] is an optional placeholder that indicates that the associated
 option takes a required argument. This is in contrast with flag or counter
 type options that take no arguments.
 
-```clojure
-(deftask foo
-  "Does foo."
-  [f foo FOO str "The foo option."
-```
-```clojure
-boot.user=> (foo "-f" "bar")
-{:foo "bar"}
-```
-
 The `foo` option above is a simple example of an option with a required
 argument. For more complex applications the DSL provides a mechanism by which
-additional structure can be encoded in the optarg:
+additional structure can be encoded in the optarg.
 
 ```clojure
 (deftask foo
