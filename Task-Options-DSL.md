@@ -99,5 +99,9 @@ represented by a number of symbols and a string:
 4. **Type** – the Clojure data type hint for the option value
 5. **Description** – incorporated into command line help output and docstring
 
+### Optargs
+
+Foop.
+
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
