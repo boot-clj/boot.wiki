@@ -10,13 +10,13 @@ To get an idea of how this correspondence works consider the following simple
 example task (you can start a boot REPL and type this in):
 
 ```clojure
-boot.user=> (deftask options
-       #_=>   "Demonstrate the task options DSL."
-       #_=>   [a an-option VAL    kw   "The option."
-       #_=>    c counter          int  "The counter."
-       #_=>    f flag             bool "Enable flag."
-       #_=>    o other-option VAL str  "The other option."]
-       #_=>   *opts*)
+(deftask options
+  "Demonstrate the task options DSL."
+  [a an-option VAL    kw   "The option."
+   c counter          int  "The counter."
+   f flag             bool "Enable flag."
+   o other-option VAL str  "The other option."]
+  *opts*)
 ```
 
 ```clojure
