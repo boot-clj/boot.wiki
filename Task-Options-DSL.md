@@ -12,10 +12,10 @@ example task (you can start a boot REPL and type this in):
 ```clojure
 (deftask options
   "Demonstrate the task options DSL."
-  [a an-option VAL    kw   "The option."
-   c counter          int  "The counter."
-   f flag             bool "Enable flag."
-   o other-option VAL str  "The other option."]
+  [a a-option VAL  kw    "The option."
+   c counter       int   "The counter."
+   f flag          bool  "Enable flag."
+   o o-option VAL  str   "The other option."]
   *opts*)
 ```
 
@@ -24,47 +24,47 @@ boot.user=> (options "-h")
 Demonstrate the task options DSL.
 
 Options:
-  -h, --help              Print this help info.
-  -a, --an-option VAL     Set the option to VAL.
-  -c, --counter           Increase the counter.
-  -f, --flag              Enable flag.
-  -o, --other-option VAL  Set the other option to VAL.
+  -h, --help          Print this help info.
+  -a, --a-option VAL  Set the option to VAL.
+  -c, --counter       Increase the counter.
+  -f, --flag          Enable flag.
+  -o, --o-option VAL  Set the other option to VAL.
 nil
 ```
 ```clojure
 boot.user=> (doc options)
 -------------------------
 boot.user/options
-([& {:keys [help an-option counter flag other-option], :as *opts*}])
+([& {:keys [help a-option counter flag o-option], :as *opts*}])
   Demonstrate the task options DSL.
 
   Keyword Args:
-    :help          bool  Print this help info.
-    :an-option     kw    The option.
-    :counter       int   The counter.
-    :flag          bool  Enable flag.
-    :other-option  str   The other option.
+    :help      bool  Print this help info.
+    :a-option  kw    The option.
+    :counter   int   The counter.
+    :flag      bool  Enable flag.
+    :o-option  str   The other option.
 nil
 ```
 ```clojure
 boot.user=> (options "-a" "foo")
-{:an-option :foo}
+{:a-option :foo}
 ```
 ```clojure
-boot.user=> (options "--an-option" "foo")
-{:an-option :foo}
+boot.user=> (options "--a-option" "foo")
+{:a-option :foo}
 ```
 ```clojure
-boot.user=> (options :an-option :foo)
-{:an-option :foo}
+boot.user=> (options :a-option :foo)
+{:a-option :foo}
 ```
 ```clojure
 boot.user=> (options "-ccfa" "foo" "-o" "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
+{:counter 2, :flag true, :a-option :foo, :o-option "bar"}
 ```
 ```clojure
-boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
+boot.user=> (options :counter 2 :flag true :a-option :foo :o-option "bar")
+{:counter 2, :flag true, :a-option :foo, :o-option "bar"}
 ```
 
 ## Usage
