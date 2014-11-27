@@ -93,6 +93,7 @@ represented by a number of symbols and a string:
 1. **Short name** – one-character, must be unique (`h` is reserved by boot)
 2. **Long name** – multi-character, must be unique (`help` is reserved by boot)
 3. **Optarg** – if provided, indicates that option expects argument (vs. flag)
+4. **Type** – the Clojure data type for the value of this option
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
