@@ -83,9 +83,11 @@ more similar to the specification passed to [tools.cli]. Each argument is
 represented by a number of symbols and a string:
 
 ```clojure
-[f foo FOO str "The foo option."]
- ↑  ↑   ↑   ↑          ↑
- 1  2   3   4          5
+(deftask foo
+  "Does foo."
+  [f foo FOO str "The foo option."
+   ↑  ↑   ↑   ↑          ↑
+   1  2   3   4          5
 ```
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
