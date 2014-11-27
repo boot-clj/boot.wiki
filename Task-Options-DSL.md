@@ -15,7 +15,7 @@ example task (you can start a boot REPL and type this in):
   [a an-option VAL    kw   "The option."
    c counter          int  "The counter."
    f flag             bool "Enable flag."
-   o other-option VAL str  "The other option."]
+   o other-option VAL sym  "The other option."]
   *opts*)
 ```
 
@@ -33,11 +33,11 @@ boot.user=> (options :an-option :foo)
 ```
 ```clojure
 boot.user=> (options "-ccfa" "foo" "-o" "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
+{:counter 2, :flag true, :an-option :foo, :other-option bar}
 ```
 ```clojure
-boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
+boot.user=> (options :counter 2 :flag true :an-option :foo :other-option 'bar)
+{:counter 2, :flag true, :an-option :foo, :other-option bar}
 ```
 ```clojure
 boot.user=> (options "-h")
@@ -63,7 +63,7 @@ boot.user/options
     :an-option     kw    The option.
     :counter       int   The counter.
     :flag          bool  Enable flag.
-    :other-option  str   The other option.
+    :other-option  sym   The other option.
 nil
 ```
 
