@@ -70,7 +70,7 @@ boot.user=> (options :counter 2 :flag true :a-option :foo :o-option "bar")
 {:counter 2, :flag true, :a-option :foo, :o-option "bar"}
 ```
 
-## Usage
+## Anatomy
 
 Boot tasks are defined with the `deftask` macro. This macro defines functions
 that can be called with either keyword arguments or command-line arguments as
