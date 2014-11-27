@@ -20,26 +20,6 @@ example task (you can start a boot REPL and type this in):
 ```
 
 ```clojure
-boot.user=> (options "-a" "foo")
-{:an-option :foo}
-```
-```clojure
-boot.user=> (options "--an-option" "foo")
-{:an-option :foo}
-```
-```clojure
-boot.user=> (options :an-option :foo)
-{:an-option :foo}
-```
-```clojure
-boot.user=> (options "-ccfa" "foo" "-o" "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
-```
-```clojure
-boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
-{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
-```
-```clojure
 boot.user=> (options "-h")
 Demonstrate the task options DSL.
 
@@ -65,6 +45,26 @@ boot.user/options
     :flag          bool  Enable flag.
     :other-option  str   The other option.
 nil
+```
+```clojure
+boot.user=> (options "-a" "foo")
+{:an-option :foo}
+```
+```clojure
+boot.user=> (options "--an-option" "foo")
+{:an-option :foo}
+```
+```clojure
+boot.user=> (options :an-option :foo)
+{:an-option :foo}
+```
+```clojure
+boot.user=> (options "-ccfa" "foo" "-o" "bar")
+{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
+```
+```clojure
+boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
+{:counter 2, :flag true, :an-option :foo, :other-option "bar"}
 ```
 
 ## Overview
