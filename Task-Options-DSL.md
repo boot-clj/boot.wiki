@@ -105,5 +105,8 @@ The [optarg] is an optional placeholder that indicates that the associated
 option takes a required argument. This is in contrast with flag or counter
 type options that take no arguments.
 
+The DSL provides a mechanism by which additional structure can be encoded in
+the optarg:
+
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
