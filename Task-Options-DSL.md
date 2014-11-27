@@ -110,10 +110,22 @@ type options that take no arguments.
   "Does foo."
   [f foo FOO str "The foo option."
 ```
+```clojure
+boot.user=> (foo "-f" "omg")
+{:foo "omg"}
+```
 
 The `foo` option above is a simple example of an option with a required
 argument. For more complex applications the DSL provides a mechanism by which
 additional structure can be encoded in the optarg:
+
+```clojure
+(deftask foo
+  "Does foo."
+  [f foo FOO=BAR [str] "The foo option."
+```
+
+This example 
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
