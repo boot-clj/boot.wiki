@@ -122,11 +122,11 @@ additional structure can be encoded in the optarg:
 ```clojure
 (deftask foo
   "Does foo."
-  [f foo FOO=BAR [str] "The foo option."
+  [f foo FOO=BAR {kw sym} "The foo option."
 ```
 ```clojure
 boot.user=> (foo "-f" "bar=baz")
-{:foo ["bar" "baz"]}
+{:foo {:bar baz}}
 ```
 
 This shows "splitting" of the optarg on the `=` character. In fact, any
