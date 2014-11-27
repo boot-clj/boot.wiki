@@ -94,7 +94,7 @@ represented by a number of symbols and a string:
 2. **Long name** – multi-character, must be unique (`help` is reserved by boot)
 3. **Optarg** – if provided, indicates that option expects argument (vs. flag)
 4. **Type** – the Clojure data type for the value of this option
-5. **Description** – incorporated into cli help output and docstring
+5. **Description** – incorporated into command line help output and docstring
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
