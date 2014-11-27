@@ -130,7 +130,7 @@ boot.user=> (foo "-f" "bar=baz")
 ```
 
 This shows "splitting" of the optarg on the `=` character. In fact, any
-non-alphanumeric character in the optarg placeholder is interpreted as a
+non alpha-numeric character in the optarg placeholder is interpreted as a
 character to split on.
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
