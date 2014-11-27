@@ -77,4 +77,8 @@ the command line.
 > **Note:** Tasks take _only_ keyword arguments / command line options. They
 > do not take positional parameters.
 
+As with `defn`, arguments in `deftask` are declared in an arglist vector. The
+arglist for `deftask` is not, however, a simple vector of binding forms; it is
+more similar to the specification passed to [tools.cli].
 
+[tools.cli]: https://github.com/clojure/tools.cli#example-usage
