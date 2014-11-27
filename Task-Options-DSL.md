@@ -90,7 +90,9 @@ represented by a number of symbols and a string:
    1  2   3   4          5
 ```
 
-1. **Short option** – one-character, must be unique (`h` is reserved by boot)
-2. **Long option** – multi-character, must be unique (`help` is reserved by boot)
+1. **Short name** – one-character, must be unique (`h` is reserved by boot)
+2. **Long name** – multi-character, must be unique (`help` is reserved by boot)
+3. **Option argument** – indicates that option expects an argument (vs. flags)
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
+[optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
