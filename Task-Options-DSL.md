@@ -67,13 +67,14 @@ boot.user=> (options :counter 2 :flag true :an-option :foo :other-option "bar")
 {:counter 2, :flag true, :an-option :foo, :other-option "bar"}
 ```
 
-## Overview
+## Usage
 
 Boot tasks are defined with the `deftask` macro. This macro defines functions
 that can be called with either keyword arguments or command-line arguments as
 strings. Boot exploits this property of tasks when pipelines are created on
 the command line.
 
-The `deftask` macro
+> **Note:** Tasks take _only_ kwargs / command line options. They do not take
+> positional arguments of any kind.
 
 
