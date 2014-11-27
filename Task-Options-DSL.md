@@ -4,8 +4,8 @@ project's `build.boot` file, or from regular Clojure namespaces. This requires
 support for two conceptually different calling conventions: with command line
 options and optargs, and as s-expressions in Clojure with argument values.
 
-Additionally, since tasks are the interface the user sees, options should have
-good help and usage documentation in all environments in which they are used.
+Furthermore, since tasks are boot's user interface it's important that they
+provide good usage and help documentation in both environments.
 
 ## Example
 
