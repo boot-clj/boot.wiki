@@ -129,7 +129,9 @@ boot.user=> (foo "-f" "bar=baz")
 {:foo ["bar" "baz"]}
 ```
 
-This example 
+This shows "splitting" of the optarg on the `=` character. In fact, any
+non-alphanumeric character in the optarg placeholder is interpreted as a
+character to split on.
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
