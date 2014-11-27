@@ -82,4 +82,8 @@ arglist for `deftask` is not, however, a simple vector of binding forms; it is
 more similar to the specification passed to [tools.cli]. Each argument is
 represented by a number of symbols and a string:
 
+```clojure
+[f foo FOO str "The foo option."]
+```
+
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
