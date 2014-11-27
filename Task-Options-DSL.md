@@ -91,5 +91,6 @@ represented by a number of symbols and a string:
 ```
 
 1. **Short option** – one-character, must be unique (`h` is reserved by boot)
+2. **Long option** – multi-character, must be unique (`help` is reserved by boot)
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
