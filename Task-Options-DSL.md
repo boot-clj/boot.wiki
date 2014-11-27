@@ -75,6 +75,6 @@ strings. Boot exploits this property of tasks when pipelines are created on
 the command line.
 
 > **Note:** Tasks take _only_ keyword arguments / command line options. They
-> do not take positional parameters of any kind.
+> do not take positional parameters.
 
 
