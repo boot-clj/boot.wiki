@@ -111,8 +111,8 @@ type options that take no arguments.
   [f foo FOO str "The foo option."
 ```
 ```clojure
-boot.user=> (foo "-f" "omg")
-{:foo "omg"}
+boot.user=> (foo "-f" "bar")
+{:foo "bar"}
 ```
 
 The `foo` option above is a simple example of an option with a required
@@ -123,6 +123,10 @@ additional structure can be encoded in the optarg:
 (deftask foo
   "Does foo."
   [f foo FOO=BAR [str] "The foo option."
+```
+```clojure
+boot.user=> (foo "-f" "bar=baz")
+{:foo ["bar" "baz"]}
 ```
 
 This example 
