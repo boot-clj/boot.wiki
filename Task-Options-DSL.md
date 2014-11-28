@@ -127,8 +127,9 @@ boot.user=> (foo "-f" "bar=baz" "-f" "baf=quux")
 
 1. **Splitting** – This shows "splitting" of the optarg on the `=` character.
    In fact, any non alpha-numeric character in the optarg placeholder is
-   interpreted as a character to split on. The splitting produces a vector
-   which is <samp>conj</samp>ed onto the current option value.
+   interpreted as a character to split on. The splitting produces a vector.
+
+2. **Conjing** – 
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
