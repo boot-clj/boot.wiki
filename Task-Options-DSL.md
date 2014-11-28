@@ -113,6 +113,20 @@ The optargs and type declarations work together to specify how command line
 arguments are parsed and converted into the corresponding keyword arguments
 in Clojure-land.
 
+#### Types
+
+type hint | parsing action
+----------|---------------
+int       | read-string
+float     | read-string
+str       | identity
+kw        | keyword
+sym       | symbol
+char      | first
+bool      | identity
+any       | read-string
+code      | (comp eval read-string)
+
 ```clojure
 (deftask foo
   "Does foo."
