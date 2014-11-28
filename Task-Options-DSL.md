@@ -171,6 +171,20 @@ boot.user=> (foo "-fff")
 {:foo 3}
 ```
 
+#### Simple Options
+
+Simple options have a single, required argument.
+
+```clojure
+(deftask foo
+  "Does foo."
+  [f foo int "The number of foos."
+```
+```clojure
+boot.user=> (foo "-fff")
+{:foo 3}
+```
+
 #### Maps
 
 ```clojure
