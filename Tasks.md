@@ -48,7 +48,7 @@ In boot tasks provide the middleware functionality.
 * **Middleware return handlers** – middleware expect a handler when called and
   return a handler. Middleware are composed using `comp`.
 
-* **Handlers process a fileset** – immutable [[fileset|Temp-Files]] objects
+* **Handlers process a fileset** – immutable [[fileset|Filesets]] objects
   serve the role of Ring's request and response maps. Handlers expect a fileset
   when called and return a fileset (the result of applying the next handler,
   usually).
