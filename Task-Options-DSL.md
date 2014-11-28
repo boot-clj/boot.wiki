@@ -171,7 +171,7 @@ boot.user=> (foo "-fff")
 {:foo 3}
 ```
 
-#### Simple
+#### Simple Options
 
 Simple options have a single, required argument.
 
@@ -185,7 +185,7 @@ boot.user=> (foo "-f" "100")
 {:foo 100}
 ```
 
-#### Multi
+#### Multi Options
 
 Options can also be sets or vectors. Multiple use of the option on the command
 line `conj`es items onto the set or vector.
@@ -200,7 +200,7 @@ boot.user=> (foo "-f" "100" "-f" "200" "-f" "300")
 {:foo #{100, 200, 300}}
 ```
 
-#### Maps
+#### Complex Options
 
 ```clojure
 (deftask foo
