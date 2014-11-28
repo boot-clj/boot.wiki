@@ -113,6 +113,8 @@ structure can be encoded in the optarg.
 (deftask foo
   "Does foo."
   [f foo FOO=BAR {kw sym} "The foo option."
+            ↑       ↑
+            1       2
 ```
 ```clojure
 boot.user=> (foo "-f" "bar=baz")
