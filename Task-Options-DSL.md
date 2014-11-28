@@ -103,7 +103,7 @@ represented by a number of symbols and a string:
 Options values are bound in the `deftask` body to:
 
 * **The long option name** – (eg. `foo` in the example above)
-* **The <samp>*opts*</samp> catchall** – a map of options to values.
+* **The <samp>&#42;opts&#42;</samp> catchall** – a map of options to values.
 
 ### Optargs
 
