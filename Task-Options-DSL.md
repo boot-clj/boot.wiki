@@ -115,7 +115,7 @@ in Clojure-land.
 
 ### Types
 
-type               | parse fn                             | validate fn
+type hint          | parse fn                             | validate fn
 -------------------|--------------------------------------|---------------
 <samp>int</samp>   | <samp>read-string</samp>             | <samp>integer?</samp>
 <samp>float</samp> | <samp>read-string</samp>             | <samp>float?</samp>
