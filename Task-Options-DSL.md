@@ -91,6 +91,7 @@ represented by a number of symbols and a string:
   [f foo FOO str "The foo option."
    ↑  ↑   ↑   ↑          ↑
    1  2   3   4          5
+   ...
 ```
 
 1. **Short name** – one-character, must be unique (`h` is reserved by boot)
@@ -148,6 +149,7 @@ enough to determine their value.
 (deftask foo
   "Does foo."
   [f foo bool "Enable foo behavior."
+   ...
 ```
 ```clojure
 boot.user=> (foo "-f")
@@ -165,6 +167,7 @@ number of times the option was given on the command line.
 (deftask foo
   "Does foo."
   [f foo int "The number of foos."
+   ...
 ```
 ```clojure
 boot.user=> (foo "-fff")
@@ -179,6 +182,7 @@ Simple options have a single, required argument.
 (deftask foo
   "Does foo."
   [f foo LEVEL int "The initial foo level."
+   ...
 ```
 ```clojure
 boot.user=> (foo "-f" "100")
@@ -194,6 +198,7 @@ line `conj`es items onto the set or vector.
 (deftask foo
   "Does foo."
   [f foo LEVELS #{int} "The set of initial foo levels."
+   ...
 ```
 ```clojure
 boot.user=> (foo "-f" "100" "-f" "200" "-f" "300")
@@ -211,6 +216,7 @@ vectors, or vectors of vectors.
   [f foo FOO=BAR {kw sym} "The foo option."
             ↑       ↑
             1       2
+   ...
 ```
 ```clojure
 boot.user=> (foo "-f" "bar=baz")
@@ -234,6 +240,7 @@ A set of vector triples:
 (deftask foo
   "Does foo."
   [f foo FOO=BAR:BAZ #{[kw sym str]} "The foo option."
+   ...
 ```
 ```clojure
 boot.user=> (foo "-f" "bar=baz:baf")
