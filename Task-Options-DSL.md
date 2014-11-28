@@ -187,8 +187,8 @@ boot.user=> (foo "-f" "100")
 
 #### Multi Options
 
-Options can also be sets or vectors. Multiple uses of the option on the command
-line `conj` items onto the set or vector.
+Options can also be sets or vectors. Multiple use of the option on the command
+line `conj`es items onto the set or vector.
 
 ```clojure
 (deftask foo
