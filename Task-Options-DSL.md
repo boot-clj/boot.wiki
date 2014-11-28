@@ -171,7 +171,7 @@ boot.user=> (foo "-fff")
 {:foo 3}
 ```
 
-#### Simple Options
+#### Simple
 
 Simple options have a single, required argument.
 
@@ -185,7 +185,7 @@ boot.user=> (foo "-f" "100")
 {:foo 100}
 ```
 
-#### Multi Options
+#### Multi
 
 Options can also be sets or vectors. Multiple use of the option on the command
 line `conj`es items onto the set or vector.
