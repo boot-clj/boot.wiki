@@ -99,7 +99,7 @@ represented by a number of symbols and a string:
 4. **Type** – the Clojure data type hint for the option value
 5. **Description** – incorporated into command line help output and docstring
 
-### Optargs & Types
+## Optargs & Types
 
 The [optarg] is an optional placeholder that indicates that the associated
 option takes a required argument. This is in contrast with flag or counter
@@ -113,7 +113,7 @@ The optargs and type declarations work together to specify how command line
 arguments are parsed and converted into the corresponding keyword arguments
 in Clojure-land.
 
-#### Types
+### Types
 
 type hint              | parsing action                       | type check
 -----------------------|--------------------------------------|---------------
