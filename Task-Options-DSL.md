@@ -115,6 +115,8 @@ in Clojure-land.
 
 ### Types
 
+Option type declarations provide a concise language for simultaneously
+
 type hint          | parse fn                             | validate fn
 -------------------|--------------------------------------|---------------
 <samp>int</samp>   | <samp>read-string</samp>             | <samp>integer?</samp>
