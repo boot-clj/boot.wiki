@@ -109,6 +109,10 @@ The `foo` above is a simple example of an option with a required argument.
 For more complex applications the DSL provides a mechanism by which additional
 structure can be encoded in the optarg.
 
+The optargs and type declarations work together to specify how command line
+arguments are parsed and converted into the corresponding keyword arguments
+in Clojure-land.
+
 ```clojure
 (deftask foo
   "Does foo."
@@ -129,7 +133,8 @@ boot.user=> (foo "-f" "bar=baz" "-f" "baf=quux")
    In fact, any non alpha-numeric character in the optarg placeholder is
    interpreted as a character to split on. The splitting produces a vector.
 
-2. **Conjing** – Each invocation of the option on the command line `conj`es
+2. **Conjing** – Each use of the option on the command line `conj`es the split
+   value vector onto the collection 
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
