@@ -296,14 +296,12 @@ next handler repeatedly:
     (fn [fileset]
       (while true
         (Thread/sleep 5000)
-        (reset-build!)      ; [1]
-        (try
-          (-> fileset
-              reset-fileset ; [2]
-              commit!
-              next-handler)
-          (catch Throwable error
-            (.printStackTrace error)))))))
+        (reset-build!)         ; [1]
+        (try (-> fileset
+                 reset-fileset ; [2]
+                 commit!
+                 next-handler)
+             (catch Throwable error (.printStackTrace error)))))))
 ```
 
 The annotated lines above reset the build state between iterations. Normally,
