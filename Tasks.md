@@ -75,10 +75,13 @@ From top to bottom:
      not molest these directories or the files they contain in any way.
 
 2. **Directory watch service** – Uses the native filesystem events API to
-   monitor the project directories. Project files are copied into temporary
-   directories managed by boot whenever they are modified. This effectively decouples the project files
-   from the class path. Decoupling project files and classpath allows tasks to remove and add files to the classpath without modifying the user's project files.
-   
+   monitor the project directories. Project files are copied into
+   temporary directories managed by boot whenever they are
+   modified. This effectively decouples the project files from the
+   class path. Decoupling project files and classpath allows tasks to
+   remove and add files to the classpath without modifying the user's
+   project files.
+
    _Note that this is not the same as the <samp>watch</samp> task. This is a
    background thread used internally by boot. No tasks are run when these
    files change._
