@@ -118,6 +118,10 @@ structure can be encoded in the optarg.
 boot.user=> (foo "-f" "bar=baz")
 {:foo {:bar baz}}
 ```
+```clojure
+boot.user=> (foo "-f" "bar=baz" "-f" "baf=quux")
+{:foo {:bar baz :baf quux}}
+```
 
 This shows "splitting" of the optarg on the `=` character. In fact, any
 non alpha-numeric character in the optarg placeholder is interpreted as a
