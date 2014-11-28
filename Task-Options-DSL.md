@@ -137,6 +137,21 @@ patterns are supported.
 Rather than attempt a rigorous specification of the DSL we provide a number of
 examples to illustrate intuitivly how it is used.
 
+### Flags
+
+Flags are boolean options. They take no arguments–their presence or absence is
+enough to determine their value.
+
+```clojure
+(deftask foo
+  "Does foo."
+  [f foo bool "Enable foo behavior."
+```
+```clojure
+boot.user=> (foo "-f")
+{:foo true}
+```
+
 ```clojure
 (deftask foo
   "Does foo."
