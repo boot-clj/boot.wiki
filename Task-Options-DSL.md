@@ -178,11 +178,11 @@ Simple options have a single, required argument.
 ```clojure
 (deftask foo
   "Does foo."
-  [f foo int "The number of foos."
+  [f foo LEVEL int "The initial foo level."
 ```
 ```clojure
-boot.user=> (foo "-fff")
-{:foo 3}
+boot.user=> (foo "-f" "100")
+{:foo 100}
 ```
 
 #### Maps
