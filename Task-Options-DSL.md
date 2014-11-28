@@ -131,6 +131,11 @@ type hint          | parse fn                             | validate fn
 <samp>edn</samp>   | <samp>read-string</samp>             | <samp>(constantly true)</samp>
 <samp>code</samp>  | <samp>(comp eval read-string)</samp> | <samp>(constantly true)</samp>
 
+Options can also be declared as collections of these primitive types. Sets,
+maps, and vectors are supported. There is an obvious limit to the complexity
+of option types on the command line; only the most useful and straightforward
+patterns are supported.
+
 ```clojure
 (deftask foo
   "Does foo."
