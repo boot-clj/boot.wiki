@@ -99,12 +99,12 @@ or, equivalently, as:
   <em>fileset</em> &rarr; <code>FILESET OPERATIONS</code> &rarr; <em>fileset’</em>
 </samp>
 
-Note that the operations on fileset values return new values.
+Operations on fileset values return new values.
 
-> The underlying filesystem is not immutable. The fileset
+> _**Note:** The underlying filesystem is not immutable. The fileset
 > protocol provides a `commit!` method to sync a given immutable
 > fileset with the underlying mutable filesystem. This overwrites
-> the files on disk to reflect the state of the fileset object.
+> the files on disk to reflect the state of the fileset object._
 
 ### The Task Model
 
