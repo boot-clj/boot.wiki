@@ -134,6 +134,9 @@ patterns are supported.
 
 ## Examples
 
+Rather than attempt a rigorous specification of the DSL we provide a number of
+examples to illustrate the intuitive model.
+
 ```clojure
 (deftask foo
   "Does foo."
