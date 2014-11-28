@@ -185,6 +185,21 @@ boot.user=> (foo "-f" "100")
 {:foo 100}
 ```
 
+#### Multi Options
+
+Options can also be sets or vectors. Multiple uses of the option on the command
+line `conj` items onto the set or vector.
+
+```clojure
+(deftask foo
+  "Does foo."
+  [f foo LEVELS #{int} "The set of initial foo levels."
+```
+```clojure
+boot.user=> (foo "-f" "100" "-f" "200" "-f" "300")
+{:foo #{100, 200, 300}}
+```
+
 #### Maps
 
 ```clojure
