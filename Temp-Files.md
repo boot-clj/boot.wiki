@@ -156,7 +156,7 @@ Boot build processes usually consist of two main types of tasks:
   * create JAR files, executables, etc.
   * consume intermediate files to produce final artifacts.
 
-> Note that tasks may perform activities of one or both types.
+> _**Note:** tasks may perform activities of one or both types._
 
 ### Roles of Files
 
@@ -175,8 +175,8 @@ them:
   * consumed by packaging tasks
   * created by build or packaging tasks
 
-> Note that these roles represent orthogonal concerns. A given file may belong
-> to either or both roles.
+> _**Note:** these roles are not mutually exclusive; they represent orthogonal
+> concerns, and files may have either or both roles assigned._
 
 ### Fileset Components
 
