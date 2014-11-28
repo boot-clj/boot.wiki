@@ -115,17 +115,17 @@ in Clojure-land.
 
 #### Types
 
-type hint | parsing action
-----------|---------------
-<samp>int</samp>       | <samp>read-string</samp>
-<samp>float</samp>     | <samp>read-string</samp>
-<samp>str</samp>       | <samp>identity</samp>
-<samp>kw</samp>        | <samp>keyword</samp>
-<samp>sym</samp>       | <samp>symbol</samp>
-<samp>char</samp>      | <samp>first</samp>
-<samp>bool</samp>      | <samp>identity</samp>
-<samp>any</samp>       | <samp>read-string</samp>
-<samp>code</samp>      | <samp>(comp eval read-string)</samp>
+type hint              | parsing action                       | type check
+-----------------------|--------------------------------------|---------------
+<samp>int</samp>       | <samp>read-string</samp>             | integer?
+<samp>float</samp>     | <samp>read-string</samp>             | float?
+<samp>str</samp>       | <samp>identity</samp>                | string?
+<samp>kw</samp>        | <samp>keyword</samp>                 | keyword?
+<samp>sym</samp>       | <samp>symbol</samp>                  | symbol?
+<samp>char</samp>      | <samp>first</samp>                   | char?
+<samp>bool</samp>      | <samp>identity</samp>                | #(contains? #{true false} %)
+<samp>any</samp>       | <samp>read-string</samp>             | (constantly true)
+<samp>code</samp>      | <samp>(comp eval read-string)</samp> | (constantly true)
 
 ```clojure
 (deftask foo
