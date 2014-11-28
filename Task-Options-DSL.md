@@ -115,9 +115,9 @@ in Clojure-land.
 
 ### Types
 
-Option type declarations provide a concise language specifying how the option
-is to be parsed from them command line. They also serve as templates for the
-generated online documentation and validation of task arguments.
+Option type declarations provide a concise language specifying how command
+line arguments are parsed. They also serve as templates for the generated
+ documentation and validation of task options.
 
 type hint          | parse fn                             | validate fn
 -------------------|--------------------------------------|---------------
