@@ -159,6 +159,8 @@ boot.user=> (foo "-f")
 Counters are options which, like flags, take no arguments. Their value is the
 number of times the option was given on the command line.
 
+> _**Note:** no optarg is specified because this option takes no argument._
+
 ```clojure
 (deftask foo
   "Does foo."
