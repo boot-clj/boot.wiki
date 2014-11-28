@@ -142,7 +142,7 @@ examples to illustrate intuitivly how it is used.
 Flags are boolean options. They take no arguments–their presence or absence is
 enough to determine their value.
 
-> _**Note:** no optarg is specified._
+> _**Note:** no optarg is specified because this option takes no argument._
 
 ```clojure
 (deftask foo
