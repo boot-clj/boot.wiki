@@ -199,8 +199,8 @@ The relationship between roles and components is one of consumer and producer.
   their intent with respect to how subsequent tasks in the pipeline will use
   them.
 
-> Tasks are normally both consumer and producer. They consume files from the
-> fileset, create artifacts of their own, and add them to the fileset.
+> _**Note:** tasks are normally both consumer and producer; they consume files
+> from the fileset and create artifacts of their own, adding them to the fileset._
 
 ### Temp Directories
 
