@@ -202,6 +202,9 @@ boot.user=> (foo "-f" "100" "-f" "200" "-f" "300")
 
 #### Complex Options
 
+Option values can also be collections of collections. They can be maps, sets of
+vectors, or vectors of vectors.
+
 ```clojure
 (deftask foo
   "Does foo."
@@ -223,7 +226,7 @@ boot.user=> (foo "-f" "bar=baz" "-f" "baf=quux")
    interpreted as a character to split on. The splitting produces a vector.
 
 2. **Conjing** – Each use of the option on the command line `conj`es the split
-   value vector onto the collection 
+   value vector onto the collection map.
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
