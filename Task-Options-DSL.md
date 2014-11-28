@@ -129,7 +129,7 @@ boot.user=> (foo "-f" "bar=baz" "-f" "baf=quux")
    In fact, any non alpha-numeric character in the optarg placeholder is
    interpreted as a character to split on. The splitting produces a vector.
 
-2. **Conjing** – 
+2. **Conjing** – Each invocation of the option on the command line `conj`es
 
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
