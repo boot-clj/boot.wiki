@@ -117,15 +117,15 @@ in Clojure-land.
 
 type hint | parsing action
 ----------|---------------
-<samp>int</samp>       | read-string
-<samp>float</samp>     | read-string
-<samp>str</samp>       | identity
-<samp>kw</samp>        | keyword
-<samp>sym</samp>       | symbol
-<samp>char</samp>      | first
-<samp>bool</samp>      | identity
-<samp>any</samp>       | read-string
-<samp>code</samp>      | (comp eval read-string)
+<samp>int</samp>       | <samp>read-string</samp>
+<samp>float</samp>     | <samp>read-string</samp>
+<samp>str</samp>       | <samp>identity</samp>
+<samp>kw</samp>        | <samp>keyword</samp>
+<samp>sym</samp>       | <samp>symbol</samp>
+<samp>char</samp>      | <samp>first</samp>
+<samp>bool</samp>      | <samp>identity</samp>
+<samp>any</samp>       | <samp>read-string</samp>
+<samp>code</samp>      | <samp>(comp eval read-string)</samp>
 
 ```clojure
 (deftask foo
