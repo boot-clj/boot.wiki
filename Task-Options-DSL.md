@@ -137,7 +137,7 @@ patterns are supported.
 Rather than attempt a rigorous specification of the DSL we provide a number of
 examples to illustrate intuitivly how it is used.
 
-#### Flags
+### Flags
 
 Flags are boolean options. They take no arguments–their presence or absence is
 enough to determine their value.
@@ -154,7 +154,7 @@ boot.user=> (foo "-f")
 {:foo true}
 ```
 
-#### Counters
+### Counters
 
 Counters are options which, like flags, take no arguments. Their value is the
 number of times the option was given on the command line.
@@ -171,7 +171,7 @@ boot.user=> (foo "-fff")
 {:foo 3}
 ```
 
-#### Simple Options
+### Simple Options
 
 Simple options have a single, required argument.
 
@@ -185,7 +185,7 @@ boot.user=> (foo "-f" "100")
 {:foo 100}
 ```
 
-#### Multi Options
+### Multi Options
 
 Options can also be sets or vectors. Multiple use of the option on the command
 line `conj`es items onto the set or vector.
@@ -200,7 +200,7 @@ boot.user=> (foo "-f" "100" "-f" "200" "-f" "300")
 {:foo #{100, 200, 300}}
 ```
 
-#### Complex Options
+### Complex Options
 
 Option values can also be collections of collections. They can be maps, sets of
 vectors, or vectors of vectors.
