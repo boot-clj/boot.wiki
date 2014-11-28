@@ -228,5 +228,19 @@ boot.user=> (foo "-f" "bar=baz" "-f" "baf=quux")
 2. **Conjing** – Each use of the option on the command line `conj`es the split
    value vector onto the collection map.
 
+```clojure
+(deftask foo
+  "Does foo."
+  [f foo FOO=BAR:BAZ #{[kw sym str]} "The foo option."
+```
+```clojure
+boot.user=> (foo "-f" "bar=baz:baf")
+{:foo #{[:bar baz "baf"]}}
+```
+```clojure
+boot.user=> (foo "-f" "bar=baz:baf" "-f" "baf=quux:xyzzy")
+{:foo #{[:bar baz "baf"] [:baf quux "xyzzy"]}}
+```
+
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
