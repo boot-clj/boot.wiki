@@ -99,20 +99,6 @@ represented by a number of symbols and a string:
 4. **Type** – the Clojure data type hint for the option value
 5. **Description** – incorporated into command line help output and docstring
 
-## Optargs & Types
-
-The [optarg] is an optional placeholder that indicates that the associated
-option takes a required argument. This is in contrast with flag or counter
-type options that take no arguments.
-
-The `foo` above is a simple example of an option with a required argument.
-For more complex applications the DSL provides a mechanism by which additional
-structure can be encoded in the optarg.
-
-The optargs and type declarations work together to specify how command line
-arguments are parsed and converted into the corresponding keyword arguments
-in Clojure-land.
-
 ### Types
 
 Option type declarations provide a concise language specifying how command
@@ -135,6 +121,22 @@ Options can also be declared as collections of these primitive types. Sets,
 maps, and vectors are supported. There is an obvious limit to the complexity
 of option types on the command line; only the most useful and straightforward
 patterns are supported.
+
+### Optargs
+
+The [optarg] is an optional placeholder that indicates that the associated
+option takes a required argument. This is in contrast with flag or counter
+type options that take no arguments.
+
+The `foo` above is a simple example of an option with a required argument.
+For more complex applications the DSL provides a mechanism by which additional
+structure can be encoded in the optarg.
+
+The optargs and type declarations work together to specify how command line
+arguments are parsed and converted into the corresponding keyword arguments
+in Clojure-land.
+
+## Examples
 
 ```clojure
 (deftask foo
