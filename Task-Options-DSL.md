@@ -228,6 +228,8 @@ boot.user=> (foo "-f" "bar=baz" "-f" "baf=quux")
 2. **Conjing** – Each use of the option on the command line `conj`es the split
    value vector onto the collection map.
 
+A set of vector triples:
+
 ```clojure
 (deftask foo
   "Does foo."
