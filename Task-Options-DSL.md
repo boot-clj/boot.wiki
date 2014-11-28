@@ -152,6 +152,23 @@ boot.user=> (foo "-f")
 {:foo true}
 ```
 
+#### Counters
+
+Counters are options which, like flags, take no arguments. Their value is an
+integer denoting the number of times the option was given on the command line.
+
+```clojure
+(deftask foo
+  "Does foo."
+  [f foo int "The number of foos."
+```
+```clojure
+boot.user=> (foo "-fff")
+{:foo 3}
+```
+
+#### Maps
+
 ```clojure
 (deftask foo
   "Does foo."
