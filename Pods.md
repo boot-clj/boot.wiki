@@ -20,7 +20,7 @@ library. Pods are:
 * **Isolated** – pods can be created with arbitrary dependencies and classpaths,
   and these do not affect the environment outside the pod.
   
-* 
+* **Self-contained** – pods are completely independent Clojure runtimes.
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
