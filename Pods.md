@@ -29,12 +29,15 @@ Expressions can then be evaluated in these pods to do work or compute.
 
 ## Pods API
 
-The pods API is defined in the [boot.pod] namespace.
+The pods API is defined in the [boot.pod] namespace. This namespace contains
+functions useful for managing dependencies and classpaths. It is available in
+any pod.
 
 <dl>
   <dt><samp>(make-pod env)</samp></dt>
   <dd>
-    Creates a new pod with the given <code>env</code>.
+    Creates a new pod with the given [[boot environment|Boot-Environment]]
+    <code>env</code>.
   </dd>
 </dl>
 
