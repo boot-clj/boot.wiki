@@ -42,10 +42,12 @@ any pod.
 
   <dt><samp>(with-eval-in pod body&#42;)</samp></dt>
   <dd>
-    Evaluate 
+    Evaluate the <code>body</code> expressions in the <code>pod</code> and
+    return the result. The <code>body</code> expressions are [templates].
   </dd>
 </dl>
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
 [boot.pod]: https://github.com/boot-clj/boot/blob/master/boot/pod/src/boot/pod.clj
+[templates]: https://github.com/brandonbloom/backtick
