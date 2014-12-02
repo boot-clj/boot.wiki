@@ -57,9 +57,12 @@ any pod.
 
   <dt><samp>(with-eval-in pod body&#42;)</samp></dt>
   <dd>
-    Evaluate the <code>body</code> expressions in the <code>pod</code> and
+    <p>Evaluate the <code>body</code> expressions in the <code>pod</code> and
     return the result. The <code>body</code> expressions are
-    <a href="https://github.com/brandonbloom/backtick">templates</a>.
+    <a href="https://github.com/brandonbloom/backtick">templates</a>.</p>
+
+    <p><em>The <samp>body</samp> and the pod's result must be able to be
+    printed by <samp>pr-str</samp> and then read by <samp>read-string</samp>.
   </dd>
 
   <dt><samp>(with-call-in pod expr)</samp></dt>
@@ -69,6 +72,7 @@ any pod.
     <a href="https://github.com/brandonbloom/backtick">template</a>. It must
     be a list whose first item is a namespace-qualified symbol (the function
     to call).</p>
+
     <p><em>The <samp>expr</samp> and the pod's result must be able to be
     printed by <samp>pr-str</samp> and then read by <samp>read-string</samp>.
   </dd>
