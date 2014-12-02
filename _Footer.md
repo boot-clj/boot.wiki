@@ -1,3 +1,3 @@
-If you have questions or need help, please [visit our Discourse site](http://hoplon.discoursehosting.net/).
-
 You can find other developers and users in [the `#hoplon` channel on freenode IRC](http://webchat.freenode.net/?channels=hoplon).
+
+If you have questions or need help, please [visit our Discourse site](http://hoplon.discoursehosting.net/).
