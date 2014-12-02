@@ -37,7 +37,7 @@ any pod.
   <dt><samp>(make-pod env)</samp></dt>
   <dd>
     Creates a new pod with the given [[boot environment|Boot-Environment]]
-    <code>env</code>.
+    <code>env</code> and returns it.
   </dd>
 </dl>
 
