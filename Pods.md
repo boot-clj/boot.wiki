@@ -55,7 +55,20 @@ any pod.
     be a list whose first item is a namespace-qualified symbol (the function
     to call).
   </dd>
+
+  <dt><samp>(destroy-pod pod)</samp></dt>
+  <dd>
+    Prepares the <code>pod</code> so it can be collected as garbage by the JVM.
+    Note that this won't shut down threads running in the pod other than the
+    Clojure agent pool, and running threads can prevent the pod from being
+    reaped by the garbage collector.
+  </dd>
 </dl>
+
+### Pod Pools
+
+Pods can take some time to warm up, so it's sometimes useful to maintain a
+pool of pods in reserve, ready for use. Boot provides some functions for this.
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
