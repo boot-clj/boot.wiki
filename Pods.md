@@ -75,7 +75,19 @@ pool of pods in reserve, ready for use.
   <dt><samp>(pod-pool size env)</samp></dt>
   <dd>
     Creates a pool of pods such that there will always be <code>size</code>
-    pods available. Returns a pool object.
+    pods available. Returns a pool service object.
+  </dd>
+
+  <dt><samp>(pool-service)</samp></dt>
+  <dd>
+    Invoking a pool service object with no arguments obtains a reference to the
+    current active pod in the pool.
+  </dd>
+
+  <dt><samp>(<em>pool-service</em> x)</samp></dt>
+  <dd>
+    Invoking a pool service object with no arguments obtains a reference to the
+    current active pod in the pool.
   </dd>
 </dl>
 
