@@ -13,7 +13,8 @@ dependencies can be isolated from each other: we call this technique _pods_.
 ## Overview
 
 Pods are self-contained Clojure runtimes, built using the excellent [projectodd/shimdandy]
-library.
+library. Pods can be created and destroyed at any time. Pods are first-class
+objects. Pods can be created by code running in another pod.
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [projectodd/shimdandy]: https://github.com/projectodd/shimdandy
