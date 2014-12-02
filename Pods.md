@@ -22,8 +22,6 @@ excellent [shimdandy] library. Pods are:
   
 * **Self-contained** – pods are completely independent Clojure runtimes.
 
-## Usage
-
 The primary avenue of attack when faced with dependency hell is **isolation**.
 Dependencies are separated into logically independent subsets that provide
 specific functionality. Pods are created and these dependencies loaded in them.
