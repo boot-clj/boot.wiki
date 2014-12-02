@@ -27,6 +27,12 @@ Dependencies are separated into logically independent subsets that provide
 specific functionality. Pods are created and these dependencies loaded in them.
 Expressions can then be evaluated in these pods to do work or compute.
 
+### Limitations
+
+Since pods are separate Clojure runtimes, objects created in one pod cannot be
+used in another (each runtime has its own protocol implementations and class
+definitions which are not accessible from other runtimes).
+
 ## Pods API
 
 The pods API is defined in the [boot.pod] namespace. This namespace contains
@@ -40,6 +46,15 @@ any pod.
     <code>env</code> and returns it.
   </dd>
 
+  <dt><samp>(destroy-pod pod)</samp></dt>
+  <dd>
+    <p>Prepares the <code>pod</code> so it can be collected as garbage by the
+    JVM.</p>
+    <p><em>Note that this won't shut down threads running in the pod other
+    than the Clojure agent pool, and running threads can prevent the pod from
+    being reaped by the garbage collector.</em></p>
+  </dd>
+
   <dt><samp>(with-eval-in pod body&#42;)</samp></dt>
   <dd>
     Evaluate the <code>body</code> expressions in the <code>pod</code> and
@@ -49,20 +64,23 @@ any pod.
 
   <dt><samp>(with-call-in pod expr)</samp></dt>
   <dd>
-    Evaluate the <code>expr</code> expression in the <code>pod</code> and
+    <p>Evaluate the <code>expr</code> expression in the <code>pod</code> and
     return the result. The <code>expr</code> expression is a
     <a href="https://github.com/brandonbloom/backtick">template</a>. It must
     be a list whose first item is a namespace-qualified symbol (the function
-    to call).
+    to call).</p>
+    <p><em>The <code>expr</code> and the pod's result must be able to be
+    printed by <code>pr-str</code> and then read by <code>read-string</code>.
   </dd>
 
-  <dt><samp>(destroy-pod pod)</samp></dt>
+  <dt><samp>(.require pod ns)</samp></dt>
   <dd>
-    <p>Prepares the <code>pod</code> so it can be collected as garbage by the
-    JVM.</p>
-    <p><em>Note that this won't shut down threads running in the pod other
-    than the Clojure agent pool, and running threads can prevent the pod from
-    being reaped by the garbage collector.</em></p>
+    Does <code>clojure.core/require</code> of the namespace string
+    <code>ns</code> in the given <code>pod</code>.
+  </dd>
+
+  <dt><samp>(.invoke pod f args&#42;)</samp></dt>
+  <dd>
   </dd>
 </dl>
 
