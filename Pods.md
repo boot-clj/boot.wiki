@@ -27,11 +27,9 @@ Dependencies are separated into logically independent subsets that provide
 specific functionality. Pods are created and these dependencies loaded in them.
 Expressions can then be evaluated in these pods to do work or compute.
 
-### Limitations
-
-Since pods are separate Clojure runtimes, objects created in one pod cannot be
-used in another (each runtime has its own protocol implementations and class
-definitions which are not accessible from other runtimes).
+> Since pods are separate Clojure runtimes, objects created in one pod cannot
+> be used in another (each runtime has its own protocol implementations and
+> class definitions which are not accessible from other runtimes).
 
 ## Pods API
 
