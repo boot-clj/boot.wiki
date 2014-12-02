@@ -22,7 +22,9 @@ excellent [shimdandy] library. Pods are:
   
 * **Self-contained** – pods are completely independent Clojure runtimes.
 
-Pods are used to segregate dependencies 
+## Usage
+
+
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
