@@ -40,14 +40,9 @@ any pod.
     <code>env</code> and returns it.
   </dd>
 
-  <dt><samp>(with-call-in pod expr)</samp></dt>
+  <dt><samp>(with-eval-in pod body&#42;)</samp></dt>
   <dd>
-    Creates a new pod with the given [[boot environment|Boot-Environment]]
-    <code>env</code> and returns it.
-    <p>Example:</p>
-<pre><code>foo
-bar
-</code></pre>
+    Evaluate 
   </dd>
 </dl>
 
