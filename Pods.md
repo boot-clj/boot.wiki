@@ -84,10 +84,16 @@ pool of pods in reserve, ready for use.
     current active pod in the pool.
   </dd>
 
-  <dt><samp>(<span style="text-decoration:underline">pool-service</span> x)</samp></dt>
+  <dt><samp>(pool-service :refresh)</samp></dt>
   <dd>
-    Invoking a pool service object with no arguments obtains a reference to the
-    current active pod in the pool.
+    Invoking a pool service object with the <code>:refresh</code> argument
+    destroys the current active pod and replaces it with another from the pool.
+  </dd>
+
+  <dt><samp>(pool-service :shutdown)</samp></dt>
+  <dd>
+    Invoking a pool service object with the <code>:shutdown</code> argument
+    destroys all pods in the pool and shuts down the service.
   </dd>
 </dl>
 
