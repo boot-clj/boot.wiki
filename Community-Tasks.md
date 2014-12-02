@@ -2,7 +2,7 @@
 
 Please feel free to edit this page and add your tasks!
 
-| Description               | Link | Tempdirs ready? |
+| Description               | Link | [Tempdirs](https://github.com/boot-clj/boot/tree/tempdirs) ready? |
 |---------------------------|------|-----------------|
 | Clojurescript Compiler    | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs) | ? |
 | Clojurescript REPL        | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl) | ? |
