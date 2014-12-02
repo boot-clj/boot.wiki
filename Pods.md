@@ -6,6 +6,10 @@ Boot's primary purpose is to bootstrap Clojure applications. This involves
 bringing up the JVM, starting a Clojure runtime, and fetching and loading JAR
 dependencies from Maven repositories.
 
-Boot provides the means to manage this bootstrapping process from within your
-project's Clojure code. This is a powerful thing but it also introduces a new
-concept: the separation of bootstrapping code from application code.
+These dependencies provide a lot of value, but managing them can be difficult.
+Transitive dependencies (i.e. dependencies of dependencies) may conflict with
+each other (eg. two different project dependencies themselves depend on
+different, incompatible versions of the same transitive dependency). This can
+lead to [dependency hell].
+
+[dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
