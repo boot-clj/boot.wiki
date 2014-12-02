@@ -43,7 +43,7 @@ any pod.
   <dt><samp>(with-eval-in pod body&#42;)</samp></dt>
   <dd>
     Evaluate the <code>body</code> expressions in the <code>pod</code> and
-    return the result. The <code>body</code> expressions are [templates].
+    return the result. The <code>body</code> expressions are [templates] .
   </dd>
 </dl>
 
