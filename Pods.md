@@ -17,7 +17,8 @@ library. Pods are:
 
 * **First-class objects** – create anonymous pods, pass them to functions, etc.
 
-* **Isolated** – pods can be created with arbitrary dependencies and classpaths
+* **Isolated** – pods can be created with arbitrary dependencies and classpaths,
+  and these do not affect the environment outside the pod
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
