@@ -84,7 +84,7 @@ pool of pods in reserve, ready for use.
     current active pod in the pool.
   </dd>
 
-  <dt><samp>(<em>pool-service</em> x)</samp></dt>
+  <dt><samp>(<span style="text-decoration:underline">pool-service</span> x)</samp></dt>
   <dd>
     Invoking a pool service object with no arguments obtains a reference to the
     current active pod in the pool.
