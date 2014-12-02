@@ -58,10 +58,11 @@ any pod.
 
   <dt><samp>(destroy-pod pod)</samp></dt>
   <dd>
-    Prepares the <code>pod</code> so it can be collected as garbage by the
-    JVM. <em>Note that this won't shut down threads running in the pod other
+    <p>Prepares the <code>pod</code> so it can be collected as garbage by the
+    JVM.</p>
+    <p><em>Note that this won't shut down threads running in the pod other
     than the Clojure agent pool, and running threads can prevent the pod from
-    being reaped by the garbage collector.</em>
+    being reaped by the garbage collector.</em></p>
   </dd>
 </dl>
 
