@@ -12,8 +12,8 @@ dependencies can be isolated from each other: we call this technique _pods_.
 
 ## Overview
 
-Pods are self-contained Clojure runtimes, built using the excellent [shimdandy]
-library. Pods are:
+Pods are Clojure runtimes loaded from separate class loaders, built using the
+excellent [shimdandy] library. Pods are:
 
 * **First-class** – create anonymous pods, pass them to functions, etc.
 
@@ -21,6 +21,8 @@ library. Pods are:
   and these do not affect the environment outside the pod.
   
 * **Self-contained** – pods are completely independent Clojure runtimes.
+
+Pods are used to segregate dependencies 
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
