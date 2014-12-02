@@ -17,8 +17,7 @@ library. Pods are:
 
 * **First-class objects** – create anonymous pods, pass them to functions, etc.
 
-* **Bootstrapped separately** – specify dependencies, classpath dirs, etc. when
-  creating the pod
+* **Isolated** – use different dependencies, classpath dirs, etc. for the pod
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
