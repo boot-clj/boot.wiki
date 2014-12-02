@@ -4,10 +4,10 @@
 
 Boot's primary purpose is to bootstrap Clojure applications. This involves
 bringing up the JVM, starting a Clojure runtime, and fetching and loading JAR
-dependencies from Maven repositories. Automatic resolution of dependencies is
-valuable, but you can easily end up in [dependency hell] if you aren't careful.
+dependencies from Maven repositories.
 
-Boot provides a mechanism by which dependencies can be isolated from each
-other.
+Automatic resolution of dependencies is great, but you can easily end up in
+[dependency hell] if you aren't careful. Boot provides a mechanism by which
+dependencies can be isolated from each other: we call this technique _pods_.
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
