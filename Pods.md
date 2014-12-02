@@ -66,7 +66,7 @@ any pod.
   </dd>
 </dl>
 
-### Pod Pools
+### Pod Pool Service
 
 Pods can take some time to warm up, so it's sometimes useful to maintain a
 pool of pods in reserve, ready for use.
