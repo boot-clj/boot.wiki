@@ -229,7 +229,7 @@ with the filesystem. The fileset object is:
 
 ## Fileset & Temp Dirs API
 
-The functions that make up the temp dirs API are all in the [boot.core](https://github.com/boot-clj/boot/blob/master/boot/core/src/boot/core.clj)
+The functions that make up the temp dirs API are all in the [boot.core]
 namespace.
 
 #### Temp Directories
@@ -442,3 +442,4 @@ the interesting stuff happens:
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
 [Clojure transducers]: http://clojure.org/transducers
+[boot.core]: https://github.com/boot-clj/boot/blob/master/boot/core/src/boot/core.clj

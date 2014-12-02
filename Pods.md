@@ -24,7 +24,22 @@ excellent [shimdandy] library. Pods are:
 
 ## Usage
 
+The primary avenue of attack when faced with dependency hell is **isolation**.
+Dependencies are separated into logically independent subsets that provide
+specific functionality. Pods are created and these dependencies loaded in them.
+Expressions can then be evaluated in these pods to do work or compute.
 
+### Pods API
+
+The pods API is defined in the [boot.pod] namespace.
+
+<dl>
+  <dt><samp>(make-pod env)</samp></dt>
+  <dd>
+    Creates a new pod with the given <code>env</code>.
+  </dd>
+</dl>
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
+[boot.pod]: https://github.com/boot-clj/boot/blob/master/boot/pod/src/boot/pod.clj
