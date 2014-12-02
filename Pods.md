@@ -44,6 +44,7 @@ any pod.
   <dd>
     Creates a new pod with the given [[boot environment|Boot-Environment]]
     <code>env</code> and returns it.
+    <p>Example:</p>
 <pre><code>foo
 bar
 </code></pre>
