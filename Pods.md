@@ -46,6 +46,13 @@ any pod.
     return the result. The <code>body</code> expressions are
     <a href="https://github.com/brandonbloom/backtick">templates</a>.
   </dd>
+
+  <dt><samp>(with-call-in pod expr)</samp></dt>
+  <dd>
+    Evaluate the <code>expr</code> expression in the <code>pod</code> and
+    return the result. The <code>expr</code> expression is a
+    <a href="https://github.com/brandonbloom/backtick">template</a>.
+  </dd>
 </dl>
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
