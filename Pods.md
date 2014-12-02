@@ -29,7 +29,7 @@ Dependencies are separated into logically independent subsets that provide
 specific functionality. Pods are created and these dependencies loaded in them.
 Expressions can then be evaluated in these pods to do work or compute.
 
-### Pods API
+## Pods API
 
 The pods API is defined in the [boot.pod] namespace.
 
