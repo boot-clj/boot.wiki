@@ -39,6 +39,12 @@ any pod.
     Creates a new pod with the given [[boot environment|Boot-Environment]]
     <code>env</code> and returns it.
   </dd>
+
+  <dt><samp>(with-call-in pod expr)</samp></dt>
+  <dd>
+    Creates a new pod with the given [[boot environment|Boot-Environment]]
+    <code>env</code> and returns it.
+  </dd>
 </dl>
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
