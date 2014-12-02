@@ -69,17 +69,17 @@ any pod.
     <a href="https://github.com/brandonbloom/backtick">template</a>. It must
     be a list whose first item is a namespace-qualified symbol (the function
     to call).</p>
-    <p><em>The <code>expr</code> and the pod's result must be able to be
-    printed by <code>pr-str</code> and then read by <code>read-string</code>.
+    <p><em>The <samp>expr</samp> and the pod's result must be able to be
+    printed by <samp>pr-str</samp> and then read by <samp>read-string</samp>.
   </dd>
 
-  <dt><samp>(.require pod ns)</samp></dt>
+  <dt><samp>(.require pod ^String ns)</samp></dt>
   <dd>
-    Does <code>clojure.core/require</code> of the namespace string
-    <code>ns</code> in the given <code>pod</code>.
+    Does <code>clojure.core/require</code> of the namespace <code>ns</code> in
+    the given <code>pod</code>.
   </dd>
 
-  <dt><samp>(.invoke pod f args&#42;)</samp></dt>
+  <dt><samp>(.invoke pod ^String f args&#42;)</samp></dt>
   <dd>
   </dd>
 </dl>
