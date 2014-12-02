@@ -61,8 +61,8 @@ any pod.
     return the result. The <code>body</code> expressions are
     <a href="https://github.com/brandonbloom/backtick">templates</a>.</p>
 
-    <p><em>The <samp>body</samp> and the pod's result must be able to be
-    printed by <samp>pr-str</samp> and then read by <samp>read-string</samp>.
+    <p><em>The <samp>body</samp> and the result must be able to be printed by
+    <samp>pr-str</samp> and then read by <samp>read-string</samp>.
   </dd>
 
   <dt><samp>(with-call-in pod expr)</samp></dt>
@@ -73,8 +73,8 @@ any pod.
     be a list whose first item is a namespace-qualified symbol (the function
     to call).</p>
 
-    <p><em>The <samp>expr</samp> and the pod's result must be able to be
-    printed by <samp>pr-str</samp> and then read by <samp>read-string</samp>.
+    <p><em>The <samp>expr</samp> and the result must be able to be printed by
+    <samp>pr-str</samp> and then read by <samp>read-string</samp>.
   </dd>
 
   <dt><samp>(.require pod ^String ns)</samp></dt>
@@ -85,7 +85,11 @@ any pod.
 
   <dt><samp>(.invoke pod ^String f args&#42;)</samp></dt>
   <dd>
-    Invokes the function denoted by <code>f</code> (of the form <code>"namespace/name"</code>)
+    <p>Invokes the function denoted by <code>f</code> (of the form
+    <code>"namespace/name"</code>) with the given <code>args</code> and returns
+    the result.</p>
+
+    <p><em>The <samp>args</samp> and the result must not be Clojure objects.</p>
   </dd>
 </dl>
 
