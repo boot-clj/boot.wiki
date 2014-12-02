@@ -44,10 +44,12 @@ any pod.
   <dd>
     Creates a new pod with the given [[boot environment|Boot-Environment]]
     <code>env</code> and returns it.
+    <pre>
     <code>
     foo
     bar
     </code>
+    </pre>
   </dd>
 </dl>
 
