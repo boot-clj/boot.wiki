@@ -5,4 +5,4 @@ Welcome to the boot wiki!
 - [Filesets](Filesets)
 - [Pods](Pods)
 - [Tasks](Tasks)
-- [Tasks Options](Task Options)
+- [Tasks Options](Task Options DSL)
