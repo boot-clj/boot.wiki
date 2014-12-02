@@ -51,7 +51,9 @@ any pod.
   <dd>
     Evaluate the <code>expr</code> expression in the <code>pod</code> and
     return the result. The <code>expr</code> expression is a
-    <a href="https://github.com/brandonbloom/backtick">template</a>.
+    <a href="https://github.com/brandonbloom/backtick">template</a>. It must
+    be a list whose first item is a namespace-qualified symbol (the function
+    to call).
   </dd>
 </dl>
 
