@@ -69,7 +69,16 @@ any pod.
 ### Pod Pools
 
 Pods can take some time to warm up, so it's sometimes useful to maintain a
-pool of pods in reserve, ready for use. Boot provides some functions for this.
+pool of pods in reserve, ready for use.
+
+<dl>
+  <dt><samp>(pod-pool size env)</samp></dt>
+  <dd>
+    Creates a pool of pods such that there will always be <code>size</code>
+    pods available. Returns a pool object.
+  </dd>
+</dl>
+
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
