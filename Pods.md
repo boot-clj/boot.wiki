@@ -10,4 +10,10 @@ Automatic resolution of dependencies is great, but you can easily end up in
 [dependency hell] if you aren't careful. Boot provides a mechanism by which
 dependencies can be isolated from each other: we call this technique _pods_.
 
+## Overview
+
+Pods are self-contained Clojure runtimes, built using the excellent [projectodd/shimdandy]
+library.
+
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
+[projectodd/shimdandy]: https://github.com/projectodd/shimdandy
