@@ -85,6 +85,7 @@ any pod.
 
   <dt><samp>(.invoke pod ^String f args&#42;)</samp></dt>
   <dd>
+    Invokes the function denoted by <code>f</code> (of the form <code>"namespace/name"</code>)
   </dd>
 </dl>
 
