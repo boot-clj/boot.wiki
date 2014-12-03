@@ -8,7 +8,7 @@ Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot prov
 
 ## Documentation
 
-- [Updating Boot](Keeping Boot Up to Date) — Updating boot, pinning projects to specific versions of boot
+- [[Updating Boot|Keeping-Boot-Up-to-Date]] — Updating boot, pinning projects to specific versions of boot
 - [Tasks Options](Task Options DSL) — Detailed documentation on available task option types and more
 - [JVM Options](JVM Options) — Optimize Startup, Fix PermGen Errors, Increase Heap Space
 - [Cider REPL](Cider REPL) — How to get Cider middleware into boot's `repl` task
