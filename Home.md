@@ -3,7 +3,7 @@ Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot prov
 ## Core Concepts
 
 - [[Tasks]] ([rc1]) – Boot's modular building blocks
-  - [[Tasks Options|Task-Options-DSL]] — How to add command line options to tasks
+- [[Tasks Options|Task-Options-DSL]] — How to add command line options to tasks
 - [[Filesets]] ([rc1]) – The immutable filesystem abstraction that tasks operate on
 - [[Pods]] ([rc1]) – Boot's class path isolation mechanism
 
