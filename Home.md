@@ -2,14 +2,15 @@ Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot prov
 
 ## Core Concepts
 
-- [[Tasks]] ([rc1])
-- [[Filesets]] ([rc1])
-- [[Pods]] ([rc1])
+- [[Tasks]] ([rc1]) – Boot's modular building blocks
+  - [[Tasks Options|Task-Options-DSL]] — Detailed documentation on how to add
+    command line options to tasks
+- [[Filesets]] ([rc1]) – The immutable filesystem abstraction that tasks operate on
+- [[Pods]] ([rc1]) – Boot's class path isolation mechanism
 
 ## Documentation
 
 - [[Updating Boot|Keeping-Boot-Up-to-Date]] — Updating boot, pinning projects to specific versions of boot
-- [[Tasks Options|Task-Options-DSL]] — Detailed documentation on available task option types and more
 - [[JVM Options|JVM-Options]] — Optimize Startup, Fix PermGen Errors, Increase Heap Space
 - [[Cider REPL|Cider-REPL]] — How to get Cider middleware into boot's `repl` task
 - [[S3 Repositories|S3-Repositories]] — How to get dependencies from a private S3 Repository
