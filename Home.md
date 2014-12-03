@@ -2,9 +2,9 @@ Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot prov
 
 ## Core Concepts
 
-- [Filesets](Filesets) ([rc1](https://github.com/boot-clj/boot/milestones/2.0.0-rc1))
-- [Pods](Pods) ([rc1](https://github.com/boot-clj/boot/milestones/2.0.0-rc1))
-- [Tasks](Tasks) ([rc1](https://github.com/boot-clj/boot/milestones/2.0.0-rc1))
+- [Filesets](Filesets) ([rc1])
+- [Pods](Pods) ([rc1])
+- [Tasks](Tasks) ([rc1])
 
 ## Documentation
 
@@ -13,3 +13,5 @@ Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot prov
 - [JVM Options](JVM Options) — Optimize Startup, Fix PermGen Errors, Increase Heap Space
 - [Cider REPL](Cider REPL) — How to get Cider middleware into boot's `repl` task
 - [S3 Repositories](S3 Repositories) — How to get dependencies from a private S3 Repository 
+
+[rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
