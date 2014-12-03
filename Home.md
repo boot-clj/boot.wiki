@@ -1,4 +1,7 @@
-Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot provides a runtime environment that includes all of the tools needed to build Clojure projects from scripts written in Clojure that run in the context of the project.
+Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot
+provides a runtime environment that includes all of the tools needed to build
+Clojure projects from scripts written in Clojure that run in the context of
+the project.
 
 ## Core Concepts
 
