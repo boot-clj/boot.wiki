@@ -2,9 +2,9 @@ Boot is a Clojure build framework and ad-hoc Clojure script evaluator. Boot prov
 
 ## Core Concepts
 
-- [Filesets](Filesets) ([rc1])
-- [Pods](Pods) ([rc1])
-- [Tasks](Tasks) ([rc1])
+- [[Filesets]] ([rc1])
+- [[Pods]] ([rc1])
+- [[Tasks]] ([rc1])
 
 ## Documentation
 
