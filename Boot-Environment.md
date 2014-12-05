@@ -79,7 +79,8 @@ The boot environment contains the current JVM classpath configuration state.
 
   <dt><samp>:wagons</samp></dt>
   <dd>
-  A vector of Maven wagon dependencies (see <code>:dependencies</code>)
+  A vector of Maven wagon dependencies (see <code>:dependencies</code>). These
+  dependencies should contain `wagons.clj` files.
   </dd>
 
   <dt><samp>:local-repo</samp></dt>
