@@ -132,7 +132,9 @@ repo settings to the pod (eg. repositories, mirrors, etc.). Thus, in almost
 every case you want to do something like this:
 
 ```clj
-(make-pod (update-in (get-env) [:dependencies] conj '[foo/bar "1.2.3"]))
+(make-pod
+  (update-in (get-env) [:dependencies]
+             conj '[foo/bar "1.2.3"]))
 ```
 
 
