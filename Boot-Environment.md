@@ -69,7 +69,7 @@ The boot environment contains the current JVM classpath configuration state.
 
   <dt><samp>:dependencies</samp></dt>
   <dd>
-  A vector of <a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L628-L637">coordinates</a>
+  A vector of Maven coordinates as required by <a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L628-L637">pomegranate</a>.
   </dd>
 
   <dt><samp>:repositories</samp></dt>
