@@ -6,18 +6,18 @@ The boot environment contains the current JVM classpath configuration state.
 
 <dl>
   <dt><samp>(get-env)</samp></dt>
-  <dd>
-    A foop.
-  </dd>
+  <dd>Returns the whole environment map.</dd>
 
   <dt><samp>(get-env key)</samp></dt>
   <dd>
-    A foop.
+    Returns the value associated with the given <code>key</code>, or
+    <code>nil</code> if the <code>key</code> is not found.
   </dd>
 
   <dt><samp>(get-env key not-found)</samp></dt>
   <dd>
-    A foop.
+    Returns the value associated with the given <code>key</code>, or the value
+    of <code>not-found</code> if the <code>key</code> is not found.
   </dd>
 
   <dt><samp>(set-env! key val & kvs)</samp><br></dt>
