@@ -27,6 +27,8 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 </dl>
 
+### Rules of Env Club
+
 1. **Env settings must be printable and writable** – foop.
 
 ## Env Keys
