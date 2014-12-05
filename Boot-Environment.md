@@ -78,7 +78,9 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 
   <dt><samp>:wagons</samp></dt>
-  <dd>Foop.</dd>
+  <dd>
+  A vector of Maven wagon dependencies (see <code>:dependencies</code>)
+  </dd>
 
   <dt><samp>:local-repo</samp></dt>
   <dd>Foop.</dd>
