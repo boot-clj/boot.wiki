@@ -128,8 +128,9 @@ pool of pods in reserve, ready for use.
 Pods are bootstrapped with the [[environment|Boot-Environment]] passed to the
 `make-pod` function. Usually this env will have different dependencies from the
 parent pod. However, most of the time you will want to pass the current Maven
-repo settings to the pod (eg. repositories, mirrors, etc.). Thus, in almost
-every case you want to do something like this:
+repo settings to the pod (eg. repositories, mirrors, etc.), and most of the
+work done in pods needs access to things on the classpath of the parent. Thus,
+in almost every case you want to do something like this:
 
 ```clj
 (make-pod
