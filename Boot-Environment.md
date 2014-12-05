@@ -16,8 +16,8 @@ The boot environment contains the current JVM classpath configuration state.
 
   <dt><samp>(get-env key not-found)</samp></dt>
   <dd>
-    Returns the value associated with the given <code>key</code>, or the value
-    of <code>not-found</code> if the <code>key</code> is not found.
+    Returns the value associated with the given <code>key</code>, or
+    <code>not-found</code> if the <code>key</code> is not found.
   </dd>
 
   <dt><samp>(set-env! key val & kvs)</samp><br></dt>
