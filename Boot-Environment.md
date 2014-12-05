@@ -65,7 +65,7 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 
   <dt><samp>:target-path</samp></dt>
-  <dd>Foop.</dd>
+  <dd>A path string. This directory is where final artifacts will be written.</dd>
 
   <dt><samp>:dependencies</samp></dt>
   <dd>Foop.</dd>
