@@ -42,5 +42,28 @@ The boot environment contains the current JVM classpath configuration state.
   <dt><samp>:target-path</samp></dt>
   <dd>Foop.</dd>
 
+  <dt><samp>:dependencies</samp></dt>
+  <dd>Foop.</dd>
+
+  <dt><samp>:repositories</samp></dt>
+  <dd>Foop.</dd>
+
+  <dt><samp>:wagons</samp></dt>
+  <dd>Foop.</dd>
+
+  <dt><samp>:local-repo</samp></dt>
+  <dd>Foop.</dd>
+
+  <dt><samp>:offline?</samp></dt>
+  <dd>Foop.</dd>
+
+  <dt><samp>:mirrors</samp></dt>
+  <dd>Foop.</dd>
+
+  <dt><samp>:proxy</samp></dt>
+  <dd>Foop.</dd>
+
+  <dt><samp>:transfer-listener</samp></dt>
+  <dd>Foop.</dd>
 </dl>
 
