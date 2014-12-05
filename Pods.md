@@ -127,7 +127,14 @@ pool of pods in reserve, ready for use.
 
 Pods are bootstrapped with the [[environment|Boot-Environment]] passed to the
 `make-pod` function. Usually this env will have different dependencies from the
-parent pod.
+parent pod. However, most of the time you will want to pass the current Maven
+repo settings to the pod (eg. repositories, mirrors, etc.). Thus, in almost
+every case you want to do something like this:
+
+```clj
+(make-pod (update-in (get-env) [:dependencies] conj '[foo/bar "1.2.3"]))
+```
+
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
