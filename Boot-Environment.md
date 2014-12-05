@@ -30,7 +30,7 @@ The boot environment contains the current JVM classpath configuration state.
 ## Env Keys
 
 <dl>
-  <dt><samp>:resource-paths #{...}</samp></dt>
+  <dt><samp>:resource-paths #{"foo" "bar/baz"}</samp></dt>
   <dd>Returns the whole environment map.</dd>
 
   <dt><samp>(get-env key)</samp></dt>
