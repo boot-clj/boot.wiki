@@ -138,6 +138,12 @@ in almost every case you want to do something like this:
              conj '[foo/bar "1.2.3"]))
 ```
 
+rather than something like this:
+
+```clj
+(make-pod {:dependencies '[[foo/bar "1.2.3"]]})
+```
+
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
