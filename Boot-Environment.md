@@ -38,5 +38,9 @@ The boot environment contains the current JVM classpath configuration state.
 
   <dt><samp>:asset-paths</samp></dt>
   <dd>Foop.</dd>
+
+  <dt><samp>:target-path</samp></dt>
+  <dd>Foop.</dd>
+
 </dl>
 
