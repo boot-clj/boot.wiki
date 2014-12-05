@@ -6,5 +6,7 @@ The boot environment contains the current JVM classpath configuration state.
 
 <dl>
   <dt><samp>(set-env! key val & kvs)</samp><br></dt>
-  <dd>Sets the <code>key</code>s to <code>val</code>s</dd>
+  <dd>
+    Sets the values for the given <code>key</code>s
+  </dd>
 </dl>
