@@ -5,6 +5,15 @@
 The boot environment contains the current JVM classpath configuration state.
 
 <dl>
+  <dt>
+    <samp>(get-env)</samp><br>
+    <samp>(get-env key)</samp><br>
+    <samp>(get-env key not-found)</samp><br>
+  </dt>
+  <dd>
+    A foop.
+  </dd>
+
   <dt><samp>(set-env! key val & kvs)</samp><br></dt>
   <dd>
     Sets the values for the given <code>key</code>s. Note that this may produce
