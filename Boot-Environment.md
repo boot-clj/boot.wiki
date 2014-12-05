@@ -27,9 +27,9 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 </dl>
 
-> **Note:** Env settings must be printable and writable–the env must be able to
-> be passed to [[Pods]] to configure them, so the env map must always be
-> round-tripped through `pr-str` and `read-string`.
+> **Note:** Env settings must be printable and writable–the env must be able
+> to be passed to [[Pods]] to configure them, so the env map must always be
+> able to be round-tripped through `pr-str` and `read-string`.
 
 2. **Foop** – foop.
 
