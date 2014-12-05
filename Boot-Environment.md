@@ -94,17 +94,17 @@ The boot environment contains the current JVM classpath configuration state.
 
   <dt><samp>:mirrors</samp></dt>
   <dd>
-  A map of Maven mirrors <a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L675-L685">in pomegranate format</a>.
+  A map of Maven mirrors (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L675-L685">see pomegranate</a>).
   </dd>
 
   <dt><samp>:proxy</samp></dt>
   <dd>
-  A map of Maven proxy configuration <a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L665-L673">in pomegranate format</a>.
+  A map of Maven proxy configuration (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L665-L673">see pomegranate</a>).
   </dd>
 
   <dt><samp>:transfer-listener</samp></dt>
   <dd>
-  A Maven transfer listener configuration <a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L654-L663">in pomegranate format</a>.
+  A Maven transfer listener configuration (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L654-L663">see pomegranate</a>).
   </dd>
 </dl>
 
