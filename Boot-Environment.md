@@ -6,9 +6,9 @@ The boot environment contains the current JVM classpath configuration state.
 
 <dl>
   <dt>
-    <samp>(get-env)</samp><br>
-    <samp>(get-env key)</samp><br>
-    <samp>(get-env key not-found)</samp><br>
+    <samp>(get-env)</samp>
+    <samp>(get-env key)</samp>
+    <samp>(get-env key not-found)</samp>
   </dt>
   <dd>
     A foop.
