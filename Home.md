@@ -19,7 +19,7 @@ the project.
 
 - [[Updating Boot|Keeping-Boot-Up-to-Date]] — Update boot, pin project to specific version of boot
 - [[JVM Options|JVM-Options]] — Faster startup, fix PermGen and heap space errors
-- [[Cider REPL|Cider-REPL]] — How to get Cider middleware into boot's `repl` task
-- [[S3 Repositories|S3-Repositories]] — How to get dependencies from a private S3 Repository
+- [[Cider REPL|Cider-REPL]] — Use Cider middleware with boot's `repl` task
+- [[S3 Repositories|S3-Repositories]] — Fetch dependencies from a private S3 repo
 
 [rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
