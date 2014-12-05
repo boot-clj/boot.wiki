@@ -123,6 +123,11 @@ pool of pods in reserve, ready for use.
   </dd>
 </dl>
 
+## Creating Pods Based on Current Env
+
+Pods are bootstrapped with the [[environment|Boot-Environment]] passed to the
+`make-pod` function. Usually this env will have different dependencies from the
+parent pod.
 
 [dependency hell]: http://en.wikipedia.org/wiki/Dependency_hell
 [shimdandy]: https://github.com/projectodd/shimdandy
