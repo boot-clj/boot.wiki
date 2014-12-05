@@ -17,8 +17,8 @@ the project.
 
 ## Documentation
 
-- [[Updating Boot|Keeping-Boot-Up-to-Date]] — Updating boot, pinning projects to specific versions of boot
-- [[JVM Options|JVM-Options]] — Optimize Startup, Fix PermGen Errors, Increase Heap Space
+- [[Updating Boot|Keeping-Boot-Up-to-Date]] — Update boot, pin project to specific version of boot
+- [[JVM Options|JVM-Options]] — Faster startup, fix PermGen and heap space errors
 - [[Cider REPL|Cider-REPL]] — How to get Cider middleware into boot's `repl` task
 - [[S3 Repositories|S3-Repositories]] — How to get dependencies from a private S3 Repository
 
