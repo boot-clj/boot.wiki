@@ -31,7 +31,7 @@ The boot environment contains the current JVM classpath configuration state.
 > to be passed to [[Pods]] to configure them, so the env map must always be
 > able to be round-tripped through `pr-str` and `read-string`.
 
-### Replace Env Setting With New Value
+### Replace Env Value
 
 Calling `set-env!` with regular key value pairs replaces the values with the
 newly specified ones:
@@ -45,7 +45,7 @@ accordingly. For example, it's possible to use `set-env!` to remove dependencies
 from the boot env, but dependency JARs cannot be removed from classloaders in the
 JVM once they've been added.
 
-### Update Env Setting With a Function
+### Update Env Value
 
 Since env values must be able to be printed and read by the Clojure reader only
 "simple" values can ever be in the env. The `set-env!` function exploits this
