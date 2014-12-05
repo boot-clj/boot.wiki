@@ -84,7 +84,7 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 
   <dt><samp>:local-repo</samp></dt>
-  <dd>The path to the location of the local Maven repository.</dd>
+  <dd>The path to the location of the local Maven repository (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L652">see pomegranate</a>).</dd>
 
   <dt><samp>:offline?</samp></dt>
   <dd>
