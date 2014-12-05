@@ -47,13 +47,22 @@ The boot environment contains the current JVM classpath configuration state.
 
 <dl>
   <dt><samp>:resource-paths</samp></dt>
-  <dd>Foop.</dd>
+  <dd>
+  A set of path strings. These paths will be on the classpath and the
+  files contained will be emitted as final artifacts.
+  </dd>
 
   <dt><samp>:source-paths</samp></dt>
-  <dd>Foop.</dd>
+  <dd>
+  A set of path strings. These paths will be on the classpath but the files
+  contained will not be emitted as final artifacts.
+  </dd>
 
   <dt><samp>:asset-paths</samp></dt>
-  <dd>Foop.</dd>
+  <dd>
+  A set of path strings. These paths will not be on the classpath but the files
+  contained will be emitted as final artifacts.
+  </dd>
 
   <dt><samp>:target-path</samp></dt>
   <dd>Foop.</dd>
