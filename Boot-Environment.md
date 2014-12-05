@@ -40,16 +40,23 @@ newly specified ones:
 (set-env! :source-paths #{"foo" "bar"})
 ```
 
-It's important to understand that this does not always modify the JVM environ-ment
+It's important to understand that this does not always modify the JVM environment
 accordingly. For example, it's possible to use `set-env!` to remove dependencies
 from the boot env, but dependency JARs cannot be removed from classloaders in the
 JVM once they've been added.
 
 ### Update Env Setting With a Function
 
+Since env values must be able to be printed and read by the Clojure reader only
+"simple" values can ever be in the env. The `set-env!` function exploits this
+so when the env value is a function it applies the function to the current env
+value and sets the new value to the result:
+
 ```clj
 (set-env! :source-paths #(conj % "baz"))
 ```
+
+The function must, of course, return a valid env value.
 
 ## Env Keys
 
