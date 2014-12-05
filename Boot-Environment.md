@@ -30,7 +30,7 @@ The boot environment contains the current JVM classpath configuration state.
 ## Env Keys
 
 <dl>
-  <dt><samp>:resource-paths</samp></dt>
+  <dt><samp>:resource-paths #{"src/foo" "resources/bar"}</samp></dt>
   <dd>Foop.</dd>
 
   <dt><samp>:source-paths</samp></dt>
