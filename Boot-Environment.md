@@ -31,7 +31,17 @@ The boot environment contains the current JVM classpath configuration state.
 > to be passed to [[Pods]] to configure them, so the env map must always be
 > able to be round-tripped through `pr-str` and `read-string`.
 
-2. **Foop** – foop.
+### Replace Env
+
+```clj
+(set-env! :source-paths #{"foo" "bar"})
+```
+
+### Update Env
+
+```clj
+(set-env! :source-paths #(conj % "baz"))
+```
 
 ## Env Keys
 
