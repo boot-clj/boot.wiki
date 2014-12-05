@@ -33,9 +33,17 @@ The boot environment contains the current JVM classpath configuration state.
 
 ### Replace Env Setting With New Value
 
+Calling `set-env!` with regular key value pairs replaces the values with the
+newly specified ones:
+
 ```clj
 (set-env! :source-paths #{"foo" "bar"})
 ```
+
+It's important to understand that this does not always modify the JVM environment
+accordingly. For example, it's possible to use `set-env!` to remove dependencies
+from the boot env, but dependency JARs cannot be removed from classloaders in the
+JVM once they've been added.
 
 ### Update Env Setting With a Function
 
