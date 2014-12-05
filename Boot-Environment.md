@@ -37,7 +37,7 @@ The boot environment contains the current JVM classpath configuration state.
 (set-env! :source-paths #{"foo" "bar"})
 ```
 
-### Update Env
+### Update Env Setting With a Function
 
 ```clj
 (set-env! :source-paths #(conj % "baz"))
