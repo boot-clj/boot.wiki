@@ -27,6 +27,8 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 </dl>
 
+## Update vs. Replace
+
 ## Env Keys
 
 <dl>
