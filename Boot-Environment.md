@@ -98,7 +98,9 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 
   <dt><samp>:proxy</samp></dt>
-  <dd>Foop.</dd>
+  <dd>
+  A map of Maven proxy configuration <a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L665-L673">in pomegranate format</a>.
+  </dd>
 
   <dt><samp>:transfer-listener</samp></dt>
   <dd>Foop.</dd>
