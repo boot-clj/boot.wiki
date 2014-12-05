@@ -103,6 +103,8 @@ The boot environment contains the current JVM classpath configuration state.
   </dd>
 
   <dt><samp>:transfer-listener</samp></dt>
-  <dd>Foop.</dd>
+  <dd>
+  A Maven transfer listener configuration <a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L654-L663">in pomegranate format</a>.
+  </dd>
 </dl>
 
