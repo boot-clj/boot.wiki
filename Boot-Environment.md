@@ -89,7 +89,7 @@ The boot environment contains the current JVM classpath configuration state.
   <dt><samp>:offline?</samp></dt>
   <dd>
   When set to <code>true</code> dependencies will not be resolved or fetched
-  from remote repositories.
+  from remote repositories (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L653">see pomegranate</a>).
   </dd>
 
   <dt><samp>:mirrors</samp></dt>
