@@ -40,7 +40,7 @@ newly specified ones:
 (set-env! :source-paths #{"foo" "bar"})
 ```
 
-It's important to understand that this does not always modify the JVM environment
+It's important to understand that this does not always modify the JVM environ-ment
 accordingly. For example, it's possible to use `set-env!` to remove dependencies
 from the boot env, but dependency JARs cannot be removed from classloaders in the
 JVM once they've been added.
