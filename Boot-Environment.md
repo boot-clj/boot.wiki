@@ -92,7 +92,7 @@ The boot environment contains the current JVM classpath configuration state.
   When set to <code>true</code> dependencies will not be resolved or fetched
   from remote repositories (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L653">see pomegranate</a>).
   </p>
-  <p><em><b>Note:</b> this has no effect on boot's initial bootstrapping phase.</em></p>
+  <p><em>This has no effect on boot's initial bootstrapping phase.</em></p>
   </dd>
 
   <dt><samp>:mirrors</samp></dt>
