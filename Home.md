@@ -23,7 +23,7 @@ the project.
 
 ## Editor, IDE, and tool integration
 
-- [[Cider REPL|Cider-REPL]] — Use Cider middleware with boot's `repl` task
+- [[Emacs Cider REPL|Cider-REPL]] — Use Emacs Cider middleware with boot's `repl` task
 - [[Light Table InstaREPL|Light-Table-InstaREPL]] — Use boot with [Light Table](http://lighttable.com/)
 
 [rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
