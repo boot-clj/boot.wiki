@@ -19,6 +19,6 @@ When using [Light Table](http://lighttable.com/) you must configure boot to use 
 
 **3. Run REPL as usual with `boot repl`.**
 
-**4. Connect to the REPL from Light Table:  Open the `Connections` panel, press the `add connection` button, and select the `Clojure (remote nREPL)` client.
+**4. Connect to the REPL from Light Table:  Open the `Connections` panel, press the `add connection` button, and select the `Clojure (remote nREPL)` client.**
 
 > You can find more documentation in commit [1a765793](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549)
