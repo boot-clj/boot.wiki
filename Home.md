@@ -19,7 +19,11 @@ the project.
 
 - [[Updating Boot|Keeping-Boot-Up-to-Date]] — Update boot, pin project to specific version of boot
 - [[JVM Options|JVM-Options]] — Faster startup, fix PermGen and heap space errors
-- [[Cider REPL|Cider-REPL]] — Use Cider middleware with boot's `repl` task
 - [[S3 Repositories|S3-Repositories]] — Fetch dependencies from a private S3 repo
+
+## Editor, IDE, and tool integration
+
+- [[Cider REPL|Cider-REPL]] — Use Cider middleware with boot's `repl` task
+- [[Light Table InstaREPL|Light-Table-InstaREPL]] — Use boot with [Light Table](http://lighttable.com/)
 
 [rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
