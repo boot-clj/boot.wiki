@@ -1,0 +1,24 @@
+When using [Light Table](http://lighttable.com/) you must configure boot to use Light Table nrepl middleware.  You can find the latest version of the Light Table nrepl utilities [on Clojars](https://clojars.org/lein-light-nrepl).
+
+> You can add the things below to your `~/.profile.boot` or per project in `build.boot`. As developers might use different tools `~/.profile.boot` is usually more sensible.
+
+**0. Make sure your version of boot is recent by running `boot -u`.**
+
+**1. Set REPL dependencies that are loaded lazily as the `repl` task is run:**
+
+    (swap! boot.repl/*default-dependencies*
+           concat '[[lein-light-nrepl "0.1.0"]])
+
+**NOTE:** Make sure to have an `'` (apostrophe) before that top-level vector.
+(If it's not shown here that means Github's syntax highlighting is still broken.)
+
+**2. Set REPL middleware that's also loaded lazily:**
+
+    (swap! boot.repl/*default-middleware*
+           conj 'lighttable.nrepl.handler/lighttable-ops)
+
+**3. Run REPL as usual with `boot repl`.**
+
+**4. Connect to the REPL from Light Table:  Open the `Connections` panel, press the `add connection` button, and select the `Clojure (remote nREPL)` client.
+
+> You can find more documentation in commit [1a765793](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549)
