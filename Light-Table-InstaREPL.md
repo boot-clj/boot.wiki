@@ -12,7 +12,7 @@ When using [Light Table](http://lighttable.com/) you must configure boot to use 
 **NOTE:** Make sure to have an `'` (apostrophe) before that top-level vector.
 (If it's not shown here that means Github's syntax highlighting is still broken.)
 
-> The most recent version(s) of `lein-light-nrepl` may not be working correctly with boot.repl -- a Java IllegalArgumentException may be thrown. If that happens, try an earlier version known to work, e.g. `[lein-light-nrepl "0.0.13"]`.
+**NOTE 2:** The most recent version(s) of `lein-light-nrepl` may not be working correctly with boot.repl -- a Java IllegalArgumentException may be thrown. If that happens, try an earlier version known to work, e.g. `[lein-light-nrepl "0.0.13"]`.
 
 **2. Set REPL middleware that's also loaded lazily:**
 
