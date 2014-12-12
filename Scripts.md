@@ -7,7 +7,9 @@ Put this into a file called `lunarlander.boot`:
 
 (set-env! :dependencies '[[alandipert/hyperturbo "0.0.1-SNAPSHOT"]])
 (require '[alandipert.hyperturbo.lunar-lander :refer [run]])
-(run)
+
+(defn -main [& args]
+  (run))
 ```
 
 Make the file executable:
