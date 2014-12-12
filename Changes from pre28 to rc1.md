@@ -1,2 +1,3 @@
 
-* Environment (i.e. `set-env!`)
+* Environment
+  * `:src-paths` --> `:source-paths`
