@@ -12,6 +12,7 @@
   * Renamed `eval-in` &rarr; `with-eval-in`
   * Renamed `call-in` &rarr; `with-call-in`
   * Both `with-eval-in` and `with-call-in` now take templates as their body
-    expressions (see [brandonbloom/backtick]).
+    expressions (see [brandonbloom/backtick])
+  * The `pod-pool` function takes different arguments
 
 [brandonbloom/backtick]: https://github.com/brandonbloom/backtick
