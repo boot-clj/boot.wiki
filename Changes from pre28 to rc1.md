@@ -6,3 +6,5 @@
   * Added `:asset-paths`
 * Task Options DSL
   * Renamed `any` type to `edn`
+* Task Options
+  * The `task-options!` macro now takes maps of options, not vectors
