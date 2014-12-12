@@ -1,3 +1,3 @@
 
 * Environment
-  * `:src-paths` --> `:source-paths`
+  * `:src-paths` &rarr; `:source-paths`
