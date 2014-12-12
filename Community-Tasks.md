@@ -10,7 +10,7 @@ Please feel free to edit this page and add your tasks!
 | Static File Server        | [pandeiro/boot-http](https://github.com/pandeiro/boot-http) ||
 | Sass Compiler             | [mathias/boot-sassc](https://github.com/mathias/boot-sassc) ||
 | Garden CSS Compiler       | [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden) |[yes](https://github.com/martinklepsch/boot-garden/tree/tempdirs)|
-| Elastic Beanstalk         | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk) ||
+| Elastic Beanstalk         | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk) |[yes](https://github.com/adzerk/boot-beanstalk/tree/tempdirs)|
 | Cljx Compiler             | [Deraen/boot-cljx](https://github.com/Deraen/boot-cljx) ||
 | JRuby Environment         | [tobias/boot-jruby](https://github.com/tobias/boot-jruby) ||
 | SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |[yes](https://github.com/adzerk/boot-logservice/tree/tempdirs)|
