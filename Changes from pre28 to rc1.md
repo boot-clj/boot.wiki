@@ -14,5 +14,11 @@
   * Both `with-eval-in` and `with-call-in` now take templates as their body
     expressions (see [brandonbloom/backtick])
   * The `pod-pool` function takes different arguments
+* Tasks
+  * Task handlers now take a [[fileset|Filesets]] object as argument
+  * The `with-pre-wrap` macro binds the fileset and expects the body to
+    evaluate to a fileset
+  * The `with-post-wrap` macro binds the fileset and evaluates the body only
+    for side effects
 
 [brandonbloom/backtick]: https://github.com/brandonbloom/backtick
