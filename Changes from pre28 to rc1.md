@@ -1,2 +1,2 @@
 
-* Environment
+* Environment (i.e. `set-env!`)
