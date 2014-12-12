@@ -8,3 +8,10 @@
   * Renamed `any` type to `edn`
 * Task Options
   * The `task-options!` macro now takes maps of options, not vectors
+* Pods API
+  * Renamed `eval-in` &rarr; `with-eval-in`
+  * Renamed `call-in` &rarr; `with-call-in`
+  * Both `with-eval-in` and `with-call-in` now take templates as their body
+    expressions (see [brandonbloom/backtick]).
+
+[brandonbloom/backtick]: https://github.com/brandonbloom/backtick
