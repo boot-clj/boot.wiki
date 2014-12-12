@@ -13,5 +13,5 @@ Please feel free to edit this page and add your tasks!
 | Elastic Beanstalk         | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk) ||
 | Cljx Compiler             | [Deraen/boot-cljx](https://github.com/Deraen/boot-cljx) ||
 | JRuby Environment         | [tobias/boot-jruby](https://github.com/tobias/boot-jruby) ||
-| SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) ||
+| SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |[yes](https://github.com/adzerk/boot-logservice/tree/tempdirs)|
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |[yes](https://github.com/adzerk/boot-test/tree/tempdirs)|
