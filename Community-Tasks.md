@@ -2,7 +2,7 @@
 
 Please feel free to edit this page and add your tasks!
 
-| Description               | Link | Tempdirs? |
+| Description               | Link | Tempdirs?* |
 |---------------------------|------|-----------|
 | Clojurescript Compiler    | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs) ||
 | Clojurescript REPL        | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl) ||
@@ -15,3 +15,5 @@ Please feel free to edit this page and add your tasks!
 | JRuby Environment         | [tobias/boot-jruby](https://github.com/tobias/boot-jruby) ||
 | SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |[yes](https://github.com/adzerk/boot-logservice/tree/tempdirs)|
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |[yes](https://github.com/adzerk/boot-test/tree/tempdirs)|
+
+> "Tempdirs" is slang for boot 2.0.0-rc1, which introduces backward-incompatible changes in core, pod, and file APIs.
