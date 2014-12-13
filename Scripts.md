@@ -12,6 +12,8 @@ Put this into a file called `lunarlander.boot`:
   (run))
 ```
 
+> NOTE: Github wiki's syntax formatting is messed up and eats single quotes sometimes.  The vector passed to set-env! above should be quoted.
+
 Make the file executable:
 
     chmod +x lunarlander.boot
