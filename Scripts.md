@@ -2,15 +2,13 @@ It's possible to create self-contained, executable Clojure scripts that can brin
 
 Put this into a file called `lunarlander.boot`:
 
-```
-#!/usr/bin/env boot
+    #!/usr/bin/env boot
+    
+    (set-env! :dependencies '[[alandipert/hyperturbo "0.0.1-SNAPSHOT"]])
+    (require '[alandipert.hyperturbo.lunar-lander :refer [run]])
 
-(set-env! :dependencies '[[alandipert/hyperturbo "0.0.1-SNAPSHOT"]])
-(require '[alandipert.hyperturbo.lunar-lander :refer [run]])
-
-(defn -main [& args]
-  (run))
-```
+    (defn -main [& args]
+      (run))
 
 Make the file executable:
 
