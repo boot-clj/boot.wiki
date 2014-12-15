@@ -11,7 +11,7 @@ Please feel free to edit this page and add your tasks!
 | Sass Compiler             | [mathias/boot-sassc](https://github.com/mathias/boot-sassc) ||
 | Garden CSS Compiler       | [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden) |[yes](https://github.com/martinklepsch/boot-garden/tree/tempdirs)|
 | Elastic Beanstalk         | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk) |[yes](https://github.com/adzerk/boot-beanstalk/tree/tempdirs)|
-| Cljx Compiler             | [Deraen/boot-cljx](https://github.com/Deraen/boot-cljx) ||
+| Cljx Compiler             | [Deraen/boot-cljx](https://github.com/Deraen/boot-cljx) |[yes]|
 | JRuby Environment         | [tobias/boot-jruby](https://github.com/tobias/boot-jruby) |[yes](https://github.com/tobias/boot-jruby/pull/1)|
 | SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |[yes](https://github.com/adzerk/boot-logservice/tree/tempdirs)|
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |[yes](https://github.com/adzerk/boot-test/tree/tempdirs)|
