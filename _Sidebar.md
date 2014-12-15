@@ -18,6 +18,7 @@
 ### Community
 
 - [[Community Tasks|Community-Tasks]]
+- [[Community Projects|Community-Projects]]
 
 ### Editor, IDE, and tool integration
 
