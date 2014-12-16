@@ -1,8 +1,4 @@
-If you have a boot-based project that you'd like to share or collaborate on with the community, please share it here :smile: 
-
-## Tasks for Boot 2 by the Community
-
-Please feel free to edit this page and add your tasks!
+### If you have a boot-based project that you'd like to share or collaborate on with the community, please share it here :smile:
 
 | Description               | Link | Tempdirs?* |
 |---------------------------|------|-----------|
