@@ -1,7 +1,5 @@
 ### Core Concepts
 
-> **Note:** These only concern the [rc1] release
-
 - [[Environment|Boot-Environment]]
 - [[Tasks]]
 - [[Tasks Options|Task-Options-DSL]]
