@@ -1,7 +1,3 @@
-> **Note:** This document describes features that have not yet been merged
-> with the master branch. This is a preview of the <samp>2.0.0-rc1</samp>
-> release.
-
 Bootstrapping a Clojure application or building a Clojure project for
 deployment or distribution is a complex process. If we want to be able to
 fully leverage the richness of the platform we must be able to integrate all
