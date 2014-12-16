@@ -16,6 +16,6 @@ Please feel free to edit this page and add your tasks!
 | JRuby Environment         | [tobias/boot-jruby](https://github.com/tobias/boot-jruby) |
 | SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |
-| Outdated Dependencies     | [martinklepsch/boot-ancient](https://github.com/martinklepsch/boot-ancient) |
+| Dependency helpers     | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps) |
 
 > "Tempdirs" is slang for boot 2.0.0-rc1, which introduces backward-incompatible changes in core, pod, and file APIs.  It is not yet released, but we are porting tasks to it preemptively.
