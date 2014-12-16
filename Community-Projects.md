@@ -1,4 +1,4 @@
-### If you have a boot-based project that you'd like to share or collaborate on with the community, please share it here :smile:
+**If you have a boot-based project that you'd like to share or collaborate on with the community, please share it here :smile:**
 
 | Description               | Link | Tempdirs?* |
 |---------------------------|------|-----------|
