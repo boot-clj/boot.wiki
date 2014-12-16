@@ -1,7 +1,3 @@
-> **Note:** This document describes features that have not yet been merged
-> with the master branch. This is a preview of the <samp>2.0.0-rc1</samp>
-> release.
-
 Build workflows necessarily involve the filesystem because it's not practical
 to send file contents around in memory as function arguments, and because we
 want to be able to leverage existing JVM tooling that generally operates on
