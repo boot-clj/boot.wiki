@@ -17,5 +17,3 @@ Please feel free to edit this page and add your tasks!
 | SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |
 | Dependency helpers     | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps) |
-
-> "Tempdirs" is slang for boot 2.0.0-rc1, which introduces backward-incompatible changes in core, pod, and file APIs.  It is not yet released, but we are porting tasks to it preemptively.
