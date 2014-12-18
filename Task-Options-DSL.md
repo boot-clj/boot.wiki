@@ -17,6 +17,7 @@ example task (you can start a boot REPL and type it in):
   "Demonstrate the task options DSL."
   [a a-option VAL  kw    "The option."
    c counter       int   "The counter."
+   e entry         sym   "An entrypoint symbol."
    f flag          bool  "Enable flag."
    o o-option VAL  str   "The other option."]
   *opts*)
