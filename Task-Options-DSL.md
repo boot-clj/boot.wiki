@@ -31,6 +31,7 @@ Options:
   -h, --help          Print this help info.
   -a, --a-option VAL  Set the option to VAL.
   -c, --counter       Increase the counter.
+  -e, --entry         An entrypoint symbol.
   -f, --flag          Enable flag.
   -o, --o-option VAL  Set the other option to VAL.
 nil
@@ -46,6 +47,7 @@ boot.user/options
     :help      bool  Print this help info.
     :a-option  kw    The option.
     :counter   int   The counter.
+    :entry     sym   An entrypoint symbol.
     :flag      bool  Enable flag.
     :o-option  str   The other option.
 nil
