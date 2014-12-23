@@ -17,3 +17,4 @@ Please feel free to edit this page and add your tasks!
 | SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |
 | Dependency helpers     | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps) |
+| [Yeti](http://mth.github.io/yeti/) compiler      | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti) |
