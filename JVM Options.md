@@ -3,7 +3,7 @@
 The JVM can take a long time to get going, especially when Clojure is involved. You can cut down the initial startup time with these options:
 
 ```
--client -XX:+TieredCompilation -XX:TieredStopAtLevel=1
+-client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xverify:none
 ```
 
 ## More Heap Space
@@ -22,7 +22,7 @@ Boot will start multiple Clojure runtimes in [[Pods]]. Each one will create a lo
 -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled
 ```
 
-> The `-XX:MaxPermSize` option was removed in Java 1.8. 
+> The `-XX:MaxPermSize` option was removed in Java 1.8, along with PermGen itself. 
 
 ## Micha's OSX Setup
 
@@ -40,5 +40,5 @@ Java HotSpot(TM) 64-Bit Server VM (build 23.7-b01, mixed mode)
 
 ```
 $ echo $BOOT_JVM_OPTIONS
--client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xmx2g -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled
+-client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xmx2g -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled -Xverify:none
 ```
