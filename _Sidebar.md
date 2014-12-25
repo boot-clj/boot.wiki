@@ -12,6 +12,7 @@
 - [[JVM Options|JVM-Options]]
 - [[S3 Repositories|S3-Repositories]]
 - [[Scripts|Scripts]]
+- [[Boot for Leiningen Users]]
 
 ### Community
 
@@ -22,7 +23,3 @@
 
 - [[Emacs Cider REPL|Cider-REPL]]
 - [[Light Table InstaREPL|Light-Table-InstaREPL]]
-
-### Miscellaneous
-
-- [[Boot for Leiningen Users]]
