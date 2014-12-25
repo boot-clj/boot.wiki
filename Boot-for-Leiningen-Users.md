@@ -22,4 +22,12 @@ This is equivalent to Lein's
 $ lein with-profile testing run-tests
 ```
 
+## Lein Pprint
+
+The equivalent of `lein pprint` in boot is:
+
+```
+boot show -e
+```
+
 [profiles]: https://github.com/technomancy/leiningen/blob/master/doc/PROFILES.md
