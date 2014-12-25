@@ -1,6 +1,8 @@
 ## Profiles
 
-The equivalent of [Leiningen profiles][profiles] in boot are tasks that modify the environment and return `clojure.core/identity`, the no-op middleware:
+The equivalent of [Leiningen profiles][profiles] in boot are tasks that modify the environment and return `clojure.core/identity`, the no-op middleware.
+
+For example, a task to add the `test` directory to the `:source-paths` when running tests, similar to the `test` profile in Leiningen: 
 
 ```clojure
 (deftask testing
