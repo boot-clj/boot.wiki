@@ -22,4 +22,8 @@ the project.
 - [[Emacs Cider REPL|Cider-REPL]] — Use Emacs Cider middleware with boot's `repl` task
 - [[Light Table InstaREPL|Light-Table-InstaREPL]] — Use boot with [Light Table](http://lighttable.com/)
 
+## Miscellaneous
+
+- [[Boot for Leiningen Users]] — How to do lein profiles, etc. in boot
+
 [rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
