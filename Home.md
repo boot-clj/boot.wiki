@@ -16,6 +16,7 @@ the project.
 - [[Updating Boot|Keeping-Boot-Up-to-Date]] — Update boot, pin project to specific version of boot
 - [[JVM Options|JVM-Options]] — Faster startup, fix PermGen and heap space errors
 - [[S3 Repositories|S3-Repositories]] — Fetch dependencies from a private S3 repo
+- [[Scripts]] — Write self-contained, executable, shebang style scripts in Clojure
 - [[Boot for Leiningen Users]] — How to do lein profiles, etc. in boot
 
 ## Editor, IDE, and tool integration
