@@ -22,3 +22,7 @@
 
 - [[Emacs Cider REPL|Cider-REPL]]
 - [[Light Table InstaREPL|Light-Table-InstaREPL]]
+
+### Miscellaneous
+
+- [[Boot for Leiningen Users]]
