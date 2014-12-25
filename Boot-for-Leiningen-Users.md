@@ -1,4 +1,4 @@
-All of the different abstractions used to control how Leiningen works ([plugins], [profiles], [middleware], and [injections])
+All of the different abstractions used to control how Leiningen works ([plugins], [profiles], [middleware], [injections], etc.) can all be implemented as boot tasks. This document shows some of the common patterns Leiningen users will be accustomed to and their boot equivalents.
 
 ## Profiles, Middleware
 
@@ -34,6 +34,7 @@ The equivalent of `lein pprint` in boot is:
 boot show -e
 ```
 
+[plugins]: https://github.com/technomancy/leiningen/blob/master/doc/PLUGINS.md
 [profiles]: https://github.com/technomancy/leiningen/blob/master/doc/PROFILES.md
 [middleware]: https://github.com/technomancy/leiningen/blob/master/doc/PLUGINS.md#project-middleware
 [injections]: https://github.com/technomancy/leiningen/blob/master/sample.project.clj#L245
