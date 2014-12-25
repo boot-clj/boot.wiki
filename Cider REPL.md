@@ -1,4 +1,4 @@
-When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to use either Cider's middlewares so stack traces in Emacs are nicely formatted etc. Here's how to do it:
+When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to use Cider's middlewares so stack traces in Emacs are nicely formatted, etc. Here's how to do it:
 
 > You can add the things below to your `~/.profile.boot` or per project in `build.boot`. As developers might use different tools `~/.profile.boot` is usually more sensible.
 
@@ -7,7 +7,7 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
 **1. Set REPL dependencies that are loaded lazily as the `repl` task is run:**
 
     (swap! boot.repl/*default-dependencies*
-           concat '[[cider/cider-nrepl "0.7.0"]])
+           concat '[[cider/cider-nrepl "0.8.2"]])
 
 **NOTE:** Make sure to have an `'` (apostrophe) before that top-level vector.
 (If it's not shown here that means Github's syntax highlighting is still broken.)
