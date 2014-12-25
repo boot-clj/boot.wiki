@@ -1,6 +1,8 @@
-## Profiles
+All of the different abstractions used to control how Leiningen works ([profiles], 
 
-The equivalent of [Leiningen profiles][profiles] in boot are tasks that modify the environment and return `clojure.core/identity`, the no-op middleware.
+## Profiles, Middleware
+
+The equivalent of Leiningen [profiles] and [middleware] in boot are tasks that modify the environment and return `clojure.core/identity`, the no-op  task middleware.
 
 For example, a task to add the `test` directory to the `:source-paths` when running tests, similar to the `test` profile in Leiningen: 
 
@@ -33,3 +35,5 @@ boot show -e
 ```
 
 [profiles]: https://github.com/technomancy/leiningen/blob/master/doc/PROFILES.md
+[middleware]: https://github.com/technomancy/leiningen/blob/master/doc/PLUGINS.md#project-middleware
+[injections]: https://github.com/technomancy/leiningen/blob/master/sample.project.clj#L245
