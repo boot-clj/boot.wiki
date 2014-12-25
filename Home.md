@@ -5,11 +5,11 @@ the project.
 
 ## Core Concepts
 
-- [[Environment|Boot-Environment]] – Boot's classpath configuration.
-- [[Tasks]] – Boot's modular building blocks.
+- [[Environment|Boot-Environment]] — Boot's classpath configuration.
+- [[Tasks]] — Boot's modular building blocks.
 - [[Tasks Options|Task-Options-DSL]] — How to add command line options to tasks.
-- [[Filesets]] – The immutable filesystem abstraction that tasks operate on.
-- [[Pods]] – Boot's classpath isolation mechanism.
+- [[Filesets]] — The immutable filesystem abstraction that tasks operate on.
+- [[Pods]] — Boot's classpath isolation mechanism.
 
 ## Documentation
 
