@@ -1,4 +1,4 @@
-All of the different abstractions used to control how Leiningen works ([profiles], 
+All of the different abstractions used to control how Leiningen works ([plugins], [profiles], [middleware], and [injections])
 
 ## Profiles, Middleware
 
