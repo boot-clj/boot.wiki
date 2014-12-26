@@ -19,6 +19,11 @@ the project.
 - [[Scripts]] — Write self-contained, executable, shebang style scripts in Clojure
 - [[Boot for Leiningen Users]] — How to do lein profiles, etc. in boot
 
+### Community
+
+- [[Community Tasks|Community-Tasks]]
+- [[Community Projects|Community-Projects]]
+
 ## Editor, IDE, and tool integration
 
 - [[Emacs Cider REPL|Cider-REPL]] — Use Emacs Cider middleware with boot's `repl` task
