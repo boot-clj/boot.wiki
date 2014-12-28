@@ -12,6 +12,7 @@
 - [[JVM Options|JVM-Options]]
 - [[S3 Repositories|S3-Repositories]]
 - [[Scripts|Scripts]]
+- [[Task Writer's Guide]]
 - [[Boot for Leiningen Users]]
 
 ### Community
