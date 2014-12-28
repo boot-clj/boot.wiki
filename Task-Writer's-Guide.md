@@ -10,3 +10,8 @@ require your tasks into their projects.
 
 Tasks project group and artifact ids are generally of the form
 <samp>&lt;organization&gt;/boot-&lt;task&gt;</samp>.
+
+#### Ex
+```
+adzerk/boot-cljs
+```
