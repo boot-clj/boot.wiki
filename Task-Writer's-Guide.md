@@ -24,4 +24,11 @@ adzerk/boot-cljs
 
 Task projects should have a single namespace containing the task definitions.
 This namespace is generally named after the group and project ids. For the
-above example this namespace would be named `adzerk.boot-cljs`.
+above example this namespace would be named:
+
+```
+adzerk.boot-cljs
+```
+
+This makes it easy for the user to require your tasks in their `build.boot`
+file without having to look up the namespace name.
