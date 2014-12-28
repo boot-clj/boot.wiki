@@ -14,6 +14,8 @@ Tasks project group and artifact ids are generally of the form
 <group-id>/boot-<task>
 ```
 
+for instance,
+
 ```
 adzerk/boot-cljs
 ```
