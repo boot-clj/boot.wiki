@@ -1,6 +1,8 @@
 
 This document describes some conventions and idioms of the boot-o-sphere.
 
+> **Note:** This is a work in progress. Please feel free to edit here!
+
 ## Naming Conventions
 
 Using some standard naming conventions makes it easy for users to find and
