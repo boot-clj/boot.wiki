@@ -14,7 +14,7 @@ When using [Light Table](http://lighttable.com/) you must configure boot to use 
 
 **NOTE 2:** The most recent version(s) of `lein-light-nrepl` may not be working correctly with boot.repl -- a Java IllegalArgumentException may be thrown. If that happens, try an earlier version known to work, e.g. `[lein-light-nrepl "0.0.13"]`.
 
-**NOTE 3:** The lein-light-nrepl bug is not actually one in boot.repl, or any other build tool REPL runtime — lein-light-nrepl 0.1.0 seems to pull in a version of ClojureScript that triggers [CLJS-865](http://dev.clojure.org/jira/browse/CLJS-865) (or something like it).  Leiningen actually suffers from the same (or a very similar) problem.  The fix seems to be to include a recent build of ClojureScript in the vec that gets concatenated onto the boot.repl/*default-dependencies* atom.  Adding ClojureScript in as a dependency thusly:
+**NOTE 3:** The lein-light-nrepl bug is not actually one in boot.repl, or any other build tool REPL runtime — lein-light-nrepl 0.1.0 seems to pull in a version of ClojureScript that triggers [CLJS-865](http://dev.clojure.org/jira/browse/CLJS-865) (or something like it).  Leiningen actually suffers from the same (or a very similar) problem.  The fix seems to be to include a recent build of ClojureScript in the vec that gets concatenated onto the boot.repl/\*default-dependencies\* atom.  Adding ClojureScript in as a dependency thusly:
 
     (swap! boot.repl/*default-dependencies*
            concat '[[lein-light-nrepl "0.1.0"]
