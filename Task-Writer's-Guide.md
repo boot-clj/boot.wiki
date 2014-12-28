@@ -1,6 +1,12 @@
 
 This document describes some conventions and idioms of the boot-o-sphere.
 
-## Task Names
+## Naming Conventions
 
-Tasks are generally named <samp>&lt;organization&gt;/boot-&lt;task&gt;</samp>.
+Using some standard naming conventions makes it easy for users to find and
+require your tasks into their projects.
+
+### Project
+
+Tasks project group and artifact ids are generally of the form
+<samp>&lt;organization&gt;/boot-&lt;task&gt;</samp>.
