@@ -17,6 +17,7 @@ the project.
 - [[JVM Options|JVM-Options]] — Faster startup, fix PermGen and heap space errors
 - [[S3 Repositories|S3-Repositories]] — Fetch dependencies from a private S3 repo
 - [[Scripts]] — Write self-contained, executable, shebang style scripts in Clojure
+- [[Task Writer's Guide]] — Conventions and idioms for task writers
 - [[Boot for Leiningen Users]] — How to do lein profiles, etc. in boot
 
 ### Community
