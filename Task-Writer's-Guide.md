@@ -9,7 +9,7 @@ require your tasks into their projects.
 ### Project
 
 Tasks project group and artifact ids are generally of the form
-<samp>&lt;organization&gt;/boot-&lt;task&gt;</samp>.
+<samp><em>organization</em>/boot-<em>task</em></samp>.
 
 #### Ex
 ```
