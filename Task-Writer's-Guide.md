@@ -19,3 +19,9 @@ for instance,
 ```
 adzerk/boot-cljs
 ```
+
+### Namespaces
+
+Task projects should have a single namespace containing the task definitions.
+This namespace is generally named after the group and project ids. For the
+above example this namespace would be named `adzerk.boot-cljs`.
