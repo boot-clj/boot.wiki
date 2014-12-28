@@ -18,3 +18,4 @@ Please feel free to edit this page and add your tasks!
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |
 | Dependency helpers     | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps) |
 | [Yeti](http://mth.github.io/yeti/) compiler      | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti) |
+| Eclipse (.project and .classpath)      | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse) |
