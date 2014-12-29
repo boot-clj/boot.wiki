@@ -4,3 +4,4 @@
 |---------------------------|------|
 | Example ClojureScript Project | [adzerk/boot-cljs-example](https://github.com/adzerk/boot-cljs-example/) |
 | CLJS Application Template | [martinklepsch/tenzing](https://github.com/martinklepsch/tenzing)|
+| Example project for Cljs/Om | [Deraen/saapas](https://github.com/Deraen/saapas)|
