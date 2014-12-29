@@ -43,14 +43,14 @@ I started boot 10 times for each option value and averaged the results.  The sni
 
 #### Hardware ####
 
-Model Identifier: MacBookPro10,2
-Processor Name: Intel Core i5
-Processor Speed: 2.6 GHz
-Number of Processors: 1
-Total Number of Cores: 2
-L2 Cache (per Core): 256 KB
-L3 Cache: 3 MB
-Memory: 8 GB
+	Model Identifier: MacBookPro10,2
+	Processor Name: Intel Core i5
+	Processor Speed: 2.6 GHz
+	Number of Processors: 1
+	Total Number of Cores: 2
+	L2 Cache (per Core): 256 KB
+	L3 Cache: 3 MB
+	Memory: 8 GB
 
 #### Default config ####
 ```
