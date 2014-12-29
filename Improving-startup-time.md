@@ -39,6 +39,33 @@ I started boot 10 times for each option value and averaged the results.  The sni
   * Average startup: **1.75s**
   * Comment: uses `-Xverify:none` which maybe is bad?
 
+### Onetom's Tests
+
+#### Hardware ####
+
+Model Identifier: MacBookPro10,2
+Processor Name: Intel Core i5
+Processor Speed: 2.6 GHz
+Number of Processors: 1
+Total Number of Cores: 2
+L2 Cache (per Core): 256 KB
+L3 Cache: 3 MB
+Memory: 8 GB
+
+#### Default config ####
+```
+time env BOOT_JVM_OPTIONS= boot2
+        3.80 real        10.69 user         0.56 sys
+```
+
+#### Most optimized ####
+```
+time env BOOT_JVM_OPTIONS="-client -Xmx2g -Xverify:none
+  -XX:+TieredCompilation -XX:TieredStopAtLevel=1
+  -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled" boot2
+        2.09 real         4.14 user         0.27 sys
+```
+
 ## References
 
 * [JRuby wiki, "Improving startup time"](https://github.com/jruby/jruby/wiki/Improving-startup-time)
