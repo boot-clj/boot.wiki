@@ -19,6 +19,7 @@ the project.
 - [[Scripts]] — Write self-contained, executable, shebang style scripts in Clojure
 - [[Task Writer's Guide]] — Conventions and idioms for task writers
 - [[Boot for Leiningen Users]] — How to do lein profiles, etc. in boot
+- [[Repl reloading]] - How to easily reload modified sources with repl
 
 ### Community
 
