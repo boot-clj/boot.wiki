@@ -108,6 +108,7 @@ Options values are bound in the `deftask` body to:
 * **The long option name** – (eg. `foo` in the example above)
 * **The <samp>&#42;opts&#42;</samp> catchall** – a map of options to values.
 
+<a name="optargs"></a>
 ### Optargs
 
 The [optarg] is an optional placeholder that indicates that the associated
@@ -117,6 +118,10 @@ type options that take no arguments.
 The `foo` above is a simple example of an option with a required argument.
 For more complex applications the DSL provides a mechanism by which additional
 structure can be encoded in the optarg.
+
+Note that the optarg is a _pattern_ only.  The value of an option, as mentioned
+in the preceding section, is bound to the long option name.  The more elaborate
+forms of the pattern are discussed in the section on [Complex Options](#complex_options).
 
 ### Types
 
@@ -198,6 +203,7 @@ boot.user=> (foo "-f" "100")
 {:foo 100}
 ```
 
+<a name="multi_options"></a>
 ### Multi Options
 
 Options can also be sets or vectors. Multiple use of the option on the command
@@ -214,6 +220,7 @@ boot.user=> (foo "-f" "100" "-f" "200" "-f" "300")
 {:foo #{100, 200, 300}}
 ```
 
+<a name="complex_options"></a>
 ### Complex Options
 
 Option values can also be collections of collections. They can be maps, sets of
