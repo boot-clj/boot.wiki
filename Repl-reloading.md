@@ -1,4 +1,4 @@
-Reloading modified source files using `clojure.tools.namespace.repl/refresh` (eg. by following Stuart's [workflow](http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded) may return surprising results at the beginning:
+Reloading modified source files using `clojure.tools.namespace.repl/refresh` (eg. by following Stuart's [workflow](http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded)) may return surprising results at the beginning:
 
     boot.user=> (require '[clojure.tools.namespace.repl :as repl])
     nil
