@@ -14,6 +14,7 @@
 - [[Scripts|Scripts]]
 - [[Task Writer's Guide]]
 - [[Boot for Leiningen Users]]
+- [[Repl reloading]]
 
 ### Community
 
