@@ -165,7 +165,15 @@ You could write one:
 ```
 
 Conveniently enough, there already is such a thing: `(null-task)` evaluates to
-a function that is equivalent to `clojure.core/identity`.
+a function that is equivalent to `clojure.core/identity`, so the following is
+equivalent:
+
+```clojure
+(deftask null-task
+  "Does nothing."
+  []
+  clojure.core/identity)
+```
 
 ## Pre and Post Tasks
 
