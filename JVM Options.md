@@ -42,3 +42,9 @@ Java HotSpot(TM) 64-Bit Server VM (build 23.7-b01, mixed mode)
 $ echo $BOOT_JVM_OPTIONS
 -client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xmx2g -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled -Xverify:none
 ```
+
+## Windows
+
+If you're using the `boot.exe` executable for Windows the `BOOT_JVM_OPTIONS`
+environment variable won't work. Instead, you must create a `boot.l4j.ini` file
+containing your desired options as described in [the launch4j documentation](http://launch4j.sourceforge.net/docs.html#Additional_jvm_options). 
