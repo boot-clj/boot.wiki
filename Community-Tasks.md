@@ -21,4 +21,4 @@ Please feel free to edit this page and add your tasks!
 | Dependency helpers        | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps) |
 | [Yeti](http://mth.github.io/yeti/) compiler | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti) |
 | Eclipse (.project and .classpath)           | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse) |
-| boot-http                                   | [pandeiro/boot-http](https://github.com/pandeiro/boot-http) |
+| HTTP Server (a la `lein simpleton`/`lein ring`) | [pandeiro/boot-http](https://github.com/pandeiro/boot-http) |
