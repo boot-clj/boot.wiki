@@ -7,7 +7,6 @@ Please feel free to edit this page and add your tasks!
 | Clojurescript Compiler    | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs) |
 | Clojurescript REPL        | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl) |
 | ClojureScript Live-Reload | [adzerk/boot-reload](https://github.com/adzerk/boot-reload) |
-| Static File Server        | [pandeiro/boot-http](https://github.com/pandeiro/boot-http) |
 | Sass Compiler             | [mathias/boot-sassc](https://github.com/mathias/boot-sassc) |
 | Garden CSS Compiler       | [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden) |
 | Clojars Helper            | [adzerk/bootlaces](https://github.com/adzerk/bootlaces) |
