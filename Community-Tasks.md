@@ -22,3 +22,4 @@ Please feel free to edit this page and add your tasks!
 | [Yeti](http://mth.github.io/yeti/) compiler | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti) |
 | Eclipse (.project and .classpath)           | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse) |
 | HTTP Server | [pandeiro/boot-http](https://github.com/pandeiro/boot-http) |
+| [CLJSJS](http://cljsjs.github.io/) helpers | [cljsjs/boot-cljsjs](https://github.com/cljsjs/boot-cljsjs) |
