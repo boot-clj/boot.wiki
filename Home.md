@@ -28,6 +28,7 @@ the project.
 
 ## Editor, IDE, and tool integration
 
+- [[Vim Fireplace REPL]] &mdaash; Connect to boot REPL from Vim.
 - [[Emacs Cider REPL|Cider-REPL]] — Use Emacs Cider middleware with boot's `repl` task
 - [[Light Table InstaREPL|Light-Table-InstaREPL]] — Use boot with [Light Table](http://lighttable.com/)
 
