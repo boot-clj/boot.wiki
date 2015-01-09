@@ -23,5 +23,6 @@
 
 ### Editor, IDE, and tool integration
 
+- [[Vim Fireplace REPL]]
 - [[Emacs Cider REPL|Cider-REPL]]
 - [[Light Table InstaREPL|Light-Table-InstaREPL]]
