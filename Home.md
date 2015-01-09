@@ -13,13 +13,13 @@ the project.
 
 ## Documentation
 
-- [[Updating Boot|Keeping-Boot-Up-to-Date]] — Update boot, pin project to specific version of boot
-- [[JVM Options|JVM-Options]] — Faster startup, fix PermGen and heap space errors
-- [[S3 Repositories|S3-Repositories]] — Fetch dependencies from a private S3 repo
-- [[Scripts]] — Write self-contained, executable, shebang style scripts in Clojure
-- [[Task Writer's Guide]] — Conventions and idioms for task writers
-- [[Boot for Leiningen Users]] — How to do lein profiles, etc. in boot
-- [[Repl reloading]] - How to easily reload modified sources with repl
+- [[Updating Boot|Keeping-Boot-Up-to-Date]] &mdash; Update boot, pin project to specific version of boot
+- [[JVM Options|JVM-Options]] &mdash; Faster startup, fix PermGen and heap space errors
+- [[S3 Repositories|S3-Repositories]] &mdash; Fetch dependencies from a private S3 repo
+- [[Scripts]] &mdash; Write self-contained, executable, shebang style scripts in Clojure
+- [[Task Writer's Guide]] &mdash; Conventions and idioms for task writers
+- [[Boot for Leiningen Users]] &mdash; How to do lein profiles, etc. in boot
+- [[Repl reloading]] &mdash; How to easily reload modified sources with repl
 
 ### Community
 
@@ -29,7 +29,7 @@ the project.
 ## Editor, IDE, and tool integration
 
 - [[Vim Fireplace REPL]] &mdash; Connect to boot REPL from Vim.
-- [[Emacs Cider REPL|Cider-REPL]] — Use Emacs Cider middleware with boot's `repl` task
-- [[Light Table InstaREPL|Light-Table-InstaREPL]] — Use boot with [Light Table](http://lighttable.com/)
+- [[Emacs Cider REPL|Cider-REPL]] &mdash; Use Emacs Cider middleware with boot's `repl` task
+- [[Light Table InstaREPL|Light-Table-InstaREPL]] &mdash; Use boot with [Light Table](http://lighttable.com/)
 
 [rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
