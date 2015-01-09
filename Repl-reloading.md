@@ -12,4 +12,4 @@ No files reloaded? Looks like they are not found by c.t.n.repl, or being more sp
     boot.user=> (def dirs (get-env :directories))
     boot.user=> (apply repl/set-refresh-dirs dirs)
 
-Your source files should be in either `:resource-paths` or `:source-paths`, or both.
+Then you can reload namespaces, no problems.
