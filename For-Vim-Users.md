@@ -10,3 +10,5 @@ set swapfile
 set backupdir=~/.vim-tmp
 set directory=~/.vim-tmp
 ```
+
+This tells Vim to create its swap files in the `~/.vim-tmp` directory instead.
