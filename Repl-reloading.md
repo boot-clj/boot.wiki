@@ -9,7 +9,7 @@ Reloading modified source files using `clojure.tools.namespace.repl/refresh` (eg
 
 No files reloaded? Looks like they are not found by c.t.n.repl, or being more specific scanned directories are simply incorrect. As the [doc says](https://github.com/clojure/tools.namespace#reloading-code-usage) directories may be overwritten by `set-refresh-dirs`:
 
-    boot.user=> (def dirs (into (get-env :source-paths) (get-env :resource-paths)))
+    boot.user=> (def dirs (get-env :directories))
     boot.user=> (apply repl/set-refresh-dirs dirs)
 
 Your source files should be in either `:resource-paths` or `:source-paths`, or both.
