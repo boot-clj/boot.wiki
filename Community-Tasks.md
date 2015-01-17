@@ -17,7 +17,7 @@ Please feel free to edit this page and add your tasks!
 | SLF4J Logging             | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice) |
 | clojure.test runner       | [adzerk/boot-test](https://github.com/adzerk/boot-test) |
 | core.typed runner         | [zilti/boot-typed](https://github.com/zilti/boot-typed) |
-| midje runner              | [zilti/boot-midje](https://github.com/zilti/boot-midje) |
+| midje runner              | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje) |
 | Dependency helpers        | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps) |
 | [Yeti](http://mth.github.io/yeti/) compiler | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti) |
 | Eclipse (.project and .classpath)           | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse) |
