@@ -34,7 +34,11 @@ Boot will start multiple Clojure runtimes in [[Pods]]. Each one will create a lo
 
 > The `-XX:MaxPermSize` option was removed in Java 1.8, along with PermGen itself. 
 
-## Micha's OSX Setup
+## Micha's Setup
+
+This is how I have my system configured.
+
+### OSX
 
 ```
 $ uname -mrsv
@@ -53,7 +57,7 @@ $ echo $BOOT_JVM_OPTIONS
 -client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xmx2g -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled -Xverify:none
 ```
 
-## Micha's Linux Setup
+### Linux
 
 ```
 $ uname -msrv
