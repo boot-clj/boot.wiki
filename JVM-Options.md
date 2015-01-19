@@ -51,4 +51,23 @@ Java HotSpot(TM) 64-Bit Server VM (build 23.7-b01, mixed mode)
 ```
 $ echo $BOOT_JVM_OPTIONS
 -client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xmx2g -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled -Xverify:none
-``` 
+```
+
+## Micha's Linux Setup
+
+```
+$ uname -msrv
+Linux 3.13.0-43-generic #72-Ubuntu SMP Mon Dec 8 19:35:06 UTC 2014 x86_64
+```
+
+```
+$ java -version
+java version "1.7.0_72"
+Java(TM) SE Runtime Environment (build 1.7.0_72-b14)
+Java HotSpot(TM) 64-Bit Server VM (build 24.72-b04, mixed mode)
+```
+
+```
+$ echo $BOOT_JVM_OPTIONS 
+-Xmx2g -client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -XX:MaxPermSize=128m -XX:+UseConcMarkSweepGC -XX:+CMSClassUnloadingEnabled -Xverify:none
+```
