@@ -9,7 +9,7 @@ containing your desired options as described in [the launch4j documentation](htt
 
 ## Faster Startup
 
-The JVM can take a long time to get going, especially when Clojure is involved. You can cut down the initial startup time with these options:
+You can cut down the initial startup time with these options:
 
 ```
 -client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xverify:none
