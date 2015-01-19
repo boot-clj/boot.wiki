@@ -1,6 +1,4 @@
-## How To Specify JVM Options
-
-On Unix machines set the `BOOT_JVM_OPTIONS` environment variable:
+On Unix machines JVM options are set via the `BOOT_JVM_OPTIONS` environment variable:
 
 ```
 export BOOT_JVM_OPTIONS='-Xmx2g -client'
