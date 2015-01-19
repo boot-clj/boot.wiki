@@ -4,8 +4,7 @@ On Unix machines JVM options are set via the `BOOT_JVM_OPTIONS` environment vari
 export BOOT_JVM_OPTIONS='-Xmx2g -client'
 ```
 
-However, if you're using the `boot.exe` executable for Windows the `BOOT_JVM_OPTIONS`
-environment variable won't work. Instead, you must create a `boot.l4j.ini` file
+If you're using the `boot.exe` executable for Windows you must create a `boot.l4j.ini` file
 containing your desired options as described in [the launch4j documentation](http://launch4j.sourceforge.net/docs.html#Additional_jvm_options).
 
 ## Faster Startup
