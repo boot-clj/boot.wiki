@@ -15,6 +15,20 @@ You can cut down the initial startup time with these options:
 -client -XX:+TieredCompilation -XX:TieredStopAtLevel=1 -Xverify:none
 ```
 
+## Per-project settings
+
+At the heart of boot's design is the single JVM principle. This provides obvious performance benefits, and at the same time doesn't preclude multiple Clojure runtimes (via classpath isolation). One consequence of this design decision is that the JVM options have to be set in the shell, and not in the build configuration file. However, you can easily mimick project-dependent JVM options by using a wrapper.
+
+``` bash
+#!/usr/bin/env bash
+ 
+if [ -f .boot-jvm-options ]; then
+  OPTS=`cat .boot-jvm-options`
+fi
+ 
+BOOT_JVM_OPTIONS="$OPTS" boot "$@"
+
+```
 ## More Heap Space
 
 If you're running out of [heap space](http://javarevisited.blogspot.com/2011/05/java-heap-space-memory-size-jvm.html) you can add an option to increase the maximum heap space for the JVM:
