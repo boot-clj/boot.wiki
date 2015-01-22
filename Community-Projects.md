@@ -6,4 +6,4 @@
 | CLJS Application Template | [martinklepsch/tenzing](https://github.com/martinklepsch/tenzing)|
 | Example project for Cljs/Om | [Deraen/saapas](https://github.com/Deraen/saapas)|
 | AOT and Uberjar example | [adzerk/boot-uberjar-example](https://github.com/adzerk/boot-uberjar-example)|
-[ Heroku Buildpack | [pandeiro/heroku-buildpack-boot](https://github/com/pandeiro/heroku-buildpack-boot) |
+| Heroku Buildpack | [pandeiro/heroku-buildpack-boot](https://github.com/pandeiro/heroku-buildpack-boot) |
