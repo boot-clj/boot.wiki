@@ -23,6 +23,7 @@
 
 ### Editor, IDE, and tool integration
 
+- [[For Emacs Users]]
 - [[For Vim Users]]
 - [[Emacs Cider REPL|Cider-REPL]]
 - [[Light Table InstaREPL|Light-Table-InstaREPL]]
