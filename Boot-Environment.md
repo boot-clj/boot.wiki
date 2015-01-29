@@ -77,9 +77,11 @@ The function must, of course, return a valid env value.
 
   <dt><samp>:directories</samp></dt>
   <dd>
+  <p>
   A set of path strings &mdash; the directories on the class path. These are the
   actual temporary directories that boot copies files from source and resource
   paths into before building the project.
+  </p>
   <p><em>
   This key is used internally by boot. You probably don't want to alter this, but
   you may need to read from it, for example when creating pods that need special
