@@ -75,6 +75,18 @@ The function must, of course, return a valid env value.
   contained will be emitted as final artifacts.
   </dd>
 
+  <dt><samp>:directories</samp></dt>
+  <dd>
+  A set of path strings &mdash; the directories on the class path. These are the
+  actual temporary directories that boot copies files from source and resource
+  paths into before building the project.
+  <p><em>
+  This key is used internally by boot. You probably don't want to alter this, but
+  you may need to read from it, for example when creating pods that need special
+  class path setup.
+  </em></p>
+  </dd>
+
   <dt><samp>:target-path</samp></dt>
   <dd>A path string. This directory is where final artifacts will be written.</dd>
 
@@ -130,4 +142,3 @@ The function must, of course, return a valid env value.
   A Maven transfer listener configuration (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L654-L663">see pomegranate</a>).
   </dd>
 </dl>
-
