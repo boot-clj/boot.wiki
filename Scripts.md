@@ -21,3 +21,22 @@ Make the file executable:
 Run the script:
 
     ./lunarlander.boot
+
+## Command-line args
+
+If you define a `-main` function, it will be called and passed any command-line arguments.
+
+```
+(defn -main [& args]
+  ...)
+```
+
+You can use Boot's built-in arg specification macro to get parsing of named args and automatic --help generation as well:
+
+```
+(require '[boot.cli :refer [defclifn]])
+
+(defclifn -main
+  [a awesome bool "Whether you want this app to be awesome or not. (Default true)"]
+  ...)
+```
