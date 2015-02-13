@@ -1,6 +1,6 @@
 # Windows Development Environment
 
-This page describes how to setup a development environment for boot on windows. **It's not finished.**
+This page describes how to setup a development environment for boot on windows. Please fill in missing steps!
 
 ## Git
 Obviously you will need git. Get it from https://msysgit.github.io/
