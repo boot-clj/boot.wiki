@@ -149,7 +149,7 @@ patterns are supported.
 ## Examples
 
 Rather than attempt a rigorous specification of the DSL we provide a number of
-examples to illustrate intuitivly how it is used. The example `deftask`s should
+examples to illustrate intuitively how it is used. The example `deftask`s should
 be understood to return `*opts*`.
 
 ### Flags
