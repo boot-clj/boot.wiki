@@ -21,4 +21,27 @@ Download and install from http://launch4j.sourceforge.net/ to C:\opt\launch4j. R
 I always set the HOME environment variable. MinGW uses that to decide where your home directory is. Set it to something like C:\Users\USERNAME\home and create that directory.
 
 ## Create a .profile file
-...
+Create a .profile in $HOME. I have the following 
+
+    export PATH="~/bin:/c/opt/Launch4j/:~/opt/apache-maven-3.2.5/bin:/c/Program Files/Java/jdk1.8.0_25/bin/:$PATH"
+
+## Start a MSYS Shell
+
+msys can now be started by double-clicking C:\MinGW\msys\1.0\msys.bat (if you chose the default install path).
+
+Now check that running the following commands work:
+
+    mvn --version
+
+(This will complain about "which: readlink: unknown command". Ignore that)
+
+    make --version
+    launch4j --version
+    git --version
+
+Now clone the boot repository and run
+
+    make deps
+    make install
+
+to build and install boot.
