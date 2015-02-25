@@ -131,15 +131,16 @@ line arguments are parsed. They also serve as templates for automatic
 
 type hint          | parse fn                             | validate fn
 -------------------|--------------------------------------|---------------
-<samp>int</samp>   | <samp>read-string</samp>             | <samp>integer?</samp>
-<samp>float</samp> | <samp>read-string</samp>             | <samp>float?</samp>
-<samp>str</samp>   | <samp>identity</samp>                | <samp>string?</samp>
-<samp>kw</samp>    | <samp>keyword</samp>                 | <samp>keyword?</samp>
-<samp>sym</samp>   | <samp>symbol</samp>                  | <samp>symbol?</samp>
-<samp>char</samp>  | <samp>first</samp>                   | <samp>char?</samp>
 <samp>bool</samp>  | <samp>identity</samp>                | <samp>#{true false}</samp>
-<samp>edn</samp>   | <samp>read-string</samp>             | <samp>(constantly true)</samp>
+<samp>char</samp>  | <samp>first</samp>                   | <samp>char?</samp>
 <samp>code</samp>  | <samp>(comp eval read-string)</samp> | <samp>(constantly true)</samp>
+<samp>edn</samp>   | <samp>read-string</samp>             | <samp>(constantly true)</samp>
+<samp>file</samp>  | <samp>clojure.java.io/file</samp>    | <samp>(partial instance? java.io.File)</samp>
+<samp>float</samp> | <samp>read-string</samp>             | <samp>float?</samp>
+<samp>int</samp>   | <samp>read-string</samp>             | <samp>integer?</samp>
+<samp>kw</samp>    | <samp>keyword</samp>                 | <samp>keyword?</samp>
+<samp>str</samp>   | <samp>identity</samp>                | <samp>string?</samp>
+<samp>sym</samp>   | <samp>symbol</samp>                  | <samp>symbol?</samp>
 
 Options can also be declared as collections of these primitive types. Sets,
 maps, and vectors are supported. There is an obvious limit to the complexity
