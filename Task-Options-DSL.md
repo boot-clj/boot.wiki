@@ -135,7 +135,7 @@ type hint          | parse fn                             | validate fn
 <samp>char</samp>  | <samp>first</samp>                   | <samp>char?</samp>
 <samp>code</samp>  | <samp>(comp eval read-string)</samp> | <samp>(constantly true)</samp>
 <samp>edn</samp>   | <samp>read-string</samp>             | <samp>(constantly true)</samp>
-<samp>file</samp>  | <samp>clojure.java.io/file</samp>    | <samp>(partial instance? java.io.File)</samp>
+<samp>file</samp>  | <samp>io/file</samp>                 | <samp>(partial instance? java.io.File)</samp>
 <samp>float</samp> | <samp>read-string</samp>             | <samp>float?</samp>
 <samp>int</samp>   | <samp>read-string</samp>             | <samp>integer?</samp>
 <samp>kw</samp>    | <samp>keyword</samp>                 | <samp>keyword?</samp>
