@@ -127,7 +127,7 @@ forms of the pattern are discussed in the section on [Complex Options](#complex_
 
 Option type declarations provide a concise language specifying how command
 line arguments are parsed. They also serve as templates for automatic
- docu-mentation and validation of task options.
+ documentation and validation of task options.
 
 type hint          | parse fn                             | validate fn
 -------------------|--------------------------------------|---------------
