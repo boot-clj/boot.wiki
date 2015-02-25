@@ -108,6 +108,17 @@ Options values are bound in the `deftask` body to:
 * **The long option name** – (eg. `foo` in the example above)
 * **The <samp>&#42;opts&#42;</samp> catchall** – a map of options to values.
 
+Additionally, a function that will print the task usage help info is bound to
+`*usage*` in the task body. This can be used by the task like this:
+
+```clojure
+(deftask foo
+  [b bar VALUE int "The bar option."]
+  (if-not bar
+    (do (boot.util/fail "The -b/--bar option is required!") (*usage*))
+    ...
+```
+
 <a name="optargs"></a>
 ### Optargs
 
