@@ -97,8 +97,8 @@ represented by a number of symbols and a string:
    ...
 ```
 
-1. **Short name** – one-character, must be unique (`h` is reserved by boot, use
-  `_` for options with no short name)
+1. **Short name** – one-character, must be unique (`h` is reserved by boot)
+  * Use `_` for options with no short name
 2. **Long name** – multi-character, must be unique (`help` is reserved by boot)
 3. **Optarg** – if provided, indicates that option expects argument (vs. flag)
 4. **Type** – the Clojure data type hint for the option value
