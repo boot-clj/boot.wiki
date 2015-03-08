@@ -151,6 +151,7 @@ type hint          | parse fn                             | validate fn
 <samp>float</samp> | <samp>read-string</samp>             | <samp>float?</samp>
 <samp>int</samp>   | <samp>read-string</samp>             | <samp>integer?</samp>
 <samp>kw</samp>    | <samp>keyword</samp>                 | <samp>keyword?</samp>
+<samp>regex</samp> | <samp>re-pattern</samp>              | <samp>#(instance? java.util.regex.Pattern %)</samp>
 <samp>str</samp>   | <samp>identity</samp>                | <samp>string?</samp>
 <samp>sym</samp>   | <samp>symbol</samp>                  | <samp>symbol?</samp>
 
