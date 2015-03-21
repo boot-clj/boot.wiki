@@ -19,6 +19,7 @@ Please feel free to edit this page and add your tasks!
 | Elastic Beanstalk               | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk)            |
 | Fingerprinting assets           | [pointslope/boot-fingerprint](https://github.com/pointslope/boot-fingerprint)            |
 | Garden CSS Compiler             | [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden)    |
+| Hoplon Compiler                 | [tailrecursion/boot-hoplon](https://github.com/tailrecursion/boot-hoplon) |
 | HTTP Server                     | [pandeiro/boot-http](https://github.com/pandeiro/boot-http)                  |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | Less Compiler                   | [Deraen/boot-less](https://github.com/Deraen/boot-less)                      |
