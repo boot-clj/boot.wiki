@@ -2,7 +2,7 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
 
 1. Make sure your version of boot is recent by running `boot -u`.**
 
-2. Make your `~/.profile.boot` or `build.boot` look like the following. `~/.profile.boot` is preferred so that you don't force other people to default to Cider, even though they really should.
+2. Make your `$BOOT_HOME/profile.boot` or `build.boot` look like the following. `$BOOT_HOME/profile.boot` is preferred so that you don't force other people to default to Cider, even though they really should.
 
     ```clojure
     (require 'boot.repl)
@@ -15,6 +15,6 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
    **NOTE:** Make sure to have an `'` (apostrophe) before `[[cider/cider-nrepl "0.8.2"]]`.
    (If it's not shown here that means Github's syntax highlighting is still broken.)
 
-3. Run REPL as usual with `boot repl`.**
+3. Run REPL as usual with `boot repl`.
 
 You can find more documentation in commit [1a765793](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549)
