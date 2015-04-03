@@ -13,6 +13,7 @@ Please feel free to edit this page and add your tasks!
 | Clojurescript Compiler          | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs)                      |
 | ClojureScript Live-Reload       | [adzerk/boot-reload](https://github.com/adzerk/boot-reload)                  |
 | Clojurescript REPL              | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl)            |
+| Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
 | Eclipse                         | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse)   |
@@ -24,6 +25,7 @@ Please feel free to edit this page and add your tasks!
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | Less Compiler                   | [Deraen/boot-less](https://github.com/Deraen/boot-less)                      |
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
+| POM dependencies                | [cpmcdanie/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)       |
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
