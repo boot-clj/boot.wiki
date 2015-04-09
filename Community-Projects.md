@@ -7,3 +7,4 @@
 | Example project for Cljs/Om | [Deraen/saapas](https://github.com/Deraen/saapas)|
 | AOT and Uberjar example | [adzerk/boot-uberjar-example](https://github.com/adzerk/boot-uberjar-example)|
 | Heroku Buildpack (WIP) | [pandeiro/heroku-buildpack-boot](https://github.com/pandeiro/heroku-buildpack-boot) |
+| System (reloaded workflow) | [org.danielsz/system](https://github.com/danielsz/system) |
