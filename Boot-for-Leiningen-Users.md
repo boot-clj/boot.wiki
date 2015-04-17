@@ -34,6 +34,60 @@ The equivalent of `lein pprint` in boot is:
 boot show -e
 ```
 
+## IRC discussion -- (to be cleaned up)
+
+```irc
+AAAA: So far I've ported `lein uberjar` to a boot.build file. But I still don't know how to port `lein run` and `lein run -m my.non-main.namespace` and `lein speclj`. That's what's keeping me from switching from Leiningen to Boot.
+AAAA: I understand that `lein spec` needs a third party plugin to be created.
+AAAA: But it would be nice if the Boot website or FAQ or wiki had some instructions on porting `lein uberjar`, `lein run`, and `lein run -m some.custom.namespace` to Boot from Leiningen.
+...
+AAAA: As it is, these are blockers so that I can't switch to Boot yet, even though I see that it would be more helpful for me than Leiningen.
+...
+CCCC: AAAA: does 'boot uber jar' produce an uberjar for you similar to lein uberjar?
+AAAA: CCCC: I've gotten the `lein uberjar` part figured out (the exact details vary depending on project requirements); it's the rest I still don't have yet
+CCCC: i haven't used lein in a while, can you describe what lein run is supposed to do?
+BBBB: AAAA: boot does not have any dependencies of its own
+BBBB: AAAA: re: your question about boot's deps vs your project deps
+BBBB: AAAA: that's the point of having pods, it serves a similar purpose to lein's second jvm
+BBBB: but more granular and first-class
+AAAA: BBBB: At the very least it depends on clojure.core
+BBBB: AAAA: not really, it doesn't bring in a clojure dependency in your project
+AAAA: BBBB: but only if you're using Pods, right? otherwise it still does, right?
+BBBB: clojure.core is *provided* at runtime by boot, but that doesn't have any restriction on your project
+BBBB: AAAA: just do `boot pom -p foo -v 1.0` and inspect the pom.xml it generates
+BBBB: you'll see no dependencies at all
+BBBB: so if your project needs a clojure dependency you need to add it
+BBBB: AAAA: your question about uberjar and lein run is here: https://github.com/adzerk-oss/boot-uberjar-example
+BBBB: it addresses both of them
+BBBB: boot has an "uber" task that can be composed with any packaging task, like jar, war, zip, whatever
+BBBB: we've decoupled those
+BBBB: and lein run is just making your own task that runs something
+BBBB: AAAA: for more info about what gets packaged in your uberjar i recommend looking at `boot uber -h`
+AAAA: Great thanks.
+BBBB: AAAA: it would be very awesome if you would update the wiki with any information you think is helpful 
+BBBB: AAAA: https://github.com/boot-clj/boot/wiki/Boot-for-Leiningen-Users
+BBBB: also, re: trampoline vs. pods
+BBBB: the lein "trampoline" is not the same thing as pods at all
+noprompt joined the chat room.
+BBBB: trampoline is an optimization lein uses to cache classpath stuff
+BBBB: running multiple jvms
+BBBB: pods are first-class and in-process
+BBBB: boot itself is a small java program
+BBBB: distributed as an uberjar (boot.sh)
+BBBB: this uberjar can be executed directly because we exploit a nice property of jar files---you can put random garbage at the front of a jar file and the jvm will still load it without problems
+BBBB: so we inject a shebang and a call to java -jar there
+BBBB: boot.sh, the java program, provides a single class, boot.App
+BBBB: boot.App has static methods that provide a main() entry point for the jar, and methods to create new pods
+BBBB: boot runs all clojure code in pods
+BBBB: so your build.boot script is actually running in a po
+BBBB: pod
+BBBB: but your pod can access boot.App and use it to create new pods that it can evaluate expressions in
+BBBB: all pods communicate with each other via boot.App
+BBBB: this is very different from lein trampoline
+BBBB: since they're in the same process, and becuase they're first class you can have anonymous pods, you can put a pod in a future, etc
+BBBB: you can make functions that take pods as arguments and functions that return pods
+```
+
 [plugins]: https://github.com/technomancy/leiningen/blob/master/doc/PLUGINS.md
 [profiles]: https://github.com/technomancy/leiningen/blob/master/doc/PROFILES.md
 [middleware]: https://github.com/technomancy/leiningen/blob/master/doc/PLUGINS.md#project-middleware
