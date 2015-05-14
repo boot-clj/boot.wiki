@@ -35,3 +35,4 @@ Please feel free to edit this page and add your tasks!
 | Visual notifications            | [jeluard/boot-notify](https://github.com/jeluard/boot-notify)                |
 | Yeti compiler                   | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti)              |
 | Ragtime migrations              | [mbuczko/boot-ragtime](https://github.com/mbuczko/boot-ragtime)              |
+| Flyway migrations               | [mbuczko/boot-flyway](https://github.com/mbuczko/boot-flyway)                |
