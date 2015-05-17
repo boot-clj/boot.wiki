@@ -15,7 +15,7 @@ Please feel free to edit this page and add your tasks!
 | Clojurescript REPL              | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl)            |
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | Compatibility layer for environ | [danielsz/boot-environ](https://github.com/danielsz/boot-environ) 
-| 
+| Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
 | Eclipse                         | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse)   |
