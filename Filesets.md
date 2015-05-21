@@ -234,7 +234,7 @@ The only place where tasks are allowed to create or modify files is in temp
 directories provided by boot.
 
 <dl>
-  <dt><samp>(temp-dir!)</samp></dt>
+  <dt><samp>(tmp-dir!)</samp></dt>
   <dd>Returns a boot-managed temporary directory, as a <code>java.io.File</code>.</dd>
 </dl>
 
@@ -243,10 +243,10 @@ directories provided by boot.
 The fileset is a tree of `TmpFile` objects. **The underlying files are read-only.**
 
 <dl>
-  <dt><samp>(tmppath f)</samp></dt>
+  <dt><samp>(tmp-path f)</samp></dt>
   <dd>Returns the path of <code>f</code> relative to the fileset root.</dd>
 
-  <dt><samp>(tmpfile f)</samp></dt>
+  <dt><samp>(tmp-file f)</samp></dt>
   <dd>Returns the underlying <code>java.io.File</code> object for the temp file
   <code>f</code>.</dd>
 </dl>
@@ -383,15 +383,15 @@ case.
 (c/deftask lc
   "Compile .lc files."
   []
-  (let [tmp (c/temp-dir!)]                          ; [1]
+  (let [tmp (c/tmp-dir!)]                           ; [1]
     (fn middleware [next-handler]                   ; [2]
       (fn handler [fileset]                         ; [3]
         (c/empty-dir! tmp)                          ; [4]
         (let [in-files (c/input-files fileset)      ; [5]
               lc-files (c/by-ext [".lc"] in-files)] ; [6]
           (doseq [in lc-files]                      ; [7]
-            (let [in-file  (c/tmpfile in)           ; [7.i]
-                  in-path  (c/tmppath in)           ; [7.ii]
+            (let [in-file  (c/tmp-file in)          ; [7.i]
+                  in-path  (c/tmp-path in)          ; [7.ii]
                   out-path (lc->uc in-path)         ; [7.iii]
                   out-file (io/file tmp out-path)]  ; [7.iv]
               (compile-lc! in-file out-file)))      ; [7.v]
