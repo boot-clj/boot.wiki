@@ -40,3 +40,9 @@ You can use Boot's built-in arg specification macro to get parsing of named args
   [a awesome bool "Whether you want this app to be awesome or not. (Default true)"]
   ...)
 ```
+
+## Calling boot tasks from the script
+
+```clojure
+ (boot (some-task))
+```
