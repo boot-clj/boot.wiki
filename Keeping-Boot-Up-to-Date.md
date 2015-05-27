@@ -1,8 +1,5 @@
 Boot consists of two parts: the `boot.sh` or `boot.exe` executable and the core libraries. The executable is a minimal shell whose purpose is to bootstrap the Maven client which then loads the core libraries from a Maven repository. The executable should be very stable and should not need to be updated.
 
-> Boot is currently alpha status, so you may need to re-download the executable from time to time 
-> until we cut a stable release.
-
 ### Which Version Do I Have?
 
 To see which version of boot you're running:
@@ -12,9 +9,10 @@ $ boot -V
 ```
 ```
 #https://github.com/boot-clj/boot
-#Tue Nov 04 09:36:04 EST 2014
+#Wed May 27 14:17:16 EDT 2015
 BOOT_CLOJURE_VERSION=1.6.0
-BOOT_VERSION=2.0.0-pre14
+BOOT_VERSION=2.0.0
+#App version: 2.0.0
 ```
 
 The output of this command will tell you which version of the core libraries boot is currently using, and which version of Clojure. If for some reason you want to see which version of the executable you have you can do:
@@ -23,8 +21,8 @@ The output of this command will tell you which version of the core libraries boo
 $ boot |head -3
 ```
 ```
-Boot App Version: 2.0.0-pre14
-Boot Lib Version: 2.0.0-pre14
+Boot App Version: 2.0.0
+Boot Lib Version: 2.0.0
 Clojure Version:  1.6.0
 ```
 
