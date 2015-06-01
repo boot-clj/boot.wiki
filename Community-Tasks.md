@@ -32,6 +32,7 @@ Please feel free to edit this page and add your tasks!
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
+| Static site generator   | [hashobject/perun](https://github.com/hashobject/perun)        |
 | Visual notifications            | [jeluard/boot-notify](https://github.com/jeluard/boot-notify)                |
 | Yeti compiler                   | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti)              |
 | Ragtime migrations              | [mbuczko/boot-ragtime](https://github.com/mbuczko/boot-ragtime)              |
