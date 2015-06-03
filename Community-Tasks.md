@@ -25,6 +25,7 @@ Please feel free to edit this page and add your tasks!
 | Hoplon Compiler                 | [tailrecursion/boot-hoplon](https://github.com/tailrecursion/boot-hoplon) |
 | HTTP Server                     | [pandeiro/boot-http](https://github.com/pandeiro/boot-http)                  |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
+| jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit) |
 | Less Compiler                   | [Deraen/boot-less](https://github.com/Deraen/boot-less)                      |
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
