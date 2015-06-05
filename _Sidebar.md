@@ -20,6 +20,7 @@
 
 - [[Community Tasks|Community-Tasks]]
 - [[Community Projects|Community-Projects]]
+- [[Blog Posts]]
 
 ### Editor, IDE, and tool integration
 
