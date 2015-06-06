@@ -1,5 +1,6 @@
 ## 2015
 
+* [Migrating a Leiningen Project to Boot](http://blog.michielborkent.nl/blog/2015/06/06/from-leiningen-to-boot/) by [Michiel Borkent]
 * [My first time using boot over leiningen](http://adambard.com/blog/i-finally-get-boot/) by [Adam Bard]
 * [Advanced Boot Scripting](https://lionfacelemonface.wordpress.com/2015/04/11/advanced-boot-scripting/) by [Josh Johnson]
 * [Boot, the Fancy New Clojure Build Framework](http://www.flyingmachinestudios.com/programming/boot-clj/) by [Daniel Higginbotham]
@@ -14,3 +15,4 @@
 [Martin Klepsch]: https://twitter.com/martinklepsch
 [Josh Johnson]: https://twitter.com/jjmojojjmojo
 [Daniel Higginbotham]: https://twitter.com/nonrecursive
+[Michiel Borkent]: https://twitter.com/borkdude
