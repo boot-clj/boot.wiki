@@ -9,3 +9,5 @@
 | War example | [micha/boot-war-example](https://github.com/micha/boot-war-example)
 | Heroku Buildpack (WIP) | [pandeiro/heroku-buildpack-boot](https://github.com/pandeiro/heroku-buildpack-boot) |
 | System (reloaded workflow) | [org.danielsz/system](https://github.com/danielsz/system) |
+| Sente's example app for Boot | [danielsz/sente-boot](https://github.com/danielsz/sente-boot) |
+| Sente's example app for System | [danielsz/sente-system](https://github.com/danielsz/sente-system) |
