@@ -32,8 +32,7 @@ Please feel free to edit this page and add your tasks!
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
 | Runit | [danielsz/boot-runit](https://github.com/danielsz/boot-runit) |
-| S3 Uploading                    | [hashobject/boot-s3](https://github.com/hashobject/boot-s3)
-|
+| S3 Uploading                    | [hashobject/boot-s3](https://github.com/hashobject/boot-s3)  |
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
