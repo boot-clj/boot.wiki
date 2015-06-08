@@ -8,6 +8,7 @@
 
 ### Documentation
 
+- [[Configuring Boot|Configuring-Boot]]
 - [[Updating Boot|Keeping-Boot-Up-to-Date]]
 - [[JVM Options|JVM-Options]]
 - [[S3 Repositories|S3-Repositories]]
