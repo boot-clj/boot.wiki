@@ -13,6 +13,7 @@ the project.
 
 ## Documentation
 
+- [[Configuring Boot|Configuring-Boot]] &mdash; Configuring Boot itself, and your Clojure project.
 - [[Updating Boot|Keeping-Boot-Up-to-Date]] &mdash; Update boot, pin project to specific version of boot
 - [[JVM Options|JVM-Options]] &mdash; Faster startup, fix PermGen and heap space errors
 - [[S3 Repositories|S3-Repositories]] &mdash; Fetch dependencies from a private S3 repo
