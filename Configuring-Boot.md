@@ -1,6 +1,6 @@
 # Configuring Boot (and your project)
 
-It is useful to distinguish two sets of orthogonal concerns in Boot: configuring Boot itself vs. configuring your Clojure project (that Boot is going to instrument). 
+It is useful to distinguish two sets of orthogonal concerns while talking about Boot configuration: configuring Boot itself vs configuring your Clojure project (that Boot is going to instrument). 
 
 **tl;dr** _Boot itself is configured with environment variables, while your Clojure project is configured with build.boot._
 
