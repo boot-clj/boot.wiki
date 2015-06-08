@@ -1,4 +1,4 @@
-# Configuring Boot and your project
+# Configuring Boot (and your project)
 
 It is useful to distinguish two sets of orthogonal concerns in Boot: configuring Boot itself vs. configuring your Clojure project (that Boot is going to instrument). 
 
