@@ -29,7 +29,7 @@ Editing `boot.properties` by hand isn't recommended because it needs to have bot
 
 ## Configuring your project
 
-`profile.boot` and `build.boot` configure you Clojure project, they impact the program that runs once clojure is bootstrapped. `profile.boot` is a global configuration file that lives in `BOOT_HOME`, defaults to `~/.boot`.
+`profile.boot` and `build.boot` configure you Clojure project, they impact the program that runs once clojure is bootstrapped. `profile.boot` is a global configuration file that lives in `BOOT_HOME`, which defaults to `~/.boot`.
 
 **Precedence rules**: `profile.boot` and `build.boot` are concatenated. Anything you do in `profile.boot` will be evaluated before the expressions in build.boot, so the expressions in `build.boot` can override, redef, etc anything done in `profile.boot`.
 
