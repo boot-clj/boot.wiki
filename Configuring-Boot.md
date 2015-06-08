@@ -8,8 +8,7 @@ Configuring Boot means controlling the JVM environment **before** your project i
 
 ## Configuring Boot itself
 
-Configuring the java environment that bootstraps Clojure (and your project) is done via environment variables. 
-Boot being a self-documented toolchain, you can query the environment variables that Boot understands by invoking `boot -h` on the command line.
+Configuring the Java environment that bootstraps Clojure is done via environment variables. Boot being a self-documented toolchain, you can query the environment variables that Boot understands by invoking `boot -h` on the command line.
 
 *          `BOOT_AS_ROOT`               Set to 'yes' to allow boot to run as root.
 *          `BOOT_CLOJURE_VERSION`       The version of Clojure boot will provide (1.6.0).
