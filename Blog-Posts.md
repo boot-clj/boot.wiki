@@ -1,5 +1,6 @@
 ## 2015
 
+* [Throwing together a weekend project with boot-clj](http://adambard.com/blog/throwing-together-worldclassifiedlist/) by [Adam Bard]
 * [Migrating a Leiningen Project to Boot](http://blog.michielborkent.nl/blog/2015/06/06/from-leiningen-to-boot/) by [Michiel Borkent]
 * [My first time using boot over leiningen](http://adambard.com/blog/i-finally-get-boot/) by [Adam Bard]
 * [Advanced Boot Scripting](https://lionfacelemonface.wordpress.com/2015/04/11/advanced-boot-scripting/) by [Josh Johnson]
