@@ -2,7 +2,7 @@
 
 It is useful to distinguish two sets of orthogonal concerns in Boot: configuring Boot itself vs. configuring your Clojure project (that Boot is going to instrument). 
 
-TL;DR Boot itself is configured with environment variables, while your Clojure project is configured with build.boot.
+**TL;DR** _Boot itself is configured with environment variables, while your Clojure project is configured with build.boot._
 
 Configuring Boot means controlling the JVM environment **before** your project is loaded. Configuring your Clojure project means declaring dependencies, specifying which tasks to run, etc. Environment variables and boot.properties are used in the first case, profile.boot and build.boot in the latter. 
 
