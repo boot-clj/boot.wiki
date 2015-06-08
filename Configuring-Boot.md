@@ -11,14 +11,14 @@ Configuring Boot means controlling the JVM environment **before** your project i
 Configuring the java environment that bootstraps Clojure (and your project) is done via environment variables. 
 Boot being a self-documented toolchain, you can query the environment variables that Boot understands by invoking `boot -h` on the command line.
 
-Env:     BOOT_AS_ROOT               Set to 'yes' to allow boot to run as root.
-         BOOT_CLOJURE_VERSION       The version of Clojure boot will provide (1.6.0).
-         BOOT_HOME                  Directory where boot stores global state (~/.boot).
-         BOOT_FILE                  Build script name (build.boot).
-         BOOT_JVM_OPTIONS           Specify JVM options (Unix/Linux/OSX only).
-         BOOT_LOCAL_REPO            The local Maven repo path (~/.m2/repository).
-         BOOT_VERSION               Specify the version of boot core to use.
-         BOOT_COLOR                 Turn colorized output on or off
+*          BOOT_AS_ROOT               Set to 'yes' to allow boot to run as root.
+*          BOOT_CLOJURE_VERSION       The version of Clojure boot will provide (1.6.0).
+*          BOOT_HOME                  Directory where boot stores global state (~/.boot).
+*          BOOT_FILE                  Build script name (build.boot).
+*          BOOT_JVM_OPTIONS           Specify JVM options (Unix/Linux/OSX only).
+*          BOOT_LOCAL_REPO            The local Maven repo path (~/.m2/repository).
+*          BOOT_VERSION               Specify the version of boot core to use.
+*          BOOT_COLOR                 Turn colorized output on or off
 
 A special case that belongs in our Boot configuration chapter is when you want to pin your project to a specific Boot version.
 ```shell
