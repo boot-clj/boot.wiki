@@ -37,8 +37,8 @@ Editing `boot.properties` by hand isn't recommended because it needs to have bot
 
 This can be used to modify how boot works at the lowest levels, in every
 pod. For example, we could change the default repositories that boot
-uses to load itself during bootstrapping by creating a boot-shim.clj
-file either in the $BOOT_HOME or the current working directory with the
+uses to load itself during bootstrapping by creating a `boot-shim.clj`
+file either in the `BOOT_HOME` or the current working directory with the
 following contents:
 ```clojure
     (try (require 'boot.aether)
