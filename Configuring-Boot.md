@@ -24,12 +24,34 @@ A special case that belongs in our Boot configuration chapter is when you want t
 ```shell
 $ boot -V > boot.properties
 ``` 
-Editing `boot.properties` by hand isn't recommended because it needs to have both BOOT_CLOJURE_VERSION and BOOT_VERSION and it needs to be a valid properties file, hence the output of boot -V. 
+Editing `boot.properties` by hand isn't recommended because it needs to have both `BOOT_CLOJURE_VERSION` and `BOOT_VERSION` and it needs to be a valid properties file, hence we capture the output of boot -V. 
 
-Precedence rules: Environment variables override boot.properties.
+**Precedence rules**: Environment variables override boot.properties.
 
 ## Configuring your project
 
-`profile.boot` and `build.boot` configure you Clojure project, they impact the program that runs once clojure is bootstrapped. 
+`profile.boot` and `build.boot` configure you Clojure project, they impact the program that runs once clojure is bootstrapped. `profile.boot` is a global configuration file that lives in `BOOT_HOME`, defaults to `~/.boot`.
 
-`profile.boot` and `build.boot` are concatenated. Anything you do in `profile.boot` will be evaluated before the expressions in build.boot, so the expressions in `build.boot` can override, redef, etc anything done in `profile.boot`.
+**Precedence rules**: `profile.boot` and `build.boot` are concatenated. Anything you do in `profile.boot` will be evaluated before the expressions in build.boot, so the expressions in `build.boot` can override, redef, etc anything done in `profile.boot`.
+
+## `boot-shim.clj` (_Here be dragons_)
+
+This can be used to modify how boot works at the lowest levels, in every
+pod. For example, we could change the default repositories that boot
+uses to load itself during bootstrapping by creating a boot-shim.clj
+file either in the $BOOT_HOME or the current working directory with the
+following contents:
+```clojure
+    (try (require 'boot.aether)
+         (eval '(reset! boot.aether/default-repositories
+                        [["public"  {:url "http://repo.local/public/"}]
+                         ["private" {:url "http://repo.local/private/"}]]))
+         (catch Throwable _))
+````
+This file will be evaluated via clojure.core/load-file in each Clojure
+runtime that's created (all pods, including the main one in which the
+build.boot runs). Clojure core will be available but no boot-related
+code will have been loaded or run yet.
+
+So you can use it to patch clojure core if you want or basically override anything in clojure or boot by doing alter-var-root, etc.
+
