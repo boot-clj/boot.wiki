@@ -33,7 +33,7 @@ Editing `boot.properties` by hand isn't recommended because it needs to have bot
 
 **Precedence rules**: `profile.boot` and `build.boot` are concatenated. Anything you do in `profile.boot` will be evaluated before the expressions in build.boot, so the expressions in `build.boot` can override, redef, etc anything done in `profile.boot`.
 
-## `boot-shim.clj` (_Here be dragons_)
+### `boot-shim.clj` (_Here be dragons_)
 
 This can be used to modify how boot works at the lowest levels, in every
 pod. For example, we could change the default repositories that boot
