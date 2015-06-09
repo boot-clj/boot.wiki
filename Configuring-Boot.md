@@ -23,7 +23,13 @@ A special case that belongs in our Boot configuration chapter is when you want t
 ```shell
 $ boot -V > boot.properties
 ``` 
-Editing `boot.properties` by hand isn't recommended because it needs to have both `BOOT_CLOJURE_VERSION` and `BOOT_VERSION` and it needs to be a valid properties file, hence we capture the output of boot -V. 
+On the other hand, if you want to force a Boot version globally (downgrading, for example), you can do it with environment variables, like this:
+```shell
+BOOT_VERSION=xxx BOOT_CLOJURE_VERSION=yyy boot -u
+```
+Or via a global properties files, which can be written in $BOOT_HOME/cache/boot.properties
+
+Editing `boot.properties` by hand isn't recommended because it needs to have both `BOOT_CLOJURE_VERSION` and `BOOT_VERSION` and it needs to be a valid properties file. (Redirecting the output of `boot -V` is recommended)
 
 **Precedence rules**: Environment variables override boot.properties.
 
