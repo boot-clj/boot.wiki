@@ -27,7 +27,7 @@ On the other hand, if you want to force a Boot version globally (downgrading, fo
 ```shell
 BOOT_VERSION=xxx BOOT_CLOJURE_VERSION=yyy boot -u
 ```
-Or via a global properties files, which can be written in $BOOT_HOME/cache/boot.properties
+Or via a global properties files, which can be written in `$BOOT_HOME/cache/boot.properties`
 
 Editing `boot.properties` by hand isn't recommended because it needs to have both `BOOT_CLOJURE_VERSION` and `BOOT_VERSION` and it needs to be a valid properties file. (Redirecting the output of `boot -V` is recommended)
 
