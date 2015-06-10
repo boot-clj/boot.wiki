@@ -1,4 +1,4 @@
-Boot consists of two parts: the `boot.sh` or `boot.exe` executable and the core libraries. The executable is a minimal shell whose purpose is to bootstrap the Maven client which then loads the core libraries from a Maven repository. The executable should be very stable and should not need to be updated.
+Boot consists of two parts: the `boot.sh` or `boot.exe` executable and the core libraries. The executable is a minimal shell whose purpose is to bootstrap the Maven client which then loads the core libraries from a Maven repository. The executable should be very stable and should not need to be updated (and if an advisory were to be made, it would be eerily similar to the Boot installation [instructions](https://github.com/boot-clj/boot#install))
 
 ### Which Version Do I Have?
 
