@@ -29,7 +29,13 @@ BOOT_VERSION=xxx BOOT_CLOJURE_VERSION=yyy boot -u
 ```
 For example, you might want to downgrade `BOOT_VERSION`, or you might want to upgrade `BOOT_CLOJURE_VERSION` to a release candidate. Boot will keep track of those global settings in `~/.boot/cache/boot.properties`.
 
-Editing `boot.properties` by hand isn't recommended because it needs to have both `BOOT_CLOJURE_VERSION` and `BOOT_VERSION` and it needs to be a valid properties file. (Redirecting the output of `boot -V` is recommended)
+Now remember, every `boot -u`invocation will revert to the defaults, which consist in the latest Boot core libraries and the current stable Clojure release. If you want to make a global change that will survive a boot upgrade, use environment variables. For example, in your shell init: 
+ 
+```shell 
+export BOOT_CLOJURE_VERSION=1.7.0-RC1
+```
+
+_Note:_ Editing `boot.properties` by hand isn't recommended because it needs to have both `BOOT_CLOJURE_VERSION` and `BOOT_VERSION` and it needs to be a valid properties file. (Redirecting the output of `boot -V` is recommended)
 
 **Precedence rules**: Environment variables override boot.properties.
 
