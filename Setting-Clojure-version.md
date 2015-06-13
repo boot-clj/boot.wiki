@@ -1,4 +1,4 @@
-There are two ways to set which Clojure Boot is using:
+There are two ways to set which Clojure version Boot is using:
 
 1. Globally using `BOOT_CLOJURE_VERSION` environment variable
 2. Per project using `boot.properties` file
