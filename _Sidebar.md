@@ -10,6 +10,7 @@
 
 - [[Configuring Boot|Configuring-Boot]]
 - [[Updating Boot|Keeping-Boot-Up-to-Date]]
+- [[Setting Clojure version|Setting Clojure version]]
 - [[JVM Options|JVM-Options]]
 - [[S3 Repositories|S3-Repositories]]
 - [[Scripts|Scripts]]
