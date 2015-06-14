@@ -3,6 +3,14 @@ There are two ways to set which Clojure version Boot is using:
 1. Globally using `BOOT_CLOJURE_VERSION` environment variable
 2. Per project using `boot.properties` file
 
+Additionally in your **application** you should also add a dependency to the same
+Clojure version.
+
+```clj
+(set-env!
+  :dependencies '[[org.clojure/clojure "1.7.0-RC"]])
+```
+
 ## Per project
 
 You can create the `boot.properties` file using following command:
