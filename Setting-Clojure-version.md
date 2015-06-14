@@ -3,7 +3,7 @@ There are two ways to set which Clojure version Boot is using:
 1. Globally using `BOOT_CLOJURE_VERSION` environment variable
 2. Per project using `boot.properties` file
 
-This sets the Clojure version for root classloader, which means it is used by anything you do outside of pods (e.g. repl).
+This sets the Clojure version for *build.boot context*, which means it is used by anything you do outside of pods (e.g. repl).
 
 Additionally in your **application** you should also add a dependency to the same
 Clojure version. This is because else it is possible that your dependencies have transitive dependency to Clojure causing that version to be used instead of one defined by `BOOT_CLOJURE_VERSION`.
