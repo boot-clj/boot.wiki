@@ -12,6 +12,7 @@ Please feel free to edit this page and add your tasks!
 | clojure.test runner             | [adzerk/boot-test](https://github.com/adzerk/boot-test)                      |
 | Clojurescript Compiler          | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs)                      |
 | ClojureScript Live-Reload       | [adzerk/boot-reload](https://github.com/adzerk/boot-reload)                  |
+| LiveReload.js task | [deraen/boot-livereload](https://github.com/Deraen/boot-livereload) |
 | Clojurescript REPL              | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl)            |
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | Compatibility layer for environ | [danielsz/boot-environ](https://github.com/danielsz/boot-environ) 
