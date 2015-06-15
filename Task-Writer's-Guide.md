@@ -34,3 +34,30 @@ adzerk.boot-cljs
 
 This makes it easy for the user to require your tasks in their `build.boot`
 file without having to look up the namespace name.
+
+### Patterns
+
+#### Metadata
+
+```clojure
+(deftask example
+  "Example demonstrating the metadata pattern"
+  []
+    (boot/with-pre-wrap fileset
+      (let [metadata (:metadata (meta fileset))
+            updated-metadata (do-something metadata)
+            fs-with-meta (with-meta fileset {:metadata updated-metadata})]
+        fs-with-meta))))
+```
+
+Use cases: 
+
+* Inter-task communication
+
+For example:
+
+1. boot-cljs adds dependency order of compiled js as metadata on the TmpFile objects in the fileset 
+2. boot-reload uses this metadata in order to send change events to the client in the correct reload order
+
+Commentary: Tasks don't know anything about each other, and don't need to. Any task can add metadata on the immutable fileset. If we're writing a coffeescript task, as long as the coffee task adds its own dependency metadata to its own compiled js files in the fileset, the reload task will work correctly.
+ 
