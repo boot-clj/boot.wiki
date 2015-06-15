@@ -13,7 +13,7 @@ Clojure version. Otherwise it is possible that your dependencies have transitive
   :dependencies '[[org.clojure/clojure "1.7.0-RC"]])
 ```
 
-**Libraries** (including **Boot tasks**) shouldn't have direct dependency on specfic Clojure version. Instead they should use `:scope "provided"` qualifier for Clojure dependency. This qualifier makes the dependency non-transitive. Then the dependency works as a documentation about required Clojure version.
+**Libraries** (including **Boot tasks**) shouldn't depend directly on a Clojure version. Instead, they should use `:scope "provided"` qualifier with a Clojure dependency. This qualifier makes the dependency non-transitive. Then the dependency works as a documentation about required Clojure version.
 
 ## Per project
 
