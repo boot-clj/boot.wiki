@@ -62,3 +62,6 @@ For example:
 
 Commentary: Tasks don't know anything about each other, and don't need to. Any task can add metadata on the immutable fileset. If we're writing a coffeescript task, as long as the coffee task adds its own dependency metadata to its own compiled js files in the fileset, the reload task will work correctly.
  
+Additional example: 
+
+See how the perun project, a static blog engine, [saves its sitemap as metadata on the fileset](https://github.com/hashobject/perun/blob/f61364d2aaeeb2cc3fcc076c99107bc352bf7b85/src/io/perun.clj#L99).  
