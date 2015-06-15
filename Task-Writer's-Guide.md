@@ -47,6 +47,7 @@ file without having to look up the namespace name.
       (let [metadata (:metadata (meta fileset))
             updated-metadata (do-something metadata)
             fs-with-meta (with-meta fileset {:metadata updated-metadata})]
+        ...
         fs-with-meta))))
 ```
 
