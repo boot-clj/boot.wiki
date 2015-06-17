@@ -29,7 +29,7 @@ Please feel free to edit this page and add your tasks!
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit) |
 | Less Compiler                   | [Deraen/boot-less](https://github.com/Deraen/boot-less)                      |
 | Medusa (namespace dependency graphs) | [Hendrick/boot-medusa](https://github.com/Hendrick/boot-medusa)|
-| Middleman (JRuby) runner | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middlemanhttps://github.com/jgdavey/boot-middleman) |
+| Middleman (JRuby) runner | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middleman) |
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
 | Runit | [danielsz/boot-runit](https://github.com/danielsz/boot-runit) |
