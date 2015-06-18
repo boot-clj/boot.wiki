@@ -35,7 +35,7 @@ adzerk.boot-cljs
 This makes it easy for the user to require your tasks in their `build.boot`
 file without having to look up the namespace name.
 
-### Patterns
+## Patterns
 
 #### Metadata
 
