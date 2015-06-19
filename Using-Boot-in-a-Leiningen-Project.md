@@ -11,23 +11,22 @@ If you want to override settings make sure you do so after calling the `from-lei
                     (merge (->> l (drop 3) (partition 2) (map vec) (into {}))
                            {:project (second l)
                             :version (nth l 2)}))]
-    (comp
-     (set-env!
-      :source-paths   (or (:source-paths lein-proj) #{"src"})
-      :resource-paths (or (:resource-paths lein-proj) #{})
-      :dependencies   (conj (:dependencies lein-proj)
-                            '[adzerk/bootlaces "0.1.11" :scope "test"]))
+    (set-env!
+     :source-paths   (or (:source-paths lein-proj) #{"src"})
+     :resource-paths (or (:resource-paths lein-proj) #{})
+     :dependencies   (conj (:dependencies lein-proj)
+                           '[adzerk/bootlaces "0.1.11" :scope "test"]))
 
-     (require '[adzerk.bootlaces :refer [bootlaces! build-jar push-release]])
+    (require '[adzerk.bootlaces :refer [bootlaces! build-jar push-release]])
 
-     ((resolve #'bootlaces!) (:version lein-proj))
+    ((resolve 'bootlaces!) (:version lein-proj))
 
-     (task-options!
-      pom  {:project     (symbol (:project lein-proj))
-            :version     (:version lein-proj)
-            :description (:description lein-proj)
-            :url         (:url lein-proj)
-            :scm         {:url "https://github.com/martinklepsch/boot-gzip"}
-            :license     {"EPL" "http://www.eclipse.org/legal/epl-v10.html"}})
-     identity)))
+    (task-options!
+     pom  {:project     (symbol (:project lein-proj))
+           :version     (:version lein-proj)
+           :description (:description lein-proj)
+           :url         (:url lein-proj)
+           :scm         {:url "https://github.com/martinklepsch/boot-gzip"}
+           :license     {"EPL" "http://www.eclipse.org/legal/epl-v10.html"}})
+    identity))
 ```
