@@ -1,3 +1,6 @@
+**Pods are only relevant to you of you want to extend Boot with your own tasks. 
+If you're just starting to use Boot you probably don't need to worry about them :smiley:**
+
 Boot's primary purpose is to bootstrap Clojure applications. This involves
 bringing up the JVM, starting a Clojure runtime, and fetching and loading JAR
 dependencies from Maven repositories.
