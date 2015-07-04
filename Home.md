@@ -33,4 +33,8 @@ the project.
 - [[Emacs Cider REPL|Cider-REPL]] &mdash; Use Emacs Cider middleware with boot's `repl` task
 - [[Light Table InstaREPL|Light-Table-InstaREPL]] &mdash; Use boot with [Light Table](http://lighttable.com/)
 
+## Operating System Specific Guides
+
+- [[Using Boot on Windows]]
+
 [rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
