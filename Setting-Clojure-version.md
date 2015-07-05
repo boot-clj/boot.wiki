@@ -10,7 +10,7 @@ Clojure version**. Otherwise it is possible that your dependencies have transiti
 
 ```clj
 (set-env!
-  :dependencies '[[org.clojure/clojure "1.7.0-RC"]])
+  :dependencies '[[org.clojure/clojure "1.7.0"]])
 ```
 
 **Libraries** (including **Boot tasks**) shouldn't depend directly on a Clojure version. Instead, they should use `:scope "provided"` qualifier with a Clojure dependency. This qualifier makes the dependency non-transitive. Then the dependency works as a documentation about required Clojure version.
@@ -28,7 +28,7 @@ And then editting the file to contain proper Clojure version:
 ```bash
 #https://github.com/boot-clj/boot
 #Sat Jun 13 17:56:35 EEST 2015
-BOOT_CLOJURE_VERSION=1.7.0-RC1
+BOOT_CLOJURE_VERSION=1.7.0
 BOOT_VERSION=2.1.2
 ```
 
