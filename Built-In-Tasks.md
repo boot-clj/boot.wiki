@@ -2,9 +2,7 @@
 
 Add all files in the project git repo to the fileset.
 
-### OPTIONS
-
 <dl>
-  <dt><samp>-h, --help</samp></dt>
-  <dd>asdf</dd>
+  <dt><samp>-h, --help | :help bool</samp></dt>
+  <dd>Print usage info for this task and exit.</dd>
 </dl>
