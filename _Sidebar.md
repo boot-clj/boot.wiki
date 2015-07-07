@@ -8,6 +8,7 @@
 
 ### Documentation
 
+- [[Built-In Tasks]]
 - [[Configuring Boot|Configuring-Boot]]
 - [[Updating Boot|Keeping-Boot-Up-to-Date]]
 - [[Setting Clojure version|Setting Clojure version]]
