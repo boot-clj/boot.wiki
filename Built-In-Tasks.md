@@ -1,6 +1,9 @@
-<h2><samp>add-repo</samp></h2>
+
+<h1><b><samp>add-repo</samp></b></h1>
 
 Add all files in the project git repo to the fileset.
+
+#### OPTIONS
 
 <dl>
   <dt><samp>-h, --help | :help bool</samp></dt>
