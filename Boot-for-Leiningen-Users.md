@@ -52,19 +52,19 @@ can have anonymous pods, you can put a pod in a future, etc. You can
 make functions that take pods as arguments and functions that return
 pods.
 
-> boot itself is a small java program distributed as an uberjar -
+> boot itself is a small java program distributed as an uberjar:
 > `boot.sh`. This uberjar can be executed directly because we exploit
 > a nice property of jar files - you can put random garbage at the
 > front of a jar file and the jvm will still load it without
 > problems. So we inject a shebang and a call to java -jar there.
 
-> The java program `boot.sh` provides a single class - `boot.App`.
-> `boot.App` has static methods that provide a `main()` entry point for
+> The java program `boot.sh` provides a single class - boot.App.
+> boot.App has static methods that provide a `main()` entry point for
 > the jar, and methods to create new pods. Boot runs all clojure code
-> in pods so your `build.boot` script is actually running in a pod but
-> your pod can access `boot.App` and use it to create new pods that it
+> in pods so your build.boot script is actually running in a pod but
+> your pod can access boot.App and use it to create new pods that it
 > can evaluate expressions in. All pods communicate with each other via
-> `boot.App`.
+> boot.App.
 
 
 ## IRC discussion -- (to be cleaned up)
