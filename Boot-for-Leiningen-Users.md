@@ -26,13 +26,46 @@ This is equivalent to Lein's
 $ lein with-profile testing run-tests
 ```
 
-## Lein Pprint
+## lein pprint
 
 The equivalent of `lein pprint` in boot is:
 
 ```
 boot show -e
 ```
+
+## `lein uberjar` and boot pods
+
+At first glance, it seems like `lein trampoline` and boot's pods
+mechanism server a similar purpose. But really they serve very
+distinct purposes. `lein trampoline` is an optimization lein uses to
+cache your project's classpath so that the lein program can do less
+work before starting the project JVM.
+
+Boot's pods mechanism on the other hand are intended to provide the
+classpath isolation that lein achieves by launching the project code
+in a separate JVM from the one lein itself is running in.
+
+The difference is that boot pods are first-class and in-process.
+Since they're in the same process, and because they're first class you
+can have anonymous pods, you can put a pod in a future, etc. You can
+make functions that take pods as arguments and functions that return
+pods.
+
+> boot itself is a small java program distributed as an uberjar -
+> `boot.sh`. This uberjar can be executed directly because we exploit
+> a nice property of jar files - you can put random garbage at the
+> front of a jar file and the jvm will still load it without
+> problems. So we inject a shebang and a call to java -jar there.
+
+> The java program `boot.sh` provides a single class - `boot.App`.
+> `boot.App` has static methods that provide a `main()` entry point for
+> the jar, and methods to create new pods. Boot runs all clojure code
+> in pods so your `build.boot` script is actually running in a pod but
+> your pod can access `boot.App` and use it to create new pods that it
+> can evaluate expressions in. All pods communicate with each other via
+> `boot.App`.
+
 
 ## IRC discussion -- (to be cleaned up)
 
