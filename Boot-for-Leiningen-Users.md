@@ -34,7 +34,7 @@ The equivalent of `lein pprint` in boot is:
 boot show -e
 ```
 
-## `lein uberjar` and boot pods
+## lein trampoline and boot pods
 
 At first glance, it seems like `lein trampoline` and boot's pods
 mechanism server a similar purpose. But really they serve very
