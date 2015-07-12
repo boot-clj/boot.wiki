@@ -34,6 +34,28 @@ The equivalent of `lein pprint` in boot is:
 boot show -e
 ```
 
+## lein run
+
+The most trivial equivalent of lein run is a very simple task.
+
+```clojure
+(deftask run []
+  (with-pre-wrap fileset
+    (my.namespace/-main)
+    fileset))
+```
+
+Obviously, you're not limited here to calling the `-main` function,
+and you can pick an arbitrary namespace. If you want to pass arguments
+to your main function, boot actually provides a nice benefit over lein
+by providing a very nice [DSL for declaring task options][task-dsl].
+Thus you can now move your argument parsing code out of your library
+code and into the `boot.build` file. Of course that doesn't help you
+if you want to distribute a standalone jar that takes command-line
+arguments.
+
+[task-dsl]: https://github.com/boot-clj/boot/wiki/Task-Options-DSL
+
 ## lein trampoline and boot pods
 
 At first glance, it seems like `lein trampoline` and boot's pods
