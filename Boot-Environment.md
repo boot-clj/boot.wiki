@@ -99,7 +99,7 @@ The function must, of course, return a valid env value.
 
   <dt><samp>:exclusions</samp></dt>
   <dd>
-  A vector of Maven ids to ignore globally when resolving transitive dependencies. These dependencies will never be pulled in as transitive dependencies of any other dependency. This is equivalent to adding an <samp>:excelusions</samp> key to every dependency in the <samp>:dependencies</samp> vector.
+  A vector of Maven ids to ignore globally when resolving transitive dependencies. Equivalent to adding an <samp>:excelusions</samp> key to every dependency in the <samp>:dependencies</samp> vector.
   </dd>
 
   <dt><samp>:repositories</samp></dt>
