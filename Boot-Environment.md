@@ -148,4 +148,9 @@ The function must, of course, return a valid env value.
   <dd>
   A Maven transfer listener configuration (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L654-L663">see pomegranate</a>).
   </dd>
+
+  <dt><samp>:watcher-debounce</samp></dt>
+  <dd>
+  Set the debouncing interval (milliseconds) for syncing files from project directories into the boot-managed temporary directories in the fileset. The default is 10. Increasing this may help when there are many files and other processes are editing them in parallel.
+  </dd>
 </dl>
