@@ -97,6 +97,11 @@ The function must, of course, return a valid env value.
   A vector of Maven coordinates (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L628-L637">see pomegranate</a>).
   </dd>
 
+  <dt><samp>:exclusions</samp></dt>
+  <dd>
+  A vector of Maven ids to ignore globally when resolving transitive dependencies. These dependencies will never be pulled in as transitive dependencies of any other dependency. This is equivalent to adding an <samp>:excelusions</samp> key to every dependency in the <samp>:dependencies</samp> vector.
+  </dd>
+
   <dt><samp>:repositories</samp></dt>
   <dd>
   A vector of Maven repositories (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L639-L650">see pomegranate</a>).
