@@ -65,19 +65,3 @@ Commentary: Tasks don't know anything about each other, and don't need to. Any t
 * Data about data (metadata, duh!) 
 
 See how the perun project, a static blog engine, [saves its sitemap as metadata on the fileset](https://github.com/hashobject/perun/blob/f61364d2aaeeb2cc3fcc076c99107bc352bf7b85/src/io/perun.clj#L99).  
-
-#### Requiring things at runtime
-
-You may want your task to require namespaces, e.g. so that they don't need to be required globally and affect startup time unnecessarily. However a simple `(require '[my-ns.tasks :refer [some-task]])` within the task definition will not work, because when Clojure evaluates the file, all symbols in the code will be resolved and if you are doing the require in runtime, this is not possible.
-
-A possible fix would be to resolve the symbols manually:
-
-```clj
-(deftask supertask []
-  (require 'my-ns.tasks)
-  (let [some-task (resolve 'my-ns.tasks/some-task)]
-    (comp
-     (some-task)
-     ;; ... other tasks in your supertask pipeline ...
-     )))
-```
