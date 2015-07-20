@@ -16,7 +16,7 @@
 - [[S3 Repositories|S3-Repositories]]
 - [[Scripts|Scripts]]
 - [[Task Writer's Guide]]
-- [[Requiring Namespaces Inside Tasks|Run-time-requires-(within-task-definitions)]]
+- [[Requiring Namespaces In Tasks|Run-time-requires-(within-task-definitions)]]
 - [[Boot for Leiningen Users]]
 - [[Boot in Leiningen Projects|Using Boot in a Leiningen Project]]
 - [[Repl reloading]]
