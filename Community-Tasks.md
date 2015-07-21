@@ -14,7 +14,7 @@ Please feel free to edit this page and add your tasks!
 | ClojureScript Live-Reload       | [adzerk/boot-reload](https://github.com/adzerk/boot-reload)                  |
 | Clojurescript REPL              | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl)            |
 | clojure.test runner             | [adzerk/boot-test](https://github.com/adzerk/boot-test)                      |
-| clojure.tools.namespace setup utility | [deraen/boot-ctn](https://github.com/Deraen/boot-ctn)                  |
+| clojure.tools.namespace setup utility | [Deraen/boot-ctn](https://github.com/Deraen/boot-ctn)                  |
 | Compatibility layer for environ | [danielsz/boot-environ](https://github.com/danielsz/boot-environ)            |
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
