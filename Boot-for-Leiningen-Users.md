@@ -54,6 +54,20 @@ or
 (deftask deps [] (repl :server true))
 ```
 
+## `lein deps :tree`
+
+In boot the `show` task can print the dependency graph:
+
+```
+boot show --deps
+```
+
+You can also see dependency conflicts:
+
+```
+boot show --pedantic
+```
+
 ## `lein pprint`
 
 The equivalent of `lein pprint` in boot is:
