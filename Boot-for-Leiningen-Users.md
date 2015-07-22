@@ -1,6 +1,32 @@
 All of the different abstractions used to control how Leiningen works ([plugins], [profiles], [middleware], [injections], etc.) can all be implemented as boot tasks. This document shows some of the common patterns Leiningen users will be accustomed to and their boot equivalents.
 
-## lein deps
+## Profiles, Middleware
+
+The equivalent of Leiningen [profiles] and [middleware] in boot are tasks that modify the environment and return `clojure.core/identity`, the no-op  task middleware.
+
+For example, a task to add the `test` directory to the `:source-paths` when running tests, similar to the `test` profile in Leiningen: 
+
+```clojure
+(deftask testing
+  "Profile setup for running tests."
+  []
+  (set-env! :source-paths #(conj % "test"))
+  identity)
+```
+
+Profiles are "activated" simply by adding them to the pipeline, for example:
+
+```
+$ boot testing run-tests
+```
+
+This is equivalent to Lein's
+
+```
+$ lein with-profile testing run-tests
+```
+
+## `lein deps`
 
 In boot dependencies are added to the class path via the `set-env!` or `merge-env!` functions in the `boot.core` namespace. These functions are normally called in the `build.boot` script.
 
@@ -28,33 +54,7 @@ or
 (deftask deps [] (repl :server true))
 ```
 
-## Profiles, Middleware
-
-The equivalent of Leiningen [profiles] and [middleware] in boot are tasks that modify the environment and return `clojure.core/identity`, the no-op  task middleware.
-
-For example, a task to add the `test` directory to the `:source-paths` when running tests, similar to the `test` profile in Leiningen: 
-
-```clojure
-(deftask testing
-  "Profile setup for running tests."
-  []
-  (set-env! :source-paths #(conj % "test"))
-  identity)
-```
-
-Profiles are "activated" simply by adding them to the pipeline, for example:
-
-```
-$ boot testing run-tests
-```
-
-This is equivalent to Lein's
-
-```
-$ lein with-profile testing run-tests
-```
-
-## lein pprint
+## `lein pprint`
 
 The equivalent of `lein pprint` in boot is:
 
@@ -62,7 +62,7 @@ The equivalent of `lein pprint` in boot is:
 boot show -e
 ```
 
-## lein run
+## `lein run`
 
 The most trivial equivalent of lein run is a very simple task.
 
