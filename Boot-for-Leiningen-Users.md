@@ -59,13 +59,13 @@ or
 In boot the `show` task can print the dependency graph:
 
 ```
-boot show --deps
+boot show -d
 ```
 
 You can also see dependency conflicts:
 
 ```
-boot show --pedantic
+boot show -p
 ```
 
 ## `lein pprint`
