@@ -1,5 +1,33 @@
 All of the different abstractions used to control how Leiningen works ([plugins], [profiles], [middleware], [injections], etc.) can all be implemented as boot tasks. This document shows some of the common patterns Leiningen users will be accustomed to and their boot equivalents.
 
+## lein deps
+
+In boot dependencies are added to the class path via the `set-env!` or `merge-env!` functions in the `boot.core` namespace. These functions are normally called in the `build.boot` script.
+
+### Fetching Dependencies
+
+There is no task specifically for fetching dependencies. Running `boot` with no options will accomplish this as the `build.boot` file is evaluated. If you *want* to have a `deps` task that will fetch dependencies you can define one:
+
+```clojure
+(deftask deps [])
+```
+
+#### REPL Dependencies
+
+The `repl` task is different from most other tasks because the nREPL server can't be run in a pod (because you want to have a REPL in the project context, not a fresh pod context). So the `repl` task calls `set-env!` itself to add its nREPL dependencies at runtime when it is actually used, and the project has no nREPL dependencies when the `repl` task isn't used.
+
+This means that the method described above will not fetch dependencies needed to start the REPL. This could be an issue when building Docker images, for example. The solution is to do something like this:
+
+```
+boot repl -s
+```
+
+or
+
+```clojure
+(deftask deps [] (repl :server true))
+```
+
 ## Profiles, Middleware
 
 The equivalent of Leiningen [profiles] and [middleware] in boot are tasks that modify the environment and return `clojure.core/identity`, the no-op  task middleware.
