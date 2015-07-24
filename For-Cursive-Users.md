@@ -5,7 +5,8 @@ Cursive requires a `project.clj` file to infer some important information. Addin
 ```clojure
 (defn- generate-lein-project-file!
   [& {:keys [keep-project] :or {:keep-project true}}]
-  (let [pfile (io/file "project.clj")
+  (require 'clojure.java.io)
+  (let [pfile ((resolve 'clojure.java.io/file) "project.clj")
         pname (or (get-env :project) 'boot-project)
         pvers (or (get-env :version) "0.1.0-SNAPSHOT")
         prop #(when-let [x (get-env %2)] [%1 x])
