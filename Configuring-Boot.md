@@ -39,6 +39,18 @@ _Note:_ Editing `boot.properties` by hand isn't recommended because it needs to 
 
 **Precedence rules**: Environment variables override boot.properties.
 
+### On CI servers
+
+Many existing CI services ([CircleCI](circleci.com) for example), have limits on the amount of memory available to projects. In some cases, Boot may exceed these limits and/or be automatically terminated, especially when fetching dependencies.
+
+To avoid this issue, first check with your provider as to memory limits, and then provide `BOOT_JVM_OPTIONS` to suit. For example, CircleCI has a limit of 4 gigabytes—to configure Boot to not exceed that limit, set a conservative limit like so:
+
+```clojure
+BOOT_JVM_OPTIONS="-Xmx2g"
+```
+
+
+
 ## Configuring your project
 
 `profile.boot` and `build.boot` configure you Clojure project, they impact the program that runs once clojure is bootstrapped. `profile.boot` is a global configuration file that lives in `BOOT_HOME`, which defaults to `~/.boot`.
