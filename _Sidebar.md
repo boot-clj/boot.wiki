@@ -20,6 +20,7 @@
 - [[Boot for Leiningen Users]]
 - [[Boot in Leiningen Projects|Using Boot in a Leiningen Project]]
 - [[Repl reloading]]
+- [[Deploying with Boot]]
 
 ### Community
 
