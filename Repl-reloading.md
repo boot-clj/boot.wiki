@@ -13,3 +13,5 @@ No files reloaded? Looks like they are not found by c.t.n.repl, or being more sp
     boot.user=> (apply repl/set-refresh-dirs dirs)
 
 Then you can reload namespaces, no problems.
+
+Additionally, you can take a look at [system](https://github.com/danielsz/system), a library optimized for REPL reloading, built with Boot in mind. 
