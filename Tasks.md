@@ -64,7 +64,7 @@ From top to bottom:
    containing build files that comprise the project. These are divided into
    two categories:
 
-   * **The target directory** is write-only. Boot creates final artifacts
+   * **The [[target directory]]** is write-only. Boot creates final artifacts
      here, but it never reads from any of the files in this directory.
 
    * **The resource, source, and asset directories** are read-only. Boot will
@@ -95,7 +95,7 @@ From top to bottom:
    can then be committed to disk and passed to the next handler in the pipeline.
 
 5. **Final artifacts emitted** – The boot handler copies artifacts from the
-   fileset into the target directory, removing any stale artifacts that may be
+   fileset into the [[target directory]], removing any stale artifacts that may be
    present there from a previous build. The fileset is then returned back up
    the stack.
 
