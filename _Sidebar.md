@@ -4,6 +4,7 @@
 - [[Tasks]]
 - [[Tasks Options|Task-Options-DSL]]
 - [[Filesets]]
+- [[Target Directory]]
 - [[Pods]]
 
 ### Documentation
