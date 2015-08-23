@@ -2,7 +2,7 @@ The **target directory** is the directory into which all output files will be co
 
 The target directory is defined in the [[Boot environment]] with the `:target-path` env key. By default, its path is `target`, relative to the current working directory.
 
-When a pipeline's tasks are run, the tasks pass [[filesets]] referring to [[temp directories|filesets#temp directories]]. Each consecutive task may add temp [[resource, source, asset, and cache files|filesets#fileset components]] to a temp directory, after which it will [[sync it with the filesystem using `commit!`|filesets#sync fileset to disk]]. These different types of files act in either [[input or output roles|filesets#fileset components]] (or both). After the final task in the pipeline completes its pre-processing, the fileset cannot be modified anymore.
+When a pipeline's tasks are run, the tasks pass [[filesets]] referring to [[temp directories|filesets#temp directories]]. Each consecutive task may add temp [[resource, source, asset, and cache files|filesets#fileset components]] to a temp directory, after which it will [[sync it with the filesystem using <code>commit!</code>|filesets#sync fileset to disk]]. These different types of files act in either [[input or output roles|filesets#fileset components]] (or both). After the final task in the pipeline completes its pre-processing, the fileset cannot be modified anymore.
 
 Before [[post-processing|tasks#Boot task model]] occurs (in which the tasks perform side effects in reverse order), Boot will synchronize the real target directory with *only* those temp files that have the output role (i.e., resource- and asset-type files) that are in the last fileset that any task `commit!`ed.
 
