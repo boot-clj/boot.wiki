@@ -90,7 +90,7 @@ The function must, of course, return a valid env value.
   </dd>
 
   <dt><samp>:target-path</samp></dt>
-  <dd>A path string. This directory is where final artifacts will be written.</dd>
+  <dd>A path string. This directory is where final artifacts will be written. Default value is <code>"target"</code>. For more information, see [[Target Directory]].</dd>
 
   <dt><samp>:dependencies</samp></dt>
   <dd>
