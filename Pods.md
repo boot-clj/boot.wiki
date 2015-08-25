@@ -1,4 +1,4 @@
-**Pods are only relevant to you of you want to extend Boot with your own tasks. 
+**Pods are only relevant to you if you want to extend Boot with your own tasks. 
 If you're just getting started with Boot you probably don't need to worry about them.**
 
 Boot's primary purpose is to bootstrap Clojure applications. This involves
