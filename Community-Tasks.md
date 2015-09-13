@@ -36,6 +36,7 @@ Please feel free to edit this page and add your tasks!
 | Medusa (namespace dependency graphs) | [Hendrick/boot-medusa](https://github.com/Hendrick/boot-medusa)         |
 | Middleman (JRuby) runner        | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middleman)          |
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
+| Multi line strings              | [tailrecursion/boot-multiline-str](https://github.com/tailrecursion/boot-multiline-str)                   |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
 | Ragtime migrations              | [mbuczko/boot-ragtime](https://github.com/mbuczko/boot-ragtime)              |
 | Restart Shell Commands         | [mathias/boot-restart](https://github.com/mathias/boot-restart)              |
