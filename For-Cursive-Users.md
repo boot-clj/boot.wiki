@@ -13,7 +13,8 @@ Cursive requires a `project.clj` file to infer some important information. Addin
                  (prop :license :license)
                  (prop :description :description)
                  [:dependencies (get-env :dependencies)
-                  :source-paths (vec (get-env :source-paths))]))
+                  :source-paths (vec (concat (get-env :source-paths)
+                                             (get-env :resource-paths)))]))
         proj (pp-str head)]
       (if-not keep-project (.deleteOnExit pfile))
       (spit pfile proj)))
