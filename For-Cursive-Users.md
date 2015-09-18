@@ -4,6 +4,7 @@ Cursive requires a `project.clj` file to infer some important information. Addin
 (defn- generate-lein-project-file! [& {:keys [keep-project] :or {:keep-project true}}]
   (require 'clojure.java.io)
   (let [pfile ((resolve 'clojure.java.io/file) "project.clj")
+        ; Only works when pom options are set using task-options!
         {:keys [project version]} (:task-options (meta #'boot.task.built-in/pom))
         prop #(when-let [x (get-env %2)] [%1 x])
         head (list* 'defproject (or project 'boot-project) (or version "0.0.0-SNAPSHOT")
@@ -13,7 +14,7 @@ Cursive requires a `project.clj` file to infer some important information. Addin
                  (prop :description :description)
                  [:dependencies (get-env :dependencies)
                   :source-paths (vec (get-env :source-paths))]))
-        proj (pp-str (concat head (mapcat identity (get-env :lein))))]
+        proj (pp-str head)]
       (if-not keep-project (.deleteOnExit pfile))
       (spit pfile proj)))
 
