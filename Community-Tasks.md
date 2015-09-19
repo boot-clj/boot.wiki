@@ -38,6 +38,7 @@ Please feel free to edit this page and add your tasks!
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
 | Multi line strings              | [tailrecursion/boot-multiline-str](https://github.com/tailrecursion/boot-multiline-str)                   |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
+| Rails Integration               | [jteneycke/rails-boot-reagent](https://github.com/jteneycke/rails-boot-reagent)         |
 | Ragtime migrations              | [mbuczko/boot-ragtime](https://github.com/mbuczko/boot-ragtime)              |
 | Restart Shell Commands         | [mathias/boot-restart](https://github.com/mathias/boot-restart)              |
 | Runit                           | [danielsz/boot-runit](https://github.com/danielsz/boot-runit)                |
