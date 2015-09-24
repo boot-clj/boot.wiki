@@ -17,4 +17,6 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
 
 3. Run REPL as usual with `boot repl`.
 
+Adding `clj-refactor` works the same way, just add `[refactor-nrepl "VERSION-HERE"]` and `refactor-nrepl.middleware/wrap-refactor` respectively.
+
 You can find more documentation in commit [1a765793](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549)
