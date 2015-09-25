@@ -44,6 +44,7 @@ Please feel free to edit this page and add your tasks!
 | Runit                           | [danielsz/boot-runit](https://github.com/danielsz/boot-runit)                |
 | S3 Uploading                    | [hashobject/boot-s3](https://github.com/hashobject/boot-s3)                  |
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
+| Sass compiler (libsass)         | [deraen/boot-sass](https://github.com/Deraen/boot-sass)                      |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
 | Static site generator           | [hashobject/perun](https://github.com/hashobject/perun)                      |
