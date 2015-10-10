@@ -29,6 +29,7 @@ Please feel free to edit this page and add your tasks!
 | Gzipping                        | [martinklepsch/boot-gzip](https://github.com/martinklepsch/boot-gzip)        |
 | Hoplon Compiler                 | [tailrecursion/boot-hoplon](https://github.com/tailrecursion/boot-hoplon)    |
 | HTTP Server                     | [pandeiro/boot-http](https://github.com/pandeiro/boot-http)                  |
+| Hyphenate HTML                  | [deraen/boot-hyphenate](https://github.com/Deraen/boot-hyphenate)            |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
 | Less Compiler                   | [Deraen/boot-less](https://github.com/Deraen/boot-less)                      |
