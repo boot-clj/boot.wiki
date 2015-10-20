@@ -47,6 +47,13 @@ Boot will start multiple Clojure runtimes in [[Pods]]. Each one will create a lo
 
 > The `-XX:MaxPermSize` option was removed in Java 1.8, along with PermGen itself. 
 
+## Don't swallow stacktraces
+
+> The compiler in the server VM now provides correct stack backtraces for all "cold" built-in exceptions. For performance purposes, when such an exception is thrown a few times, the method may be recompiled. After recompilation, the compiler may choose a faster tactic using preallocated exceptions that do not provide a stack trace. To disable completely the use of preallocated exceptions, use this new flag:  -XX:-OmitStackTraceInFastThrow. [StackOverflow](http://stackoverflow.com/questions/4659151/recurring-exception-without-a-stack-trace-how-to-reset)
+
+```
+-XX:-OmitStackTraceInFastThrow
+```
 ## Micha's Setup
 
 This is how I have my system configured.
