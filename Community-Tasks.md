@@ -7,6 +7,8 @@ Please feel free to edit this page and add your tasks!
 | Anybar notifications            | [tonsky/boot-anybar](https://github.com/tonsky/boot-anybar)                  |
 | Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)              |
 | Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  |
+| Boot shell                    | [danielsz/boot-shell](https://github.com/danielsz/boot-shell)  |
+
 | CLJSJS helpers                  | [cljsjs/boot-cljsjs](https://github.com/cljsjs/boot-cljsjs)                  |
 | Cljx Compiler                   | [Deraen/boot-cljx](https://github.com/Deraen/boot-cljx)                      |
 | Clojars Helper                  | [adzerk/bootlaces](https://github.com/adzerk/bootlaces)                      |
