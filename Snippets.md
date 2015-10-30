@@ -4,7 +4,7 @@
 
 Often it is desirable to print the version of the source used to build the jar. This may be a version string or a git hash. One way to achieve this is to add the version number to a file in the classpath:
 
-```
+``` clojure
 ;; in build.boot
 
 (def version "1.0")
@@ -27,7 +27,7 @@ Often it is desirable to print the version of the source used to build the jar. 
         (jar :main 'my-project.core)))
 ```
 
-```
+``` clojure 
 ;; in your app code
 
 (defn get-version []
