@@ -5,7 +5,7 @@ Put this into a file called `lunarlander`:
 ```clj
 #!/usr/bin/env boot
 
-(set-env! :dependencies ''[[alandipert/hyperturbo "0.0.1-SNAPSHOT"]])
+(set-env! :dependencies ''[[alandipert/hyperturbo "1.0.0"]])
 (require '[alandipert.hyperturbo.lunar-lander :refer [run]])
 
 (defn -main [& args]
