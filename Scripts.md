@@ -1,6 +1,6 @@
 It's possible to create self-contained, executable Clojure scripts that can bring in Maven dependencies, using a [shebang](http://en.wikipedia.org/wiki/Shebang_%28Unix%29).  Here is an example that runs a game like [Lunar Lander](http://en.wikipedia.org/wiki/Lunar_Lander_%281979_video_game%29):
 
-Put this into a file called `lunarlander`:
+Put this into a file called `lunarlander.boot`:
 
 ```clj
 #!/usr/bin/env boot
