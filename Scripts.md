@@ -5,6 +5,8 @@ Put this into a file called `lunarlander.boot`:
 ```clj
 #!/usr/bin/env boot
 
+#tailrecursion.boot.core/version "2.5.0"
+
 (set-env! :dependencies ''[[alandipert/hyperturbo "1.0.0"]])
 (require '[alandipert.hyperturbo.lunar-lander :refer [run]])
 
