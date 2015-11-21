@@ -16,11 +16,11 @@ Put this into a file called `lunarlander.boot`:
 
 Make the file executable:
 
-    chmod +x lunarlander
+    chmod +x lunarlander.boot
 
 Run the script:
 
-    ./lunarlander
+    ./lunarlander.boot
 
 ## Command-line args
 
