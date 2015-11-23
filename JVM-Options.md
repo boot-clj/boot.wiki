@@ -37,7 +37,7 @@ If you're running out of [heap space](http://javarevisited.blogspot.com/2011/05/
 -Xmx2g
 ```
 
-## PermGen Errors
+## PermGen Errors (Java 7)
 
 Boot will start multiple Clojure runtimes in [[Pods]]. Each one will create a lot of classes, each of   which will occupy space in the [PermGen (Permanent Generation)](http://stackoverflow.com/questions/2070791/young-tenured-and-perm-generation) of the JVM garbage collector. This means that this space will never be reclaimed when the pod falls out of scope. If you're getting PermGen allocation errors you can try adding these options:
 
@@ -46,6 +46,13 @@ Boot will start multiple Clojure runtimes in [[Pods]]. Each one will create a lo
 ```
 
 > The `-XX:MaxPermSize` option was removed in Java 1.8, along with PermGen itself. 
+
+## Metaspace grows large (Java 8)
+
+What was PermGen in Java 7 (see above) is Metaspace in Java 8. Other than PermGen Java 8's Metaspace is not limited by default and will grow until it it's the systems actual memory limit. To prevent Metaspace from taking up significant memory you can limit the size of the Metaspace using `-XX:MaxMetaspaceSize`:
+```
+-XX:MaxMetaspaceSize=100m
+```
 
 ## Don't swallow stacktraces
 
