@@ -1,6 +1,6 @@
 When using [Light Table](http://lighttable.com/) you must configure boot to use Light Table nrepl middleware.  You can find the latest version of the Light Table nrepl utilities [on Clojars](https://clojars.org/lein-light-nrepl).
 
-> You can add the things below to your `~/.profile.boot` or per project in `build.boot`. As developers might use different tools `~/.profile.boot` is usually more sensible.
+> You can add the things below to your `$BOOT_HOME/profile.boot` (By default, `$BOOT_HOME` is `~/.boot`) or per project in `build.boot`. As developers might use different tools `$BOOT_HOME/profile.boot` is usually more sensible.
 
 **0. Make sure your version of boot is recent by running `boot -u`.**
 
