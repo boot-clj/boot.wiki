@@ -7,7 +7,7 @@ When using [Light Table](http://lighttable.com/) you must configure boot to use 
 **1. Set REPL dependencies that are loaded lazily as the `repl` task is run:**
 
     (swap! boot.repl/*default-dependencies*
-           concat '[[lein-light-nrepl "0.1.0"]])
+           concat '[[lein-light-nrepl "0.2.0"]])
 
 **NOTE:** Make sure to have an `'` (apostrophe) before that top-level vector.
 (If it's not shown here that means Github's syntax highlighting is still broken.)
@@ -21,6 +21,8 @@ When using [Light Table](http://lighttable.com/) you must configure boot to use 
                     [org.clojure/clojurescript "0.0-2511"]])
 
 Seems to fix it
+
+**NOTE 4:** With the new lein-light-nrepl version (as of this writing, 0.2.0), the problems outlined in notes 2 and 3 do not seem to be an issue anymore. 
 
 **2. Set REPL middleware that's also loaded lazily:**
 
