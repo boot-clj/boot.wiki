@@ -7,12 +7,13 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
     ```clojure
     (require 'boot.repl)
     (swap! boot.repl/*default-dependencies*
-           concat ''[[cider/cider-nrepl "0.9.1"]])
+           concat '[[cider/cider-nrepl "0.10.0"]
+                    [refactor-nrepl "2.0.0-SNAPSHOT"]])
     
     (swap! boot.repl/*default-middleware*
            conj 'cider.nrepl/cider-middleware)
     ```
-   **NOTE:** Make sure to have an `'` (apostrophe) before `[[cider/cider-nrepl "0.9.1"]]`.
+   **NOTE:** Make sure to have an `'` (apostrophe) before `[[cider/cider-nrepl "0.10.0"]]`.
    (If it's not shown here that means Github's syntax highlighting is still broken.)
 
 3. Run REPL as usual with `boot repl`.
