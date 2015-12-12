@@ -27,17 +27,16 @@ Following the above instructions will make your Boot work with CIDER, but will b
 1. Put this code into `~/.boot/profile.boot`:
 
    ```clojure
-   (require 'boot.repl)
-
-   (deftask cider ""
-      []
-      (reset! boot.repl/*default-dependencies*
-              '[[org.clojure/tools.nrepl "0.2.12"]
-                [cider/cider-nrepl "0.10.0"]
-                [refactor-nrepl "2.0.0-SNAPSHOT"]])
-      (reset! boot.repl/*default-middleware*
-              ['cider.nrepl/cider-middleware
-               'refactor-nrepl.middleware/wrap-refactor]))
+   (deftask cider "CIDER profile"
+     []
+     (require 'boot.repl)
+     (swap! @(resolve 'boot.repl/*default-dependencies*)
+            concat '[[org.clojure/tools.nrepl "0.2.12"]
+                     [cider/cider-nrepl "0.10.0-SNAPSHOT"]
+                     [refactor-nrepl "2.0.0-SNAPSHOT"]])
+     (swap! @(resolve 'boot.repl/*default-middleware*)
+            concat '[cider.nrepl/cider-middleware
+                     refactor-nrepl.middleware/wrap-refactor]))
    ```
 
 2. In Emacs do `M-x customize-variable cider-boot-parameters` and set it to `cider repl -s wait`.
