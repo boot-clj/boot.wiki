@@ -20,6 +20,40 @@ When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to
 
 Adding `clj-refactor` works the same way, just add `[refactor-nrepl "VERSION-HERE"]` and `refactor-nrepl.middleware/wrap-refactor` respectively.
 
+### A better way
+
+Following the above instructions will make your Boot work with CIDER, but will be slightly inconvenient if you still launch `boot repl` from the terminal sometimes. REPL load time is greatly influenced by cider-nrepl and refactor-nrepl dependencies. To separate regular REPL from CIDER REPL you can do this:
+
+1. Put this code into `~/.boot/profile.boot`:
+
+   ```clojure
+(require 'boot.repl)
+
+(deftask cider ""
+  []
+  (reset! boot.repl/*default-dependencies*
+         '[[org.clojure/tools.nrepl "0.2.12"]
+           [cider/cider-nrepl "0.10.0"]
+           [refactor-nrepl "2.0.0-SNAPSHOT"]])
+  (reset! boot.repl/*default-middleware*
+          ['cider.nrepl/cider-middleware
+           'refactor-nrepl.middleware/wrap-refactor]))
+   ```
+
+2. In Emacs do `M-x customize-variable cider-boot-parameters` and set it to `cider repl -s wait`.
+
+3. That's all! Your regular REPL should no longer be so slow to load:
+
+   ```
+$ time boot cider repl -s
+...
+boot cider repl -s  32.92s user 1.20s system 210% cpu 16.182 total
+
+$ time boot repl -s
+...
+boot repl -s  12.71s user 0.37s system 242% cpu 5.385 total
+   ```
+
 You can find more documentation in commit [1a765793](https://github.com/boot-clj/boot/commit/1a76579304e816d3407a00c114b0bd4a8b82a549):
 
 ```
