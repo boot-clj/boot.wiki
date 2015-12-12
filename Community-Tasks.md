@@ -49,7 +49,8 @@ Please feel free to edit this page and add your tasks!
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
 | Sass compiler (libsass)         | [deraen/boot-sass](https://github.com/Deraen/boot-sass)                      |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
-| Standalone executable builder   | [adzerk-oss/boot-jar2bin](https://github.com/adzerk-oss/boot-jar2bin)
+| Semantic Versioning             | [degree9/boot-semver](https://github.com/degree9/boot-semver)                |
+| Standalone executable builder   | [adzerk-oss/boot-jar2bin](https://github.com/adzerk-oss/boot-jar2bin)        |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
 | Static site generator           | [hashobject/perun](https://github.com/hashobject/perun)                      |
 | Templating with [StringTemplate](http://www.stringtemplate.org/) | [adzerk-oss/boot-template](https://github.com/adzerk-oss/boot-template)                      |
