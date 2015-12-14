@@ -1,4 +1,4 @@
-When using [Cider](https://github.com/clojure-emacs/cider) you want your REPL to use Cider's middlewares so stack traces in Emacs are nicely formatted, etc. (You'll need to use the latest Cider, rather than 0.8.2 stable.) Here's how to do it:
+When using [CIDER](https://github.com/clojure-emacs/cider) you want your REPL to use CIDER's middlewares, you'll have access to CIDER's advanced functionality like interactive debugging, doc/code lookup, etc. Here's how to do this:
 
 1. Make sure your version of boot is recent by running `boot -u`.**
 
