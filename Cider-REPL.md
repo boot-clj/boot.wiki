@@ -36,7 +36,8 @@ Following the above instructions will make your Boot work with CIDER, but will b
                       [refactor-nrepl "2.0.0-SNAPSHOT"]])
       (swap! @(resolve 'boot.repl/*default-middleware*)
              concat '[cider.nrepl/cider-middleware
-                      refactor-nrepl.middleware/wrap-refactor]))
+                      refactor-nrepl.middleware/wrap-refactor])
+      identity)
    ```
 
 2. In Emacs do `M-x customize-variable cider-boot-parameters` and set it to `cider repl -s wait`.
