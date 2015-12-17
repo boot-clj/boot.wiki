@@ -53,7 +53,7 @@ BOOT_JVM_OPTIONS="-Xmx2g"
 
 ## Configuring your project
 
-`profile.boot` and `build.boot` configure your Clojure project, they impact the program that runs once clojure is bootstrapped. `profile.boot` is a global configuration file that lives in `BOOT_HOME`, which defaults to `~/.boot`. As of 2.5.0, a `profile.boot` is allowed in the root of your project. This can be useful when you  have project-specific configuration that you don't want to keep in version control. Credentials, configuration that is not shared with the team, etc. 
+`profile.boot` and `build.boot` configure your Clojure project, they impact the program that runs once clojure is bootstrapped. `profile.boot` is a global configuration file that lives in `BOOT_HOME`, which defaults to `~/.boot`. As of version `2.5.0`, a `profile.boot` is allowed in the root of your project. This can be useful when you  have project-specific configuration that you don't want to keep in version control. Credentials, configuration that is not shared with the team, etc. 
 
 **Precedence rules**: `profile.boot` and `build.boot` are concatenated. Anything you do in `profile.boot` will be evaluated before the expressions in build.boot, so the expressions in `build.boot` can override, redef, etc anything done in `profile.boot`.
 
