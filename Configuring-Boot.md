@@ -48,8 +48,6 @@ to lowest:
 For example, if you set `BOOT_COLOR` in the JVM system properties it
 will override settings in environment variables and properties files.
 
-### Fixing Boot Version For A Project
-
 A special case that belongs in our Boot configuration chapter is when you
 want to pin your project to a specific Boot version. This is covered in
 depth [here](https://github.com/boot-clj/boot/wiki/Keeping-Boot-Up-to-Date),
