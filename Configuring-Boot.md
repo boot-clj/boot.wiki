@@ -124,7 +124,8 @@ were evaluated earlier.
 
 The project-local `profile.boot` script can be useful when you have
 project-specific configuration that you don't want to keep in version
-control. Credentials, configuration that is not shared with the team, etc.
+control. [[Credentials|Repository Credentials and Deploying]], configuration
+that is not shared with the team, etc.
 
 ### `boot-shim.clj` (_Here be dragons_)
 
