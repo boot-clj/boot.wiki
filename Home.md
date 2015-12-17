@@ -22,7 +22,7 @@ the project.
 - [[Task Writer's Guide]] &mdash; Conventions and idioms for task writers
 - [[Boot for Leiningen Users]] &mdash; How to do lein profiles, etc. in boot
 - [[Repl reloading]] &mdash; How to easily reload modified sources with repl
-- [[Repository Credentials and Deploying]] Deploying artifacts with Boot and how to set up GPG.
+- [[Repository Credentials and Deploying]] &mdash; Deploying artifacts with Boot and how to set up GPG.
 
 ### Community
 
