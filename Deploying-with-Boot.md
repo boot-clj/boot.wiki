@@ -30,7 +30,7 @@ If, instead of environment variables, you prefer to have your credentials in a g
 
 A good place to put this is in your `boot.profile`. Please note that now you can just write `(push :repo "clojars")`.
 
-Similar to Leiningen, Boot also supports reading the credentials from GPG encrypted file on Boot home directory (`$BOOT_HOME/credentials.clj.gpg`) and environment variables. Check `push` task help for complete options.
+Check `push` task help for complete options.
 
 - Leiningen documentation about repository authentication, including documentation for creating the GPG encrypted credentials file: https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication
 
