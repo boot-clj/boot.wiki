@@ -6,7 +6,7 @@ Boot comes with a built-in push task that allows you to deploy artifacts to Mave
 
 Deploying can require additional credentials (like Clojars). You can provide these credentials to `push` task via `:repo-map` option: `(push :repo-map {:username "user" :password "pass"})`.
 
-When you don't want to expose them (public `build.boot`, you can leverage a built-in facility. 
+When you don't want to expose them (public `build.boot`, for example), you can leverage a built-in facility. 
  
 ```clojure
 (configure-repositories!
@@ -18,10 +18,19 @@ When you don't want to expose them (public `build.boot`, you can leverage a buil
            #".*" nil)
          (merge repo-map))))
 ```
+If, instead of environment variables, you prefer to have your credentials in a gpg encrypted file, you can leverage the same facility. 
 
-A good place to put this is your `boot.profile`.
+```clojure
+(configure-repositories!
+  (let [creds-file (File. (boot.App/bootdir) "credentials.gpg")
+        creds-data (gpg-decrypt creds-file :as :edn)]
+    (fn [{:keys [url] :as repo-map}]
+      (merge repo-map (creds-data url)))))
+```
 
-Similarly to Leiningen, Boot also supports reading the credentials from GPG encrypted file on Boot home directory (`$BOOT_HOME/credentials.clj.gpg`) and environment variables. Check `push` task help for complete options.
+A good place to put this is in your `boot.profile`. Please note that now you can just write `(push :repo "clojars")`.
+
+Similar to Leiningen, Boot also supports reading the credentials from GPG encrypted file on Boot home directory (`$BOOT_HOME/credentials.clj.gpg`) and environment variables. Check `push` task help for complete options.
 
 - Leiningen documentation about repository authentication, including documentation for creating the GPG encrypted credentials file: https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication
 
