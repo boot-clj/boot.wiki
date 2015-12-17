@@ -13,7 +13,6 @@ the project.
 
 ## Documentation
 
-- [[Built-In Tasks]] &mdash; Manual pages for the built-in Boot tasks.
 - [[Configuring Boot|Configuring-Boot]] &mdash; Configuring Boot itself, and your Clojure project.
 - [[Updating Boot|Keeping-Boot-Up-to-Date]] &mdash; Update boot, pin project to specific version of boot
 - [[JVM Options|JVM-Options]] &mdash; Faster startup, fix PermGen and heap space errors
