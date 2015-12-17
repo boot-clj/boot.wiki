@@ -125,7 +125,7 @@ the same a if you had specified it in `:repositories`.
 
 ### For More Info
 
-Check `push` task help for complete options.
+- Check `push` task help for complete options.
 
 - Leiningen documentation about repository authentication, including
   documentation for creating the GPG encrypted credentials file:
