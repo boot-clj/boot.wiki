@@ -8,7 +8,6 @@ Typically, setting `inf-clojure-program` to `boot repl` should _just work_.
 
 Add the above line to your `.emacs.d`, and run `C-c C-z` from your Clojure source files.
 
-Inf-clojure should have been updated to detect the presence of your boot file, and adde 
 If it doesn't work for you, then the cleaner option is to use `inf-clojure` to start a client, starting the server separately in your `build.boot` or in the command line.
 
 Add the following to your Emacs configuration:
