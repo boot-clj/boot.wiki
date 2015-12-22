@@ -160,6 +160,8 @@ maps, and vectors are supported. There is an obvious limit to the complexity
 of option types on the command line; only the most useful and straightforward
 patterns are supported.
 
+In some cases you may want apply validation and parsing only from command line. To achieve this simply place `^:!` as metadata right before the type expression. This is similar in power to using `edn` or `code`, but can give a better CLI experience.
+
 ## Examples
 
 Rather than attempt a rigorous specification of the DSL we provide a number of
