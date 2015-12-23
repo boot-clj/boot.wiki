@@ -36,7 +36,7 @@ Please feel free to edit this page and add your tasks!
 | Hyphenate HTML                  | [deraen/boot-hyphenate](https://github.com/Deraen/boot-hyphenate)            |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
-| Less Compiler                   | [Deraen/boot-less](https://github.com/Deraen/boot-less)                      |
+| Less Compiler                   | [deraen/boot-less](https://github.com/Deraen/less4clj)                      |
 | LiveReload.js task              | [Deraen/boot-livereload](https://github.com/Deraen/boot-livereload)          |
 | Medusa (namespace dependency graphs) | [Hendrick/boot-medusa](https://github.com/Hendrick/boot-medusa)         |
 | Middleman (JRuby) runner        | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middleman)          |
