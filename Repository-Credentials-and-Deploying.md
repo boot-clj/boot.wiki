@@ -32,6 +32,16 @@ Then you can just do
 boot push
 ```
 
+### Adding additional repositories
+
+When you are adding additional repositories like datomic, instead of modifying default repository list, you should update the list so that the default repositories are left as is. This can be achieved by providing an update function to `set-env!` call:
+
+```clj
+(set-env! :repositories #(conj % ["datomic" {:url "https://my.datomic.com/repo"}]))
+```
+
+When value provided to `set-env!` is a function, it works like `update` and calls the function with the current value to create the new value.
+
 ### Managing Credentials
 
 The basic example is usually not satisfactory because you don't want to
@@ -56,7 +66,7 @@ the repo configuration in your `build.boot` like this:
 (set-env! :repositories [["clojars" {:url "https://clojars.org/repo/"}]])
 ```
 
-and use the built-in `configure-repositories!` function to set a callback
+Then you can use built-in `configure-repositories!` function to set a callback
 that will configure the repository credentials. The callback is a function
 that accepts a repository map argument and returns a new repository map
 with any extra configuration (eg. credentials) added to it.
