@@ -103,6 +103,8 @@ You can, of course do anything you want in your callback, so any
 combination of environment, encrypted file, or anything else you
 can think of is posible.
 
+##### Lein credentials file
+
 You could also read the credentials from Leiningen credentials.clj.gpg. In this case the file contains map of regex to map with credentials. You can use a function to match repository to matching regex and value:
 
 ```clj
