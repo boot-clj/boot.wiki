@@ -103,6 +103,16 @@ You can, of course do anything you want in your callback, so any
 combination of environment, encrypted file, or anything else you
 can think of is posible.
 
+You could also read the credentials from Leiningen credentials.clj.gpg. In this case the file contains map of regex to map with credentials. You can use a function to match repository to matching regex and value:
+
+```clj
+(configure-repositories!
+ (fn [m]
+   (merge m (some (fn [[regex m]]
+                    (if (re-find regex (:url m)) m))
+                  (gpg-decrypt (clojure.java.io/file (System/getProperty "user.home") ".lein/credentials.clj.gpg") :as :edn)))))
+```
+
 ### Keeping Deploy Repositories Separate
 
 Sometimes you want to deploy to a repository that you don't want to pull
