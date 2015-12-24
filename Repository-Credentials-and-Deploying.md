@@ -110,8 +110,11 @@ You could also read the credentials from Leiningen credentials.clj.gpg. In this 
 ```clj
 (configure-repositories!
  (fn [m]
-   (merge m (some (fn [[regex m]] (if (re-find regex (:url m)) m))
-                  (gpg-decrypt (clojure.java.io/file (System/getProperty "user.home") ".lein/credentials.clj.gpg") :as :edn)))))
+   (merge m (some (fn [[regex cred]] (if (re-find regex (:url m)) cred))
+                  (gpg-decrypt
+                   (clojure.java.io/file
+                    (System/getProperty "user.home") ".lein/credentials.clj.gpg")
+                   :as :edn)))))
 ```
 
 ### Keeping Deploy Repositories Separate
