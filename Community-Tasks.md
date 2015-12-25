@@ -10,7 +10,7 @@ Please feel free to edit this page and add your tasks!
 | Boot shell                      | [danielsz/boot-shell](https://github.com/danielsz/boot-shell)                |  
 | Bower                           | [degree9/boot-bower](https://github.com/degree9/boot-bower)                  |  
 | CLJSJS helpers                  | [cljsjs/boot-cljsjs](https://github.com/cljsjs/boot-cljsjs)                  |
-| Cljx Compiler                   | [Deraen/boot-cljx](https://github.com/Deraen/boot-cljx)                      |
+| Cljx Compiler                   | [deraen/boot-cljx](https://github.com/Deraen/boot-cljx)                      |
 | Clojars Helper                  | [adzerk/bootlaces](https://github.com/adzerk/bootlaces)                      |
 | Clojurescript Compiler          | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs)                      |
 | ClojureScript Live-Reload       | [adzerk/boot-reload](https://github.com/adzerk/boot-reload)                  |
@@ -18,7 +18,7 @@ Please feel free to edit this page and add your tasks!
 | clojure.test runner             | [adzerk/boot-test](https://github.com/adzerk/boot-test)                      |
 | cljs.test runner with [doo](https://github.com/bensu/doo)    | [crisptrutski/boot-cljs-test](https://github.com/crisptrutski/boot-cljs-test) |
 | cljs.test runner with [Testem](https://github.com/airportyh/testem)    | [boot-cljs-test/testem-runner](https://github.com/boot-cljs-test/testem-runner) |
-| clojure.tools.namespace setup utility | [Deraen/boot-ctn](https://github.com/Deraen/boot-ctn)                  |
+| clojure.tools.namespace setup utility | [deraen/boot-ctn](https://github.com/Deraen/boot-ctn)                  |
 | Compatibility layer for environ | [danielsz/boot-environ](https://github.com/danielsz/boot-environ)            |
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
@@ -36,8 +36,8 @@ Please feel free to edit this page and add your tasks!
 | Hyphenate HTML                  | [deraen/boot-hyphenate](https://github.com/Deraen/boot-hyphenate)            |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
-| Less Compiler                   | [deraen/boot-less](https://github.com/Deraen/less4clj)                      |
-| LiveReload.js task              | [Deraen/boot-livereload](https://github.com/Deraen/boot-livereload)          |
+| Less Compiler                   | [deraen/less4clj (boot-less)](https://github.com/Deraen/less4clj)                      |
+| LiveReload.js task              | [deraen/boot-livereload](https://github.com/Deraen/boot-livereload)          |
 | Medusa (namespace dependency graphs) | [Hendrick/boot-medusa](https://github.com/Hendrick/boot-medusa)         |
 | Middleman (JRuby) runner        | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middleman)          |
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
