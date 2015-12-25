@@ -49,7 +49,7 @@ Please feel free to edit this page and add your tasks!
 | Runit                           | [danielsz/boot-runit](https://github.com/danielsz/boot-runit)                |
 | S3 Uploading                    | [hashobject/boot-s3](https://github.com/hashobject/boot-s3)                  |
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
-| Sass compiler (libsass)         | [deraen/boot-sass](https://github.com/Deraen/boot-sass)                      |
+| Sass compiler (libsass)         | [deraen/boot-sass](https://github.com/Deraen/sass4clj)                      |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
 | Semantic Versioning             | [degree9/boot-semver](https://github.com/degree9/boot-semver)                |
 | Standalone executable builder   | [adzerk-oss/boot-jar2bin](https://github.com/adzerk-oss/boot-jar2bin)        |
