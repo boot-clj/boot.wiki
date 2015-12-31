@@ -9,6 +9,7 @@ Please feel free to edit this page and add your tasks!
 | Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  |
 | Boot shell                      | [danielsz/boot-shell](https://github.com/danielsz/boot-shell)                |  
 | Bower                           | [degree9/boot-bower](https://github.com/degree9/boot-bower)                  |  
+| Checks Clojure/Script Code      | [tolitius/boot-check](https://github.com/tolitius/boot-check)                  |  
 | CLJSJS helpers                  | [cljsjs/boot-cljsjs](https://github.com/cljsjs/boot-cljsjs)                  |
 | Cljx Compiler                   | [deraen/boot-cljx](https://github.com/Deraen/boot-cljx)                      |
 | Clojars Helper                  | [adzerk/bootlaces](https://github.com/adzerk/bootlaces)                      |
