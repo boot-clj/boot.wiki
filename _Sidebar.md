@@ -35,7 +35,7 @@
 - [[For Vim Users]]
 - [[For Cursive Users]]
 - [[Emacs Cider REPL|Cider-REPL]]
-- [[Light Table InstaREPL|Light-Table-InstaREPL]]
+- [[Light Table REPL|Light-Table-REPL]]
 
 ### Development
 
