@@ -6,27 +6,34 @@ The `from-lein` task below will setup basic environment parameters taken from a 
 If you want to override settings make sure you do so after calling the `from-lein` task.
 
 ```clojure
-(deftask from-lein []
+(def boot-version
+  (get (boot.App/config) "BOOT_VERSION" "2.5.5"))
+
+(deftask from-lein
+  "Use project.clj as source of truth as far as possible"
+  []
   (let [lein-proj (let [l (-> "project.clj" slurp read-string)]
                     (merge (->> l (drop 3) (partition 2) (map vec) (into {}))
-                           {:project (second l)
-                            :version (nth l 2)}))]
+                           {:project (second l) :version (nth l 2)}))]
+    (merge-env! :repositories (:repositories lein-proj))
     (set-env!
-     :source-paths   (or (:source-paths lein-proj) #{"src"})
-     :resource-paths (or (:resource-paths lein-proj) #{})
-     :dependencies   (conj (:dependencies lein-proj)
-                           '[adzerk/bootlaces "0.1.11" :scope "test"]))
+      :certificates   (:certificates lein-proj)
+      :source-paths   (or (:source-paths lein-proj) #{"src"})
+      :resource-paths (or (:resource-paths lein-proj) #{})
+      :dependencies   (into (:dependencies lein-proj)
+                            `[[boot/core ~boot-version   :scope "provided"]
+                              [adzerk/bootlaces "0.1.13" :scope "test"]]))
 
-    (require '[adzerk.bootlaces :refer [bootlaces! build-jar push-release]])
-
+    (require '[adzerk.bootlaces :refer :all])
     ((resolve 'bootlaces!) (:version lein-proj))
-
     (task-options!
-     pom  {:project     (symbol (:project lein-proj))
-           :version     (:version lein-proj)
-           :description (:description lein-proj)
-           :url         (:url lein-proj)
-           :scm         {:url "https://github.com/martinklepsch/boot-gzip"}
-           :license     {"EPL" "http://www.eclipse.org/legal/epl-v10.html"}})
-    identity))
+      repl (:repl-options lein-proj)
+      aot  {:namespace (:aot lein-proj) :all (not (:aot lein-proj))}
+      pom  {:project     (symbol (:project lein-proj))
+            :version     (:version lein-proj)
+            :description (:description lein-proj)
+            :url         (:url lein-proj)
+            :scm         {:url "https://github.com/martinklepsch/boot-gzip"}
+            :license     (get lein-proj :license {"EPL" "http://www.eclipse.org/legal/epl-v10.html"})}))
+  identity)
 ```
