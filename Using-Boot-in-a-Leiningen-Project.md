@@ -27,7 +27,7 @@ If you want to override settings make sure you do so after calling the `from-lei
     (require '[adzerk.bootlaces :refer :all])
     ((resolve 'bootlaces!) (:version lein-proj))
     (task-options!
-      repl (:repl-options lein-proj)
+      repl (:repl-options lein-proj {})
       aot  {:namespace (:aot lein-proj) :all (not (:aot lein-proj))}
       pom  {:project     (symbol (:project lein-proj))
             :version     (:version lein-proj)
