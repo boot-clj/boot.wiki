@@ -34,6 +34,7 @@ If you want to override settings make sure you do so after calling the `from-lei
             :description (:description lein-proj)
             :url         (:url lein-proj)
             :scm         {:url "https://github.com/martinklepsch/boot-gzip"}
-            :license     (get lein-proj :license {"EPL" "http://www.eclipse.org/legal/epl-v10.html"})}))
+            :license     (get lein-proj :license 
+                              {"EPL" "http://www.eclipse.org/legal/epl-v10.html"})}))
   identity)
 ```
