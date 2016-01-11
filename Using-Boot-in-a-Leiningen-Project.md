@@ -32,12 +32,12 @@ If you want to override settings make sure you do so after calling the `from-lei
                  all? (or (nil? aot) (= :all aot))
                  ns (when-not all? (set aot))]
              {:namespace ns :all all?})
-      jar  (when-let [m (:main lein-proj)] {:main m})
+      jar  {:main (:main lein-proj)}
       pom  {:project     (symbol (:project lein-proj))
             :version     (:version lein-proj)
             :description (:description lein-proj)
             :url         (:url lein-proj)
-            :scm         {:url "https://github.com/martinklepsch/boot-gzip"}
-            :license     (get lein-proj :licence {"EPL" "http://www.eclipse.org/legal/epl-v10.html"})}))
+            :scm         (:scm lein-proj)
+            :license     (get lein-proj :license {"EPL" "http://www.eclipse.org/legal/epl-v10.html"})}))
   identity)
 ```
