@@ -19,7 +19,7 @@ If you want to override settings make sure you do so after calling the `from-lei
     (set-env!
       :certificates   (:certificates lein-proj)
       :source-paths   (or (:source-paths lein-proj) #{"src"})
-      :resource-paths (or (:resource-paths lein-proj) #{})
+      :resource-paths (or (:resource-paths lein-proj) #{"resources"})
       :dependencies   (into (:dependencies lein-proj)
                             `[[boot/core ~boot-version   :scope "provided"]
                               [adzerk/bootlaces "0.1.13" :scope "test"]]))
@@ -28,13 +28,16 @@ If you want to override settings make sure you do so after calling the `from-lei
     ((resolve 'bootlaces!) (:version lein-proj))
     (task-options!
       repl (:repl-options lein-proj {})
-      aot  {:namespace (:aot lein-proj) :all (not (:aot lein-proj))}
+      aot  (let [aot (:aot lein-proj)
+                 all? (or (nil? aot) (= :all aot))
+                 ns (when-not all? (set aot))]
+             {:namespace ns :all all?})
+      jar  (when-let [m (:main lein-proj)] {:main m})
       pom  {:project     (symbol (:project lein-proj))
             :version     (:version lein-proj)
             :description (:description lein-proj)
             :url         (:url lein-proj)
             :scm         {:url "https://github.com/martinklepsch/boot-gzip"}
-            :license     (get lein-proj :license 
-                              {"EPL" "http://www.eclipse.org/legal/epl-v10.html"})}))
+            :license     (get lein-proj :licence {"EPL" "http://www.eclipse.org/legal/epl-v10.html"})}))
   identity)
 ```
