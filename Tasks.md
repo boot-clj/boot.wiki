@@ -10,6 +10,13 @@ This demands a highly flexible, composable architecture. Ideally, the build
 process consists of self-contained, modular components combined in different
 ways to handle the specific requirements of the project at hand.
 
+> **Note:** You can see the boot tasks available on your system by typing
+> `boot --help`. The output will also include custom tasks and tasks pulled in,
+> in `build.boot`, from external dependencies. Typically boot tasks are documented in the source 
+> code in the form of API documentation (docstrings).
+> Additionally all built-in tasks are listed 
+> [here](https://github.com/boot-clj/boot/blob/master/doc/boot.task.built-in.md).
+
 ## Overview
 
 Boot adopts a model based on another architecture that has proven to be
