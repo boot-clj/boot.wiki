@@ -1,5 +1,8 @@
 # Snippets
 
+1. [Access a version string at runtime, from a jar](#access-a-version-string-at-runtime-from-a-jar)
+1. [Accessing test resources](#accessing-test-resources)
+
 ## Access a version string at runtime, from a jar
 
 Often it is desirable to print the version of the source used to build the jar. This may be a version string or a git hash. One way to achieve this is to add the version number to a file in the classpath:
