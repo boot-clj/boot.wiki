@@ -33,3 +33,16 @@ Often it is desirable to print the version of the source used to build the jar. 
 (defn get-version []
    (some-> "version.txt" clojure.java.io/resource slurp clojure.string/trim))
 ```
+
+## Accessing test resources
+
+In lein, you just create a dev-resources directory for your testing resources. Boot is almost as easy. Just as you need to add the source files you use for testing to the source-paths, you also need to add to the resource-paths:
+
+```
+(deftask testing
+  "Profile setup for running tests."
+  []
+  (set-env! :source-paths #(conj % "test/clj"))
+  (set-env! :resource-paths #(conj % "dev-resources"))
+  identity)
+```
