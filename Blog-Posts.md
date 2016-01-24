@@ -1,3 +1,8 @@
+## 2016
+
+* [Getting Leiningen feature-parity in Boot](https://blog.juxt.pro/posts/boot-parity.html) by [David Humphreys]
+* [Clojurescript Boot Live-Reload Weasel Vim-Fireplace Piggieback](https://adambard.com/blog/clojurescript-boot-fireplace/) by [Adam Bard]
+
 ## 2015
 
 * [Throwing together a weekend project with boot-clj](http://adambard.com/blog/throwing-together-worldclassifiedlist/) by [Adam Bard]
@@ -13,6 +18,7 @@
 * [Why Boot is Relevant For The Clojure Ecosystem](http://www.martinklepsch.org/posts/why-boot-is-relevant-for-the-clojure-ecosystem.html) by [Martin Klepsch]
 
 [Adam Bard]: https://twitter.com/adambard
+[David Humphreys]: https://twitter.com/davidjhumphreys
 [Martin Klepsch]: https://twitter.com/martinklepsch
 [Josh Johnson]: https://twitter.com/jjmojojjmojo
 [Daniel Higginbotham]: https://twitter.com/nonrecursive
