@@ -32,7 +32,7 @@ Please feel free to edit this page and add your tasks!
 | Flyway migrations               | [mbuczko/boot-flyway](https://github.com/mbuczko/boot-flyway)                |
 | Garden CSS Compiler             | [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden)    |
 | Gzipping                        | [martinklepsch/boot-gzip](https://github.com/martinklepsch/boot-gzip)        |
-| Hoplon Compiler                 | [tailrecursion/boot-hoplon](https://github.com/tailrecursion/boot-hoplon)    |
+| Hoplon Compiler                 | [hoplon/boot-hoplon](https://github.com/hoplon/boot-hoplon)    |
 | HTTP Server                     | [pandeiro/boot-http](https://github.com/pandeiro/boot-http)                  |
 | Hyphenate HTML                  | [deraen/boot-hyphenate](https://github.com/Deraen/boot-hyphenate)            |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
