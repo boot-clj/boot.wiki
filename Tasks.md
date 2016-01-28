@@ -75,7 +75,7 @@ From top to bottom:
      here, but it never reads from any of the files in this directory.
 
    * **The resource, source, and asset directories** are read-only. Boot will
-     not molest these directories or the files they contain in any way.
+     not modify these directories or the files they contain in any way.
 
 2. **Directory watch service** – Uses the native filesystem events API to
    monitor the project directories. Project files are copied into
