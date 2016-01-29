@@ -20,7 +20,7 @@ Please feel free to edit this page and add your tasks!
 | cljs.test runner with [doo](https://github.com/bensu/doo)    | [crisptrutski/boot-cljs-test](https://github.com/crisptrutski/boot-cljs-test) |
 | cljs.test runner with [Testem](https://github.com/airportyh/testem)    | [boot-cljs-test/testem-runner](https://github.com/boot-cljs-test/testem-runner) |
 | clojure.tools.namespace setup utility | [deraen/boot-ctn](https://github.com/Deraen/boot-ctn)                  |
-| Compatibility layer for environ | [weavejester/environ](https://github.com/weavejester/environ) (replaces [danielsz/boot-environ](https://github.com/danielsz/boot-environ)) |
+| Compatibility layer for environ | [weavejester/environ](https://github.com/weavejester/environ)  |
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
