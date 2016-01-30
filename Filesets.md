@@ -435,6 +435,42 @@ the interesting stuff happens:
 11. Finally, we pass the fileset to the next handler, returning the result
     to the previous task in the build pipeline.
 
+### EDN
+
+A fileset `defrecord` looks like:
+
+```clojure
+{:dirs ;; a set of TmpDir
+              #{{:dir :real-dir1-java-io-file
+                 :user true
+                 :input true
+                 :output nil}
+                {:dir :real-dir2-java-io-file
+                 :user true
+                 :input true
+                 :output nil}}
+              :tree {"relative/foo/bar.clj"
+                     ;; value = TmpFile
+                     {:dir :real-dir1-java-io-file
+                      :bdir :cache-dir1-java-io-file
+                      :path "relative/foo/bar.clj"
+                      :id "3ff206d57a914e63a61a10369b01f297.1454093818000"
+                      :hash "3ff206d57a914e63a61a10369b01f297"
+                      :time 1454093818000
+                      :metadata-sample1 true
+                      :metadata-sample2 :sample}
+                     "relative/foo/baz.cljs"
+                     {:dir :real-dir2-java-io-file
+                      :bdir :cache-dir2-java-io-file
+                      :path "relative/foo/bar.clj"
+                      :id "aa0a2cf7eda07f01bc932dfd21b1bca3.1449358564000"
+                      :hash "aa0a2cf7eda07f01bc932dfd21b1bca3"
+                      :time 1449358564000
+                      :metadata-sample3 "I am metadata"}}
+              :blob :blob-java-io-file,
+              :scratch :scratch-java-io-file}
+```
+
 [fileset diagram]: https://drive.google.com/uc?export=download&id=0B3j9XOWClsuYNXRxSU1VaVhlaDA
 [Ring servlet]: https://github.com/ring-clojure/ring
 [Clojure transducers]: http://clojure.org/transducers
