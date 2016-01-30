@@ -449,24 +449,24 @@ A fileset `defrecord` looks like:
     :user true
     :input true
     :output nil}}
- :tree {"relative/foo/bar.clj"
-        ;; value = TmpFile
-        {:dir :real-dir1-java-io-file
-         :bdir :cache-dir1-java-io-file
-         :path "relative/foo/bar.clj"
-         :id "3ff206d57a914e63a61a10369b01f297.1454093818000"
-         :hash "3ff206d57a914e63a61a10369b01f297"
-         :time 1454093818000
-         :metadata-sample1 true
-         :metadata-sample2 :sample}
-        "relative/foo/baz.cljs"
-        {:dir :real-dir2-java-io-file
-         :bdir :cache-dir2-java-io-file
-         :path "relative/foo/bar.clj"
-         :id "aa0a2cf7eda07f01bc932dfd21b1bca3.1449358564000"
-         :hash "aa0a2cf7eda07f01bc932dfd21b1bca3"
-         :time 1449358564000
-         :metadata-sample3 "I am metadata"}}
+ :tree ;; a map string -> TmpFile
+ {"relative/foo/bar.clj"
+  {:dir :real-dir1-java-io-file
+   :bdir :cache-dir1-java-io-file
+   :path "relative/foo/bar.clj"
+   :id "3ff206d57a914e63a61a10369b01f297.1454093818000"
+   :hash "3ff206d57a914e63a61a10369b01f297"
+   :time 1454093818000
+   :metadata-sample1 true
+   :metadata-sample2 :sample}
+  "relative/foo/baz.cljs"
+  {:dir :real-dir2-java-io-file
+   :bdir :cache-dir2-java-io-file
+   :path "relative/foo/bar.clj"
+   :id "aa0a2cf7eda07f01bc932dfd21b1bca3.1449358564000"
+   :hash "aa0a2cf7eda07f01bc932dfd21b1bca3"
+   :time 1449358564000
+   :metadata-sample3 "I am metadata"}}
  :blob :blob-java-io-file,
  :scratch :scratch-java-io-file}
 ```
