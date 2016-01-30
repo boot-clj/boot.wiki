@@ -2,7 +2,7 @@
 
 |Article|Author|
 |---|---|
-|[Rebooting Clojure](http://seancorfield.github.io/blog/2016/01/29/rebooting-clojure/)|[Sean Corfield]|
+|[Rebooting Clojure](http://seancorfield.github.io/blog/2016/01/29/rebooting-clojure/)|[Sean Corfield](https://github.com/seancorfield)|
 |[Getting Leiningen feature-parity in Boot](https://blog.juxt.pro/posts/boot-parity.html)|[David Humphreys]|
 |[Clojurescript Boot Live-Reload Weasel Vim-Fireplace Piggieback](https://adambard.com/blog/clojurescript-boot-fireplace/)|[Adam Bard]|
 
