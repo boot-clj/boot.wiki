@@ -56,6 +56,7 @@ Please feel free to edit this page and add your tasks!
 | Standalone executable builder   | [adzerk-oss/boot-jar2bin](https://github.com/adzerk-oss/boot-jar2bin)        |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
 | Static site generator           | [hashobject/perun](https://github.com/hashobject/perun)                      |
+| Templates (Boot new)            | [seancorfield/boot-new](https://github.com/seancorfield/boot-new)            |
 | Templating with [StringTemplate](http://www.stringtemplate.org/) | [adzerk-oss/boot-template](https://github.com/adzerk-oss/boot-template)                      |
 | Update dependencies             | [leblowl/boot-syu](https://github.com/leblowl/boot-syu)                      |
 | Visual notifications            | [jeluard/boot-notify](https://github.com/jeluard/boot-notify)                |
