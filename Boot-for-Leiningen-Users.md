@@ -26,6 +26,24 @@ This is equivalent to Lein's
 $ lein with-profile testing run-tests
 ```
 
+### Environment Variables 
+
+In `lein` in order to pass a profile specific environment variable, it can be specified as a `-D` param in `:jvm-opts`:
+
+```clojure
+:profiles {:dev {:jvm-opts ["-Dparam=value"]}}
+```
+
+While `boot` has several ways to [set JVM Options](https://github.com/boot-clj/boot/wiki/JVM-Options), if all that is needed is `-D`, it can be easily done with a good old `System/setProperty`, since `boot` build configuration is just Clojure:
+
+```clojure
+(deftask dev []
+  (System/setProperty "param" "value")
+  ;; ...)
+```
+
+It does not have to be a `deftask`, it can just be a `defn` that will be available in REPL. Or, if needed, `(System/setProperty "param" "value")` can be set globally (i.e. not task specific) per `build.boot`.
+
 ## `lein deps`
 
 In boot dependencies are added to the class path via the `set-env!` or `merge-env!` functions in the `boot.core` namespace. These functions are normally called in the `build.boot` script.
