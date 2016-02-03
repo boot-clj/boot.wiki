@@ -5,6 +5,7 @@
 |[Rebooting Clojure](http://seancorfield.github.io/blog/2016/01/29/rebooting-clojure/)|[Sean Corfield]|
 |[Building On Boot](http://seancorfield.github.io/blog/2016/01/30/building-on-boot/)|[Sean Corfield]|
 |[Testing With Boot](http://seancorfield.github.io/blog/2016/01/31/testing-with-boot/)|[Sean Corfield]|
+|[Boot-new](http://seancorfield.github.io/blog/2016/02/02/boot-new/)|[Sean Corfield]|
 |[Getting Leiningen feature-parity in Boot](https://blog.juxt.pro/posts/boot-parity.html)|[David Humphreys]|
 |[Clojurescript Boot Live-Reload Weasel Vim-Fireplace Piggieback](https://adambard.com/blog/clojurescript-boot-fireplace/)|[Adam Bard]|
 
