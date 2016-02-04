@@ -18,6 +18,12 @@ You will also need to add a parameter to serve in your dev task defined in build
 (serve :port 8000 :init-params {"org.eclipse.jetty.servlet.Default.useFileMappedBuffer" "false"})
 ```
 
+Now there is one additional requirement when writing cljs or cljc code for web workers. Do not use compiler optimization none (the default). But I believe everything else works. So again in the dev task of your build.boot file, you will want to add an optimization parameter like this:
+
+```
+(cljs :optimizations :simple)
+```
+
 Of course, you may need to update your dependencies as well. Use this command to find out what needs to be updated:
 
 ```
