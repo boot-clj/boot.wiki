@@ -22,7 +22,6 @@
 - [[Repl reloading]]
 - [[Repository Credentials and Deploying]]
 - [[Snippets]]
-- [[Running on Windows]]
 
 ### Community
 
@@ -42,3 +41,4 @@
 ### Development
 
 - [[Windows-Development-Environment]]
+- [[Running on Windows]]
