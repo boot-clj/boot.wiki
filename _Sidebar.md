@@ -22,6 +22,7 @@
 - [[Repl reloading]]
 - [[Repository Credentials and Deploying]]
 - [[Snippets]]
+- [[Running on Windows]]
 
 ### Community
 
