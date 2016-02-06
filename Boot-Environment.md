@@ -96,7 +96,8 @@ The function must, of course, return a valid env value.
   <dd>
   A vector of Maven coordinates (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L628-L637">see pomegranate</a>).
   </dd>
-
+  <p>Note that boot will not automatically deal with non-jar files; you must explicitly indicate the type.  For example, for a zipfile dependency, add :extension "zip" to the coordinate vector.
+  </p>
   <dt><samp>:exclusions</samp></dt>
   <dd>
   A vector of Maven ids to ignore globally when resolving transitive dependencies. Equivalent to adding an <code>:exclusions</code> key to every dependency.
