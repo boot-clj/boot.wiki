@@ -1,3 +1,5 @@
+> NOTE: As of Boot 2.5, implicit target directory creation has been deprecated in favor of the builtin `target` task.  See [[FAQ]] for more information.
+
 The **target directory** is the directory into which all output files will be copied to at the end of any [[task pipeline's pre-processing|tasks#Boot task model]].
 
 The target directory is defined in the [[Boot environment]] with the `:target-path` env key. By default, its path is `target`, relative to the current working directory.
