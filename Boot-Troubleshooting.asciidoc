@@ -1,10 +1,7 @@
 Boot Troubleshooting
 ====================
 
-1. <<missing-output,Where are my outputs?>>
-2. <<foo,What about foo?>>
-
-[[missing-output]] *Where are my outputs?*::
+== Where are my outputs?
 Scenario: `$ boot aot -a` does not generate class files.
 
 Resolution:
@@ -17,8 +14,7 @@ Resolution:
 * check your boot.properties files - `~/.boot/boot.properties` and `./boot.properties`.  If you see `BOOT_EMIT_TARGET=no`, your task will not write its output to disk - you will need to add the `target` task to your pipeline.  See link:Configuring-Boot[BOOT_EMIT_TARGET].
 * add the `target` task to your pipeline:  `boot aot -a show --fileset target -d "build/foo"`.  The job of the `target` task is to synchronize its input to the target path (directory).  Here the contents of "build/foo" should match the listing produced by `show --fileset`.  Of course, you can omit `show --fileset` from the pipeline, and pass the compiled fileset directly to `target`.
 
-** *NOTE*: The `target` task performs a one-way, clean sync.  _It cleans the target path before it writes the fileset_ - anything in the target path will be deleted!
+*NOTE*: The `target` task performs a one-way, clean sync.  _It cleans the target path before it writes the fileset_ - anything in the target path will be deleted!
 
-
-[[foo]] What about foo?::
+== What about foo?
 Here's the answer.
