@@ -37,6 +37,10 @@ And the properties files:
 *          `BOOT_HOME/boot.properties`  The global configuration file.
 *          `./boot.properties`          The local project configuration.
 
+And a `.bootignore` file:
+
+*          `./.bootignore`              Analogous to .gitignore
+
 The environment is configured with the following precedence, from highest
 to lowest:
 
@@ -85,6 +89,8 @@ export BOOT_CLOJURE_VERSION=1.7.0-RC1
 
 As described above, environment variables override settings in
 `boot.properties` files.
+
+`.bootignore` controls construction of the initial boot-fileset.  Files matching the regexes in `.bootignore` will be excluded.  For example, to ignore emacs backup files, .bootignore should contain `.*~$`.  The comment character is `#`.  The file should go in the project root directory.
 
 ### On CI servers
 
