@@ -8,4 +8,4 @@ Boot comes with a small set of predefined tasks.  At the command line, `boot hel
       -a, --all           Compile all namespaces.
       -n, --namespace NS  Conj NS onto the set of namespaces to compile.
 
-The same information is available online at [boot.task.builtin](https://github.com/boot-clj/boot/blob/master/doc/boot.task.built-in.md#aot).
+The same information is available online at [boot.task.builtin](https://github.com/boot-clj/boot/blob/master/doc/boot.task.built-in.md).
