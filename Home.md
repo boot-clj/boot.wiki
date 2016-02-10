@@ -22,6 +22,9 @@ the project.
 - [[Boot for Leiningen Users]] &mdash; How to do lein profiles, etc. in boot
 - [[Repl reloading]] &mdash; How to easily reload modified sources with repl
 - [[Repository Credentials and Deploying]] &mdash; Deploying artifacts with Boot and GPG setup.
+- [[Snippets]]
+- [[Troubleshooting|Boot Troubleshooting]]
+- [[FAQ]]
 
 ### Community
 
