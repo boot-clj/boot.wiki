@@ -29,6 +29,9 @@
 - [[Troubleshooting|Boot Troubleshooting]]
 - [[FAQ]]
 - [[API docs|https://github.com/boot-clj/boot/tree/master/doc]]
+ - [[Core|https://github.com/boot-clj/boot/blob/master/doc/boot.core.md]]
+ - [[Pod|https://github.com/boot-clj/boot/blob/master/doc/boot.pod.md]]
+ - [[Util|https://github.com/boot-clj/boot/blob/master/doc/boot.util.md]]
 
 ### Community
 
