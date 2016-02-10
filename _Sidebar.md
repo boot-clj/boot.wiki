@@ -5,6 +5,7 @@
  - [[Boot environment|Boot-Environment]]
  - [[Java environment|Configuring-Boot]]
 - [[Tasks]]
+ - [[Built-ins|Built-in-Tasks]]
 - [[Tasks Options|Task-Options-DSL]]
 - [[Filesets]]
 - [[Target Directory]]
