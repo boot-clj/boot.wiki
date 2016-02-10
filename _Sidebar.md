@@ -22,6 +22,7 @@
 - [[Repl reloading]]
 - [[Repository Credentials and Deploying]]
 - [[Snippets]]
+- [[Troubleshooting|Boot Troubleshooting]]
 
 ### Community
 
