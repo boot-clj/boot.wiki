@@ -27,6 +27,7 @@
 - [[Snippets]]
 - [[Troubleshooting|Boot Troubleshooting]]
 - [[FAQ]]
+- [[API docs|https://github.com/boot-clj/boot/tree/master/doc]]
 
 ### Community
 
