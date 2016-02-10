@@ -1,3 +1,4 @@
+- [[Home]]
 ### Core Concepts
 
 - [[Environment|Boot-Environment]]
