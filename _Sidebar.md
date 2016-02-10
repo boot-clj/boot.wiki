@@ -23,6 +23,7 @@
 - [[Repository Credentials and Deploying]]
 - [[Snippets]]
 - [[Troubleshooting|Boot Troubleshooting]]
+- [[FAQ]]
 
 ### Community
 
