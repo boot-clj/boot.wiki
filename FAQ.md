@@ -9,3 +9,7 @@
 2.  What does "Implicit target dir is deprecated, please use the target task instead." mean?
 
     You'll get this message when you run boot if you have not set `BOOT_EMIT_TARGET=no`.  See FAQ 1, "What does `BOOT_EMIT_TARGET` mean?"
+
+3.  My target directory structure does not match my input (source/resource/assets) directory structure.  How can I munge my paths, especially if I'm supposed to work with this funny Fileset thingie instead of real file system objects?!
+
+    `boot sift -h`
