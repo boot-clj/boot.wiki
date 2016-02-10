@@ -1,7 +1,9 @@
 - [[Home]]
 ### Core Concepts
 
-- [[Environment|Boot-Environment]]
+- **Environments**
+ - [[Boot environment|Boot-Environment]]
+ - [[Java environment|Configuring-Boot]]
 - [[Tasks]]
 - [[Tasks Options|Task-Options-DSL]]
 - [[Filesets]]
