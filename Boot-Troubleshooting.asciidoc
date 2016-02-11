@@ -16,5 +16,7 @@ Resolution:
 
 *NOTE*: The `target` task performs a one-way, clean sync.  _It cleans the target path before it writes the fileset_ - anything in the target path will be deleted!
 
-== What about foo?
-Here's the answer.
+== General Troubleshooting Tips
+
+* Try ` boot -vb | cat -n `
+* `boot show` is your friend.  remember: it's a task.  that means you can insert it in anywhere in a pipeline in order to dump useful info to stdout.  For example, `boot show -f my-task show -f` will print the before and after filesets for my-task.
