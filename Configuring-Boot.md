@@ -90,7 +90,9 @@ export BOOT_CLOJURE_VERSION=1.7.0-RC1
 As described above, environment variables override settings in
 `boot.properties` files.
 
-`.bootignore` controls construction of the initial boot-fileset.  Files matching the regexes in `.bootignore` will be excluded.  For example, to ignore emacs backup files, .bootignore should contain `.*~$`.  The comment character is `#`.  The file should go in the project root directory.
+`.bootignore` controls construction of the initial boot-fileset.  Files matching the regexes in `.bootignore` will be excluded.  For example, to ignore emacs backup files, .bootignore should contain `.*~$`. To ignore transient emacs files, add `^\.#` and `/\.#`.
+
+The comment character is `#`.  The file should go in the project root directory.
 
 ### On CI servers
 
