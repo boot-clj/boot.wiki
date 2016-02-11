@@ -18,5 +18,6 @@ Resolution:
 
 == General Troubleshooting Tips
 
-* Try ` boot -vb | cat -n `
+* Suppose you do `boot -v foobar` and you get a stack trace.  You can then do `boot -vb |cat -n` and see the matching line numbers.  Actually you should do `boot -vb foobar` to get the exact same generated code; just add -b to the thing that caused the error.
+
 * `boot show` is your friend.  remember: it's a task.  that means you can insert it in anywhere in a pipeline in order to dump useful info to stdout.  For example, `boot show -f my-task show -f` will print the before and after filesets for my-task.
