@@ -10,6 +10,7 @@ the project.
  - [[Java environement|Configuring-Boot]]
 - [[Tasks]] — Boot's modular building blocks.
  - [[Built-ins|Built-in-Tasks]]
+ - [[Third-party|Community-Tasks]]
 - [[Tasks Options|Task-Options-DSL]] — How to add command line options to tasks.
 - [[Filesets]] — The immutable filesystem abstraction that tasks operate on.
 - [[Pods]] — Boot's classpath isolation mechanism.
