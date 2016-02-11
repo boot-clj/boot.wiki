@@ -13,3 +13,7 @@
 3.  My target directory structure does not match my input (source/resource/assets) directory structure.  How can I munge my paths, especially if I'm supposed to work with this funny Fileset thingie instead of real file system objects?!
 
     `boot sift -h`
+
+4.  How can I copy my source files instead of compiling them?
+
+    You have to put your source directories in the `:resource-paths` list in `build.boot`.
