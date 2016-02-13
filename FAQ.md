@@ -17,3 +17,11 @@
 4.  How can I copy my source files instead of compiling them?
 
     You have to put your source directories in the `:resource-paths` list in `build.boot`.
+
+5.  What's the relation between input/output roles and the env keys :source-paths, :resource-paths, :asset-paths?
+
+    Tasks that compile or build things should always operate on files with input role. Whether a file
+    is in :source-paths or :resource-paths is not relevant to a build task, because both add the input role.
+    The difference between :source-paths and :resource-paths is that only :resource-paths has the output role.
+    Packaging tasks, unlike build tasks, operate on files with the output role. (from https://github.com/boot-clj/boot/pull/231)
+
