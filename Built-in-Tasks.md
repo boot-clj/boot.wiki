@@ -27,7 +27,7 @@ $ boot aot -n foo.bar sift -i "class$" -m "(.*\.class):WEB-INF/classes/\$1" targ
 * Move \*.clj files to a build sub-dir
 
 ```
-$ boot sift -m "(.*)clj$:WEB-INF/classes/\$1clj" show -f
+$ boot sift -m "(.*)clj$:WEB-INF/classes/\$1clj" target
 ```
 
 The syntax for --move is MATCH:REPLACE; at the command line just quote the whole thing and escape the '$' of positional match vars - here, \$1.
