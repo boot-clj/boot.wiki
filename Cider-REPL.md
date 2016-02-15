@@ -41,6 +41,10 @@ Following the above instructions will make your Boot work with CIDER, but will b
    ```
 
 2. In Emacs do `M-x customize-variable cider-boot-parameters` and set it to `cider repl -s wait`.
+   For project specific settings you can create a `.dir-locals.el` file with the following content:
+   ```
+   ((nil . ((cider-boot-parameters . "cider repl -s ...others... wait"))))
+   ```
 
 3. That's all! Your regular REPL should no longer be so slow to load:
 
