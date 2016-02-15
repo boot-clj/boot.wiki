@@ -9,7 +9,7 @@ the project.
  - [[Boot environment|Boot-Environment]] — Boot's classpath configuration.
  - [[Java environement|Configuring-Boot]]
 - [[Tasks]] — Boot's modular building blocks.
- - [[Built-ins|Built-in-Tasks]]
+ - [[Built-ins|Built-in-Tasks]] &mdash; Documentation and User's Guide
  - [[Third-party|Community-Tasks]]
 - [[Tasks Options|Task-Options-DSL]] — How to add command line options to tasks.
 - [[Filesets]] — The immutable filesystem abstraction that tasks operate on.
