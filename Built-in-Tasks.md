@@ -31,3 +31,11 @@ $ boot sift -m "(.*)clj$:WEB-INF/classes/\$1clj" show -f
 ```
 
 The syntax for --move is MATCH:REPLACE; at the command line just quote the whole thing and escape the '$' of positional match vars - here, \$1.
+
+### uber
+
+* Copy all dependency jars, as jars, to some build dir
+
+```
+$ boot uber -j sift -i "jar$" -m "(.*\.jar$):WEB-INF/lib/\$1" target
+```
