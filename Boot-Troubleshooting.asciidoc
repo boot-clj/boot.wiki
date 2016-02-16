@@ -1,6 +1,12 @@
 Boot Troubleshooting
 ====================
 
+== Why is doseq throwing a "Cannot cast java.lang.Character to java.lang.String"
+
+If you use e.g. core/by-ext to create sets of files and then you doseq over the set, you'll get this exception if you used a string instead of a vector of strings for by-ext.
+
+    correct:  (core/by-ext [".clj"] fs)          incorrect:  (core/by-ext ".clj" fs)
+
 == Where are my outputs?
 Scenario: `$ boot aot -a` does not generate class files.
 
