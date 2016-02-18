@@ -22,6 +22,17 @@ Resolution:
 
 *NOTE*: The `target` task performs a one-way, clean sync.  _It cleans the target path before it writes the fileset_ - anything in the target path will be deleted!
 
+
+==== Why isn't `require` working in my pod?
+
+*Scenario*: you want to run some code in (pod/with-eval-in @pod ...)  You added a dependency when you created the pod (e.g. `(make-pod (update-in (get-env) [:dependencies] conj '[foo/bar "1.2.3"]))`; now you need to require the namespace, so you write `(require 'foo.bar)` (or whatever).  But you do some other stuff first, so this `require` is within an `if` or `do` or `let` or some other block.  Now you try to use a var in the namespace, e.g. `(foo.bar/baz)`.  And you get a ClassNotFoundException for `foo.bar`.
+
+*Resolution*:  This is a Clojure issue.  Only top level `require` gets invoked at compile time, which tells Clojure that `foo.bar` is a namespace symbol.  Knowing that, Clojure will treat `(foo.bar/baz)` as referring to a namespaced symbol (var), rather than invocation of a static method in a Java class.
+
+If your `require` is not top level, it will fire at runtime, but by then it will be too late: Clojure saw `(foo.bar/baz ..)` at compile time and interpreted it as a call to a static function `baz` of a Java class `foo.bar`.  So `require` executed at runtime will create a Namespace object for foo.bar and put it in the list available using `(all-ns)`, and you can find your symbol in the interns map of the ns (try this: `(doseq [[isym ivar] (ns-interns 'foo.bar)] (println "sym: " isym))` but when you try `(foo.bar/baz ...)` you get ClassNotFoundException, because Clojure still thinks it is an attempt to call a static function in a Java class, which it cannot find.
+
+If you need that kind of dynamism you need to use `resolve`.  Add something like (let [f (resolve 'foo.bar/baz)], and then call `f` instead of `foo.bar/baz`.
+
 == General Troubleshooting Tips
 
 * Suppose you do `boot -v foobar` and you get a stack trace.  You can then do `boot -vb |cat -n` and see the matching line numbers.  Actually you should do `boot -vb foobar` to get the exact same generated code; just add -b to the thing that caused the error.
