@@ -7,7 +7,7 @@ the project.
 
 - **Environments**
  - [[Boot environment|Boot-Environment]] — Boot's classpath configuration.
- - [[Java environement|Configuring-Boot]]
+ - [[Java environment|Configuring-Boot]]
 - [[Tasks]] — Boot's modular building blocks.
  - [[Built-ins|Built-in-Tasks]] &mdash; Documentation and usage examples.
  - [[Third-party|Community-Tasks]]
