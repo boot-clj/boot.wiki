@@ -33,7 +33,13 @@ If your `require` is not top level, it will fire at runtime, but by then it will
 
 If you need that kind of dynamism you need to use `resolve`.  Add something like (let [f (resolve 'foo.bar/baz)], and then call `f` instead of `foo.bar/baz`.
 
-== General Troubleshooting Tips
+== pod probs
+
+Pods sometimes behave in surprising ways.
+
+* At least some namespaces in the enclosing environment are available in pods, but _not their aliases_.  So if you get "No such namespace" for e.g. `(util/info "foo")`, try `(boot.util/info "foo")`.
+
+= General Troubleshooting Tips
 
 * Suppose you do `boot -v foobar` and you get a stack trace.  You can then do `boot -vb |cat -n` and see the matching line numbers.  Actually you should do `boot -vb foobar` to get the exact same generated code; just add -b to the thing that caused the error.
 
