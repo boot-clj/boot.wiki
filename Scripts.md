@@ -31,7 +31,7 @@ If you define a `-main` function, it will be called and passed any command-line 
   ...)
 ```
 
-You can use Boot's built-in arg specification macro to get parsing of named args and automatic --help generation as well:
+You can use Boot's [built-in arg specification macro](https://github.com/boot-clj/boot/wiki/Task-Options-DSL) to get parsing of named args and automatic --help generation as well:
 
 ```
 (require '[boot.cli :refer [defclifn]])
