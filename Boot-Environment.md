@@ -59,14 +59,12 @@ The function must, of course, return a valid env value.
 <dl>
   <dt><samp>:resource-paths</samp></dt>
   <dd>
-  A set of path strings. These paths will be on the classpath and the
-  files contained will be emitted as final artifacts.
+  A set of path strings. These paths will supply the content that will be on the classpath of the initial Fileset, and the files contained will marked with roles +INPUT,+OUTPUT and so be emitted as final artifacts.
   </dd>
 
   <dt><samp>:source-paths</samp></dt>
   <dd>
-  A set of path strings. These paths will be on the classpath but the files
-  contained will not be emitted as final artifacts.
+  A set of path strings. These paths will supply the content that will be on the classpath of the initial Fileset, and the files contained will be marked with roles +INPUT,-OUTPUT, so they may be used to generate output but will not themselves be emitted as final artifacts.
   </dd>
 
   <dt><samp>:asset-paths</samp></dt>
