@@ -1,4 +1,4 @@
-Here is what was required to get a command line application up with code reloading / uberjar creation without the infinite waiting between *builds*.
+The problem: When one wants to have an executable recompiled each time a source file is changed, the waiting required is practically immeasurable. AOT is the culprit and can be reduced to interfering with one's life by the folliwing means. The jist is to create a *shim* that acts as an entry point to your application. 
 
 The structure (upon completion):
 
@@ -40,14 +40,14 @@ And `main.clj`:
       (require 'foo.core)
       (apply (resolve 'foo.core/-main) args))
 
-The time consuming problem with building was *aot*. With the method just described, the *aot* task is only applied to `main.clj`. More from build.boot:
+The time consuming problem with building is *aot* if it is applied to the whole source tree. With the method just described, the *aot* task can only be applied to `main.clj`. More from build.boot:
 
     (task-options!
      aot {:namespace '#{foo.main}} ;; the only namespace touched
      jar {:main 'foo.main} ;; the entry point
     )
 
-Now, from the command line `boot aot uber jar target` will build the project. To be left with only project.jar in the `target` directory, add *sift*: `boot aot uber jar sift --include '\.jar$' target`.
+Now, from the command line `boot aot uber jar target` builds the project. To leave only project.jar in the `target` directory, add *sift*: `boot aot uber jar sift --include '\.jar$' target`.
 
 Or fashion a boot task:
 
