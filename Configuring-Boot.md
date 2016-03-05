@@ -27,7 +27,7 @@ Some interesting environment variables / system properties:
 *          `BOOT_CLOJURE_VERSION`       The version of Clojure boot will provide (1.6.0).
 *          `BOOT_HOME`                  Directory where boot stores global state (~/.boot).
 *          `BOOT_FILE`                  Build script name (build.boot).
-*          `BOOT_JVM_OPTIONS`           Specify [[JVM options|JVM Options]] (Unix/Linux/OSX only).
+*          `BOOT_JVM_OPTIONS`           Specify [[JVM options|JVM Options]] (Unix/Linux/OSX only). ([*note](#note-about-boot_jvm_options))
 *          `BOOT_LOCAL_REPO`            The local Maven repo path (~/.m2/repository).
 *          `BOOT_VERSION`               Specify the version of boot core to use.
 *          `BOOT_COLOR`                 Turn colorized output on or off
@@ -93,6 +93,10 @@ As described above, environment variables override settings in
 `.bootignore` controls construction of the initial boot-fileset.  Files matching the regexes in `.bootignore` will be excluded.  For example, to ignore emacs backup files, .bootignore should contain `.*~$`. To ignore transient emacs files, add `^\.#` and `/\.#`.
 
 The comment character is `#`.  The file should go in the project root directory.
+
+### Note about BOOT_JVM_OPTIONS
+
+Since `BOOT_JVM_OPTIONS` is used to launch the initial java process, it must be specified as a system environment variable (e.g. `export BOOT_JVM_OPTIONS=-client`), not in a boot.properties file.
 
 ### On CI servers
 
