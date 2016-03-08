@@ -13,17 +13,21 @@ the project.
  - [[Third-party|Community-Tasks]]
 - [[Tasks Options|Task-Options-DSL]] — How to add command line options to tasks.
 - [[Filesets]] — The immutable filesystem abstraction that tasks operate on.
+- [[Target Directory]]
 - [[Pods]] — Boot's classpath isolation mechanism.
 
 ## Documentation
 
 - [[Configuring Boot|Configuring-Boot]] &mdash; Configuring Boot itself, and your Clojure project.
 - [[Updating Boot|Keeping-Boot-Up-to-Date]] &mdash; Update boot, pin project to specific version of boot
+- [[Setting Clojure version|Setting Clojure version]]
 - [[JVM Options|JVM-Options]] &mdash; Faster startup, fix PermGen and heap space errors
 - [[S3 Repositories|S3-Repositories]] &mdash; Fetch dependencies from a private S3 repo
 - [[Scripts]] &mdash; Write self-contained, executable, shebang style scripts in Clojure
 - [[Task Writer's Guide]] &mdash; Conventions and idioms for task writers
+- [[Require inside Tasks|Run-time-requires-(within-task-definitions)]]
 - [[Boot for Leiningen Users]] &mdash; How to do lein profiles, etc. in boot
+- [[Boot in Leiningen Projects|Using Boot in a Leiningen Project]]>
 - [[Repl reloading]] &mdash; How to easily reload modified sources with repl
 - [[Repository Credentials and Deploying]] &mdash; Deploying artifacts with Boot and GPG setup.
 - [[Snippets]]
@@ -39,14 +43,17 @@ the project.
 
 - [[Community Tasks|Community-Tasks]]
 - [[Community Projects|Community-Projects]]
-- [[Blog Posts|Blog-Posts]]
+- [[Blog Posts]]
 
 ## Editor, IDE, and tool integration
 
+- [[For Emacs Users]]
 - [[For Vim Users]] &mdash; Vim setup, connect to boot REPL, etc.
+- [[For Cursive Users]]
 - [[Emacs Cider REPL|Cider-REPL]] &mdash; Use Emacs Cider middleware with boot's `repl` task
 - [[Emacs inf-clojure REPL|inf-clojure-REPL]] &mdash; Use inf-clojure with boot
 - [[Light Table REPL|Light-Table-REPL]] &mdash; Use boot with [Light Table](http://lighttable.com/)
+- [[Running Boot on CI systems]]
 
 ## Operating System Specific Guides
 
