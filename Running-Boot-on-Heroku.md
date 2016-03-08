@@ -13,6 +13,8 @@ Your Boot project should define `build` task which makes the project ready to ru
 web: java $JAVA_OPTS -jar target/app.jar
 ```
 
+Instead of creating uberjar, you could also call `boot` in your Procfile. This will result in smaller slug at cost of startup time.
+
 ## Challenges
 
 - All files from both the repository and from build will be included in Heroku slug
