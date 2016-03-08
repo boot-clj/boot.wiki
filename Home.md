@@ -54,6 +54,7 @@ the project.
 - [[Emacs inf-clojure REPL|inf-clojure-REPL]] &mdash; Use inf-clojure with boot
 - [[Light Table REPL|Light-Table-REPL]] &mdash; Use boot with [Light Table](http://lighttable.com/)
 - [[Running Boot on CI systems]]
+- [[Running Boot on Heroku]]
 
 ### Development
 
