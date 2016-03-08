@@ -8,7 +8,7 @@
      - Set `_JAVA_OPTIONS`
 
 **circle.yml**
-```clj
+```yml
 machine:
   java:
     version: oraclejdk8
