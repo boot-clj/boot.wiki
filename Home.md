@@ -55,8 +55,10 @@ the project.
 - [[Light Table REPL|Light-Table-REPL]] &mdash; Use boot with [Light Table](http://lighttable.com/)
 - [[Running Boot on CI systems]]
 
-## Operating System Specific Guides
+### Development
 
-- [[Using Boot on Windows]]
+- [[Windows-Development-Environment]]
+- [[Running on Windows]]
+
 
 [rc1]: https://github.com/boot-clj/boot/milestones/2.0.0-rc1
