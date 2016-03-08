@@ -49,6 +49,7 @@
 - [[Emacs inf-clojure REPL|inf-clojure-REPL]]
 - [[Light Table REPL|Light-Table-REPL]]
 - [[Running Boot on CI systems|Running-Boot-on-CI-systems]]
+- [[Running Boot on Heroku]]
 
 ### Development
 
