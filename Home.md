@@ -55,6 +55,7 @@ the project.
 - [[Light Table REPL|Light-Table-REPL]] &mdash; Use boot with [Light Table](http://lighttable.com/)
 - [[Running Boot on CI systems]]
 - [[Running Boot on Heroku]]
+- [[Running Boot on Atom]] &mdash; use boot with [Atom](http://atom.io/)
 
 ### Development
 
