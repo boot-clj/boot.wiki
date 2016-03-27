@@ -119,7 +119,7 @@ arguments.
 ## lein trampoline and boot pods
 
 At first glance, it seems like `lein trampoline` and boot's pods
-mechanism server a similar purpose. But really they serve very
+mechanism serve a similar purpose. But really they serve very
 distinct purposes. `lein trampoline` is an optimization lein uses to
 cache your project's classpath so that the lein program can do less
 work before starting the project JVM.
