@@ -4,7 +4,7 @@ To resolve private artifacts in S3, add the S3 wagon to `:wagons` and the privat
 
 ```clojure
 (set-env!
- :wagons       ''[[s3-wagon-private "1.1.2"]]
+ :wagons       ''[[s3-wagon-private "1.2.0"]]
  :repositories #(conj % '["private-repo" {:url "s3p://acme/repo/"
                                           :username "AKIA2489AE28488"
                                           :passphrase "98b0b104ca1211e19a6c"}])
