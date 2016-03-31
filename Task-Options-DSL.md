@@ -31,7 +31,7 @@ Options:
   -h, --help          Print this help info.
   -a, --a-option VAL  Set the option to VAL.
   -c, --counter       Increase the counter.
-  -e, --entry         An entrypoint symbol.
+  -e, --entry VAL     Set an entrypoint symbol to VAL.
   -f, --flag          Enable flag.
   -o, --o-option VAL  Set the other option to VAL.
 nil
