@@ -1,4 +1,10 @@
-When using [CIDER](https://github.com/clojure-emacs/cider) you want your REPL to use CIDER's middlewares, you'll have access to CIDER's advanced functionality like interactive debugging, doc/code lookup, etc. Here's how to do this:
+When using [CIDER](https://github.com/clojure-emacs/cider), you'll have access to CIDER's advanced functionality like interactive debugging, doc/code lookup, etc.
+
+Recent `boot` versions support this smoothly but note that for CIDER `>= 0.11.0` what follows is only necessary when calling `boot` from the command line: `C-c M-j` or `cider-jack-in` automatically inject the necessary dependencies.
+
+Another thing to notice is that recent versions of CIDER and `clj-refactor` take advantage of Clojure's reader conditionals and therefore [won't work](https://github.com/clojure-emacs/cider/issues/1652) unless you set `BOOT_CLOJURE_VERSION=1.7.0`.
+
+Here's how to do this:
 
 1. Make sure your version of boot is recent by running `boot -u`.**
 
