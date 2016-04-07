@@ -1,7 +1,9 @@
 # Snippets
 
 1. [Access a version string at runtime, from a jar](#access-a-version-string-at-runtime-from-a-jar)
-1. [Accessing test resources](#accessing-test-resources)
+2. [Accessing test resources](#accessing-test-resources)
+3. [Task environment conflicts](task-environment-conflicts)
+4. [Add previously resolved jar to the fileset](#add-previously-resolved-jar-to-the-fileset)
 
 ## Access a version string at runtime, from a jar
 
@@ -52,8 +54,10 @@ In lein, you just create a dev-resources directory for your testing resources. B
 
 
 ## Task environment conflicts
-Sometimes boot tasks have conflicts with your project. You can filter the dependencies that will be used on the pod using this:
 Source: Micha Niskin on Slack
+
+Sometimes boot tasks have conflicts with your project. You can filter the dependencies that will be used on the pod using this:
+
 ```clojure
 (defmacro with-env
   [env & body]
@@ -82,4 +86,27 @@ Project has deps that conflict with boot-jetty, so we filter all of those out wh
         (hoplon)
         (cljs)
         (with-deps [boot-jetty] (serve))))
+```
+
+## Add previously resolved jar to the fileset
+Source: Andrea Richiardi's [boot-cljs-src](https://github.com/Lambda-X/boot-cljs-src)
+
+The standard [`built-in/sift :add-jar`](https://github.com/boot-clj/boot/blob/master/doc/boot.task.built-in.md#sift) will fail when trying to resolve symbols that are not in the current env - not in `(:dependencies (get-env)`.
+
+But what if I want to explode a jar given its (already resolved) path? Say a transitive dependency obtained through [`pod/resolve-dependencies`](https://github.com/boot-clj/boot/blob/master/doc/boot.pod.md#resolve-dependencies). The following task will help you with that.
+
+```
+(core/deftask sift-jar
+  "Custom version of boot.task.built-in/sift :add-jar which accepts
+  a (previously resolved) jar file in input."
+  [j jar     PATH  str      "The path of the jar file."
+   i include MATCH #{regex} "The set of regexes that paths must match."
+   v invert        bool     "Invert the sense of matching."]
+
+  (core/with-pre-wrap fileset
+    (core/add-cached-resource fileset (digest/md5 jar)
+                              (partial pod/unpack-jar jar)
+                              :include (when-not invert include)
+                              :exclude (when invert include)
+                              :mergers pod/standard-jar-mergers)))
 ```
