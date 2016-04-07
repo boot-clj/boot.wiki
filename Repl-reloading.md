@@ -15,3 +15,16 @@ No files reloaded? Looks like they are not found by c.t.n.repl, or being more sp
 Then you can reload namespaces, no problems.
 
 Additionally, you can take a look at [system](https://github.com/danielsz/system), a library optimized for REPL reloading, built with Boot in mind. 
+
+## Problems with setting `refresh-dirs`
+
+The above method has an interesting side effect of refreshing the namespaces that are compiled for both Clojure and Clojurescript (e.g. cljc files) even if you're only using them through Clojurescript. For example, if you are using something like [mount](https://github.com/tolitius/mount/) on the client side, the `mount.core` namespace will get reloaded on the JVM - the code is in the same file! This is bad, as the namespace has state that you don't want to touch.
+
+As a workaround you might want to set the `refresh-dirs` exclusively to the sources that you actually need to reload:
+
+```clojure
+(apply tns/set-refresh-dirs
+  (map #(.getPath (io/file (System/getProperty "user.dir") %)) all-paths))
+```
+
+where `all-paths` is a set of sources/resources to refresh defined in your `build.boot`.
