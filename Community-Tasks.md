@@ -37,6 +37,7 @@ Please feel free to edit this page and add your tasks!
 | Hoplon Compiler                 | [hoplon/boot-hoplon](https://github.com/hoplon/boot-hoplon)    |
 | HTTP Server                     | [pandeiro/boot-http](https://github.com/pandeiro/boot-http)                  |
 | Hyphenate HTML                  | [deraen/boot-hyphenate](https://github.com/Deraen/boot-hyphenate)            |
+| Immutant WAR generation         | [immutant/boot-immutant](https://github.com/immutant/boot-immutant)          |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
 | Less Compiler                   | [deraen/less4clj (boot-less)](https://github.com/Deraen/less4clj)                      |
