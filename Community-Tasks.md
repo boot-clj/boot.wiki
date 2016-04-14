@@ -22,6 +22,7 @@ Please feel free to edit this page and add your tasks!
 | cljs.test runner with [Testem](https://github.com/airportyh/testem)    | [boot-cljs-test/testem-runner](https://github.com/boot-cljs-test/testem-runner) |
 | clojure.tools.namespace setup utility | [deraen/boot-ctn](https://github.com/Deraen/boot-ctn)                  |
 | Compatibility layer for environ | [weavejester/environ](https://github.com/weavejester/environ)  |
+| Confetti (static site toolkit) | [confetti-clj/confetti](https://github.com/confetti-clj/confetti) |
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
 | Criterium benchmarking tasks    | [tulos/boot-criterium](https://github.com/tulos/boot-criterium)              |
