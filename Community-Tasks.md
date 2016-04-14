@@ -29,6 +29,7 @@ Please feel free to edit this page and add your tasks!
 | Eclipse                         | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse)   |
 | Elastic Beanstalk               | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk)            |
 | Expectations test runner        | [seancorfield/boot-expectations](https://github.com/seancorfield/boot-expectations)            |
+| Fails (Learning from failures)  | [mobileink/boot-fails](https://github.com/mobileink/boot-fails) |
 | Figwheel                        | [aJchemist/boot-figwheel](https://github.com/aJchemist/boot-figwheel) |
 | Fingerprinting assets           | [pointslope/boot-fingerprint](https://github.com/pointslope/boot-fingerprint) |
 | Flyway migrations               | [mbuczko/boot-flyway](https://github.com/mbuczko/boot-flyway)                |
