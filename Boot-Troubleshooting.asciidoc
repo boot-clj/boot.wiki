@@ -30,7 +30,7 @@ Resolution:
 
 ==== Socket server
 
-Clojure 1.8 ships with a socket server. The official docs instruct users to set a java system property that the Clojure runtime will pick up at startup. If you try to do that (via `BOOT_JVM_OPTIONS`), the socket server will try to bind itself multiple times on the same port due to the fact that Boot launches multiple Clojure runtimes.  Hilarity and chaos will ensue. Please consider starting the socket server programmatically, via the [API](http://clojure.github.io/clojure/clojure.core-api.html#clojure.core.server/repl). 
+Clojure 1.8 ships with a socket server. The official docs instruct users to set a java system property that the Clojure runtime will pick up at startup. If you try to do that (via `BOOT_JVM_OPTIONS`), the socket server will try to bind itself multiple times on the same port due to the fact that Boot launches multiple Clojure runtimes.  Hilarity and chaos will ensue. Please consider starting the socket server programmatically, via the (API)[http://clojure.github.io/clojure/clojure.core-api.html#clojure.core.server/repl]. 
 
 ==== Why isn't `require` working in my pod?
 
