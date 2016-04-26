@@ -100,9 +100,8 @@ The most trivial equivalent of lein run is a very simple task.
 
 ```clojure
 (deftask run []
-  (with-pre-wrap fileset
-    (my.namespace/-main)
-    fileset))
+  (with-pass-thru _
+    (my.namespace/-main)))
 ```
 
 Obviously, you're not limited here to calling the `-main` function,
