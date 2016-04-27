@@ -99,6 +99,7 @@ boot show -e
 The most trivial equivalent of lein run is a very simple task.
 
 ```clojure
+(require 'my.namespace)
 (deftask run []
   (with-pass-thru _
     (my.namespace/-main)))
