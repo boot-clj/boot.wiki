@@ -23,7 +23,7 @@
 - [[Task Writer's Guide]]
 - [[Require inside Tasks|Run-time-requires-(within-task-definitions)]]
 - [[Boot for Leiningen Users]]
-- [[Boot in Leiningen Projects|Using Boot in a Leiningen Project]]>
+- [[Boot in Leiningen Projects|Using Boot in a Leiningen Project]]
 - [[Repl reloading]]
 - [[Repository Credentials and Deploying]]
 - [[Snippets]]
