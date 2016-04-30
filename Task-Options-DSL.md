@@ -245,7 +245,7 @@ vectors, or vectors of vectors.
 ```clojure
 (deftask foo
   "Does foo."
-  [f foo FOO=BAR {kw sym} "The foo option."
+  [f foo FOO=BAR {[kw sym]} "The foo option."
             ↑       ↑
             1       2
    ...
