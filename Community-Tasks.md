@@ -32,6 +32,7 @@ Please feel free to edit this page and add your tasks!
 | Elastic Beanstalk               | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk)            |
 | Expectations test runner        | [seancorfield/boot-expectations](https://github.com/seancorfield/boot-expectations)            |
 | Fails (Learning from failures)  | [mobileink/boot-fails](https://github.com/mobileink/boot-fails) |
+| Fast clojure.test runner        | [metosin/boot-alt-test](https://github.com/metosin/boot-alt-test) |
 | Figwheel                        | [aJchemist/boot-figwheel](https://github.com/aJchemist/boot-figwheel) |
 | Fingerprinting assets           | [pointslope/boot-fingerprint](https://github.com/pointslope/boot-fingerprint) |
 | Flyway migrations               | [mbuczko/boot-flyway](https://github.com/mbuczko/boot-flyway)                |
