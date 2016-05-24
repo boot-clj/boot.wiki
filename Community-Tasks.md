@@ -35,7 +35,7 @@ Please feel free to edit this page and add your tasks!
 | Fast clojure.test runner        | [metosin/boot-alt-test](https://github.com/metosin/boot-alt-test) |
 | Figwheel                        | [aJchemist/boot-figwheel](https://github.com/aJchemist/boot-figwheel) |
 | Fingerprinting assets           | [pointslope/boot-fingerprint](https://github.com/pointslope/boot-fingerprint) |
-| File Revisions (fingerprinting) | [mrmcc3/boot-rev](https://github.com/mrmcc3/boot-rev)
+| File Revisions (fingerprinting) | [mrmcc3/boot-rev](https://github.com/mrmcc3/boot-rev) |
 | Flyway migrations               | [mbuczko/boot-flyway](https://github.com/mbuczko/boot-flyway)                |
 | Garden CSS Compiler             | [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden)    |
 | Gzipping                        | [martinklepsch/boot-gzip](https://github.com/martinklepsch/boot-gzip)        |
