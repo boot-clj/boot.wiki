@@ -29,3 +29,15 @@ Project has deps that conflict with boot-jetty, so we filter all of those out wh
         (cljs)
         (with-deps [boot-jetty] (serve))))
 ```
+
+### Why env should be customizeable on a per-pod/per-task basis
+
+> **This is a discussion and not part of the documentation.**
+
+- Separate dependencies (other env parameters?) of frontend & backend
+
+**Possible solutions**
+
+- Implement dynamic var *env* that is used by `get-env`
+- Have an `--env` option that equally specifies what will be returned by `get-env`
+- ...
