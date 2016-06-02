@@ -89,7 +89,7 @@ Project has deps that conflict with boot-jetty, so we filter all of those out wh
 ```
 
 ## Add previously resolved jar to the fileset
-Source: Andrea Richiardi's [boot-cljs-src](https://github.com/Lambda-X/boot-cljs-src)
+Source: Andrea Richiardi's [boot-pack-source](https://github.com/Lambda-X/boot-pack-source)
 
 The standard [`built-in/sift :add-jar`](https://github.com/boot-clj/boot/blob/master/doc/boot.task.built-in.md#sift) will fail when trying to resolve symbols that are not in the current env - not in `(:dependencies (get-env)`.
 
