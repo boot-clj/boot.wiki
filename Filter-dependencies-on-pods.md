@@ -35,7 +35,7 @@ Project has deps that conflict with boot-jetty, so we filter all of those out wh
 > **This is a discussion and not part of the documentation.**
 
 - Separate dependencies (other env parameters?) of frontend & backend
-- [[AR](https://github.com/arichiardi)] Define dependencies (other env parameters?) at task execution time
+- [[AR](https://github.com/arichiardi)] Define dependencies (other env parameters?) at task creation time
   - Example: in order to supply deps to `boot-cljs`'s pod at the moment you need to call `set-env!` which is bad as it overrides the current `boot.user` env. [This](https://github.com/Lambda-X/lambone/blob/master/resources/leiningen/new/lambone/common/dev/boot.clj#L188) side effect should be avoided.
 
 **Possible solutions**
