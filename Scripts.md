@@ -41,6 +41,18 @@ You can use Boot's [built-in arg specification macro](https://github.com/boot-cl
   ...)
 ```
 
+In addition to the raw task `*opts*`, `defclifn` exports trailing-arguments bound to `*args*`:
+
+```
+(require '[boot.cli :refer [defclifn]])
+
+(defclifn -main
+  [a awesome bool "Whether you want this app to be awesome or not. (Default true)"]
+  (println "Named parameters " *opts*)
+  (println "List of arguments " *args*))
+```
+
+
 ## Calling boot tasks from the script
 
 ```clojure
