@@ -35,6 +35,9 @@ Project has deps that conflict with boot-jetty, so we filter all of those out wh
 > **This is a discussion and not part of the documentation.**
 
 - Separate dependencies (other env parameters?) of frontend & backend
+  - [[DM][DM]] Just had a bug that would have been avoided if I had this. One of my backend dependencies depended on a guava version incompatible with clojurescript.
+  - [[MS][MS]] You don't always want the same version of a dependency on the frontend and backend on a project.
+  
 - [[AR](https://github.com/arichiardi)] Define dependencies (other env parameters?) at task creation time
   - Example: in order to supply deps to `boot-cljs`'s pod at the moment you need to call `set-env!` which is bad as it overrides the current `boot.user` env. [This](https://github.com/Lambda-X/lambone/blob/master/resources/leiningen/new/lambone/common/dev/boot.clj#L188) side effect should be avoided.
 
@@ -43,3 +46,6 @@ Project has deps that conflict with boot-jetty, so we filter all of those out wh
 - Implement dynamic var *env* that is used by `get-env`
 - Have an `--env` option that equally specifies what will be returned by `get-env`
 - ...
+
+[DM]: https://github.com/SevereOverfl0w
+[MS]: https://github.com/malcolmsparks
