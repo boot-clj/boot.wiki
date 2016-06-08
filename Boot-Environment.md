@@ -100,7 +100,12 @@ The function must, of course, return a valid env value.
   </dd>
   <dt><samp>:exclusions</samp></dt>
   <dd>
+  <p>
   A vector of Maven ids to ignore globally when resolving transitive dependencies. Equivalent to adding an <code>:exclusions</code> key to every dependency.
+  </p>
+  <p>
+  <i>Note:</i> Setting <code>:exclusions</code> will exclude the dependencies plus any of their own transitive dependencies, unless another dependency pulls it in. For example if I have <code>[[foo/bar "1.2.3" :exclusions [foop/barp]] [baz/baf "2.3.4"]]</code> in my dependencies, and <code>baz/baf</code> has a transitive dependency on <code>foop/barp</code> you will get the version of <code>foop/barp</code> from there.
+  </p>
   </dd>
 
   <dt><samp>:repositories</samp></dt>
