@@ -1,4 +1,5 @@
-With Boot version 2.6.0-SNAPSHOT, windows 10 is now fully supported except for headless JS unit testing. https://github.com/crisptrutski/boot-cljs-test/issues/42
+With Boot version 2.6.0-SNAPSHOT, windows 10 is now fully.
+Even headless JS unit testing with phantomjs is now supported with crisptrutski/boot-cljs-test version 0.2.2-SNAPSHOT.
 
 First, I've been told that windows 10 fixes a lot of issues over previous releases. Of course, you still can't delete open files nor can you delete read-only files. And the file separator difference still crops up from time to time. But these are now handled. A number of changes have been made to support windows 10, the latest being Boot version 2.6.0-SNAPSHOT.
 
