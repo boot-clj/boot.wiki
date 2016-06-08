@@ -52,6 +52,7 @@ Please feel free to edit this page and add your tasks!
 | Middleman (JRuby) runner        | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middleman)          |
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
 | Multi line strings              | [tailrecursion/boot-multiline-str](https://github.com/tailrecursion/boot-multiline-str)                   |
+| Operations on files within the fileset (move, copy) | [dgellow/boot-files](https://github.com/dgellow/boot-files) |
 | Pack Sources                   | [replumb/boot-pack-source](https://github.com/Lambda-X/boot-pack-source)      |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
 | Rails Integration               | [jteneycke/rails-boot-reagent](https://github.com/jteneycke/rails-boot-reagent)         |
