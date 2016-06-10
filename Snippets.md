@@ -4,6 +4,7 @@
 2. [Accessing test resources](#accessing-test-resources)
 3. [Task environment conflicts](task-environment-conflicts)
 4. [Add previously resolved jar to the fileset](#add-previously-resolved-jar-to-the-fileset)
+5. [Check dependency conflicts](#check-dependency-conflicts)
 
 ## Access a version string at runtime, from a jar
 
@@ -43,7 +44,7 @@ Often it is desirable to print the version of the source used to build the jar. 
 
 In lein, you just create a dev-resources directory for your testing resources. Boot is almost as easy. Just as you need to add the source files you use for testing to the source-paths, you also need to add to the resource-paths:
 
-```
+``` clojure
 (deftask testing
   "Profile setup for running tests."
   []
@@ -95,7 +96,7 @@ The standard [`built-in/sift :add-jar`](https://github.com/boot-clj/boot/blob/ma
 
 But what if I want to explode a jar given its (already resolved) path? Say a transitive dependency obtained through [`pod/resolve-dependencies`](https://github.com/boot-clj/boot/blob/master/doc/boot.pod.md#resolve-dependencies). The following task will help you with that.
 
-```
+```clojure
 (core/deftask sift-jar
   "Custom version of boot.task.built-in/sift :add-jar which accepts
   a (previously resolved) jar file in input."
@@ -109,4 +110,23 @@ But what if I want to explode a jar given its (already resolved) path? Say a tra
                               :include (when-not invert include)
                               :exclude (when invert include)
                               :mergers pod/standard-jar-mergers)))
+```
+
+## Check dependency conflicts
+Source: Sean Corfield on Slack
+
+Be fussy about dependency conflicts. Throws an exception if any.
+
+```clojure
+(deftask check-conflicts
+  "Verify there are no dependency conflicts."
+  []
+  (with-pass-thru fs
+    (require '[boot.pedantic :as pedant])
+    (let [dep-conflicts (resolve 'pedant/dep-conflicts)]
+      (if-let [conflicts (not-empty (dep-conflicts pod/env))]
+        (throw (ex-info (str "Unresolved dependency conflicts. "
+                             "Use :exclusions to resolve them!")
+                        conflicts))
+        (println "\nVerified there are no dependency conflicts.")))))
 ```
