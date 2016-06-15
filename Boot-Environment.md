@@ -95,7 +95,7 @@ The function must, of course, return a valid env value.
   <p>A vector of Maven coordinates (<a href="https://github.com/cemerick/pomegranate/blob/pomegranate-0.3.0/src/main/clojure/cemerick/pomegranate/aether.clj#L628-L637">see pomegranate</a>).
   </p>
   <p>
-  <i>Note:</i> Boot will not automatically deal with non-jar files; you must explicitly indicate the type.  For example, for a zipfile dependency, add :extension "zip" to the coordinate vector.
+  <i>Note:</i> Boot will not automatically deal with non-jar files; you must explicitly indicate the type.  For example, for a zipfile dependency, add <code>:extension "zip"</code> to the coordinate vector.
   </p>
   </dd>
   <dt><samp>:exclusions</samp></dt>
