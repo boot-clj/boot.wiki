@@ -22,6 +22,7 @@ Please feel free to edit this page and add your tasks!
 | cljs.test runner with [doo](https://github.com/bensu/doo)    | [crisptrutski/boot-cljs-test](https://github.com/crisptrutski/boot-cljs-test) |
 | cljs.test runner with [Testem](https://github.com/airportyh/testem)    | [boot-cljs-test/testem-runner](https://github.com/boot-cljs-test/testem-runner) |
 | clojure.tools.namespace setup utility | [deraen/boot-ctn](https://github.com/Deraen/boot-ctn)                  |
+| Code reloading                  | [samestep/boot-refresh](https://github.com/samestep/boot-refresh)            |
 | Compatibility layer for environ | [weavejester/environ](https://github.com/weavejester/environ)  |
 | Confetti (static site toolkit) | [confetti-clj/confetti](https://github.com/confetti-clj/confetti) |
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
