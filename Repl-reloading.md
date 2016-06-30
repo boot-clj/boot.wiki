@@ -14,6 +14,8 @@ No files reloaded? Looks like they are not found by c.t.n.repl, or being more sp
 
 Then you can reload namespaces, no problems.
 
+If you'd like to incorporate this sort of reloading into your task pipeline during development, the third-party [boot-refresh](https://github.com/samestep/boot-refresh) library provides a Boot task wrapping the `refresh` function that automatically handles `set-refresh-dirs` and other tricky issues. You can then compose that task with the built-in [`watch`](https://github.com/boot-clj/boot/blob/master/doc/boot.task.built-in.md#watch) task to automatically reload your code as you change it..
+
 Additionally, you can take a look at [system](https://github.com/danielsz/system), a library optimized for REPL reloading, built with Boot in mind. 
 
 ## Problems with setting `refresh-dirs`
