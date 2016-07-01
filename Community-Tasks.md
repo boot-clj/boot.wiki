@@ -56,6 +56,7 @@ Please feel free to edit this page and add your tasks!
 | Operations on files within the fileset (move, copy) | [dgellow/boot-files](https://github.com/dgellow/boot-files) |
 | Pack Sources                   | [replumb/boot-pack-source](https://github.com/Lambda-X/boot-pack-source)      |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
+| (Sub)Process Execution          | [degree9/boot-exec](https://github.com/degree9/boot-exec)                    |
 | Rails Integration               | [jteneycke/rails-boot-reagent](https://github.com/jteneycke/rails-boot-reagent)         |
 | Ragtime migrations              | [mbuczko/boot-ragtime](https://github.com/mbuczko/boot-ragtime)              |
 | React Native                    | [mjmeintjes/boot-react-native](https://github.com/mjmeintjes/boot-react-native)              |
