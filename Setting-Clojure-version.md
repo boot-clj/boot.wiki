@@ -15,6 +15,8 @@ Clojure version**. Otherwise it is possible that your dependencies have transiti
 
 **Libraries** (including **Boot tasks**) shouldn't depend directly on a Clojure version. Instead, they should use `:scope "provided"` qualifier with a Clojure dependency. This qualifier makes the dependency non-transitive. Then the dependency works as a documentation about required Clojure version.
 
+The earliest version of Clojure supported by Boot is 1.6.0.
+
 ## Per project
 
 You can create the `boot.properties` file using following command:
