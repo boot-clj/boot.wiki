@@ -24,7 +24,7 @@ on the command line.
 Some interesting environment variables / system properties:
 
 *          `BOOT_AS_ROOT`               Set to 'yes' to allow boot to run as root.
-*          `BOOT_CLOJURE_VERSION`       The version of Clojure boot will provide (1.7.0).
+*          `BOOT_CLOJURE_VERSION`       The version of Clojure boot will provide (1.8.0).
 *          `BOOT_HOME`                  Directory where boot stores global state (~/.boot).
 *          `BOOT_FILE`                  Build script name (build.boot).
 *          `BOOT_JVM_OPTIONS`           Specify [[JVM options|JVM Options]] (Unix/Linux/OSX only). ([*note](#note-about-boot_jvm_options))
@@ -69,11 +69,10 @@ cat ~/.boot/boot.properties
 ```
 ```shell
 #http://boot-clj.com
-#Wed Dec 16 11:17:32 EST 2015
-BOOT_EMIT_TARGET=no
+#Wed Jul 13 12:54:08 PDT 2016
 BOOT_CLOJURE_NAME=org.clojure/clojure
-BOOT_CLOJURE_VERSION=1.7.0
-BOOT_VERSION=2.5.0
+BOOT_CLOJURE_VERSION=1.8.0
+BOOT_VERSION=2.6.0
 ```
 
 For example, you might want to downgrade `BOOT_VERSION`, or you might want
@@ -84,11 +83,13 @@ Alternatively, You could set an environment variable in your `~/.bashrc`
 file:
  
 ```shell 
-export BOOT_CLOJURE_VERSION=1.7.0-RC1
+export BOOT_CLOJURE_VERSION=1.9.0-alpha10
 ```
 
 As described above, environment variables override settings in
 `boot.properties` files.
+
+The earliest version of Clojure supported by Boot is 1.6.0.
 
 `.bootignore` controls construction of the initial boot-fileset.  Files matching the regexes in `.bootignore` will be excluded.  For example, to ignore emacs backup files, .bootignore should contain `.*~$`. To ignore transient emacs files, add `^\.#` and `/\.#`.
 
