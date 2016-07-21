@@ -28,8 +28,8 @@ Often it is desirable to print the version of the source used to build the jar. 
   (comp (pom :project 'my-project
              :version version)
         (add-version-txt)
-        (uber)
         (aot :namespace '#{my-project.core})
+        (uber)
         (jar :main 'my-project.core)))
 ```
 
