@@ -42,11 +42,11 @@ If your `require` is not top level, it will fire at runtime, but by then it will
 
 If you need that kind of dynamism you need to use `resolve`.  Add something like (let [f (resolve 'foo.bar/baz)], and then call `f` instead of `foo.bar/baz`.
 
-==== Watch Task not receiving filesystem events in Docker / Vagrant?
+==== Watch Task not working in Docker / Vagrant?
 
-*Scenario*: Changes made to a file mounted with Docker / Vagrant between the guest and host os via NFS filesystem events are not received correctly.
+*Scenario*: Changes made to a file mounted with Docker / Vagrant between the guest and host os via NFS; filesystem events are not received correctly.
 
-*Resolution*:  Use `rsync` in these environments, as NFS does not support inotify.
+*Resolution*:  Use `rsync` in these environments, as NFS does not support inotify. You may also wish to run a repl server in the guest os and connect to it from the host. 
 
 == pod probs
 
