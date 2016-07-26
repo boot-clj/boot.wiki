@@ -34,3 +34,23 @@ boot show -u
 And that should take care of it.
 
 Many thanks to the boot dev team for seeing this through. Not easy, as they are all nx geeks. :-)
+
+
+
+## Production builds
+
+If you want to build uberjars for your production environment, the current version of boot requires you to patch `uber`'s exclude pattern to support windows paths. Define a build task, for example like this:
+
+```
+(deftask build
+  "This is used for creating an optimized uberjar "
+  []
+  (comp
+   (aot :all true)
+   (uber :exclude #{#"(?i)^META-INF/[^/]*\.(MF|SF|RSA|DSA)$"
+                    #"(?i)^META-INF\\[^/]*\.(MF|SF|RSA|DSA)$"
+                    #"(?i)^META-INF/INDEX.LIST$"
+                    #"(?i)^META-INF\\INDEX.LIST$"})
+   (jar :main 'my.module.core)
+   (target)))
+```
