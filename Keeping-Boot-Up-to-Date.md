@@ -8,25 +8,14 @@ To see which version of boot you're running:
 $ boot -V
 ```
 ```
-#https://github.com/boot-clj/boot
-#Wed May 27 14:17:16 EDT 2015
-BOOT_CLOJURE_VERSION=1.6.0
-BOOT_VERSION=2.0.0
-#App version: 2.0.0
+#http://boot-clj.com
+#Wed Aug 10 23:06:24 EDT 2016
+BOOT_CLOJURE_NAME=org.clojure/clojure
+BOOT_CLOJURE_VERSION=1.8.0
+BOOT_VERSION=2.6.0
 ```
 
-The output of this command will tell you which version of the core libraries boot is currently using, and which version of Clojure. If for some reason you want to see which version of the executable you have you can do:
-
-```bash
-$ boot |head -3
-```
-```
-Boot App Version: 2.0.0
-Boot Lib Version: 2.0.0
-Clojure Version:  1.6.0
-```
-
-The `Boot App Version` indicates the version of the boot executable.
+The output of this command will tell you which version of the core libraries boot is currently using, and which version of Clojure.
 
 ### Updating Boot
 
@@ -36,54 +25,41 @@ You can have boot fetch and use the latest release version of the core libraries
 $ boot -u
 ```
 ```
-#https://github.com/boot-clj/boot
-#Tue Nov 04 09:36:04 EST 2014
-BOOT_CLOJURE_VERSION=1.6.0
-BOOT_VERSION=2.0.0-pre14
+#http://boot-clj.com
+#Wed Aug 10 23:06:24 EDT 2016
+BOOT_CLOJURE_NAME=org.clojure/clojure
+BOOT_CLOJURE_VERSION=1.8.0
+BOOT_VERSION=2.6.0
 ```
 
-or you can go with the latest (unstable) snapshot versions:
-
-```bash
-$ BOOT_CHANNEL=DEV boot -u
-```
-```
-#https://github.com/boot-clj/boot
-#Tue Nov 04 09:36:04 EST 2014
-BOOT_CLOJURE_VERSION=1.6.0
-BOOT_VERSION=2.0.0-pre15-SNAPSHOT
-```
-
-### Set Version on the Command Line
-
-You can also use environment variables to control which version of core libraries and/or Clojure boot uses:
+or you can go with the latest (unstable) snapshot version:
 
 ```bash
-$ BOOT_VERSION=2.0.0-pre14 BOOT_CLOJURE_VERSION=1.7.0-alpha1 boot my-task other-task
+$ boot -U
+```
+```
+#http://boot-clj.com
+#Wed Aug 10 23:06:24 EDT 2016
+BOOT_CLOJURE_NAME=org.clojure/clojure
+BOOT_CLOJURE_VERSION=1.8.0
+BOOT_VERSION=2.7.0-SNAPSHOT
 ```
 
-This can be used to globally set the default version of boot (if you want to downgrade to a previous version, for instance):
+### Set Default Boot Version
+
+You can use environment variables to control which version of core libraries and/or Clojure boot uses:
 
 ```bash
-$ BOOT_VERSION=2.0.0-pre11 boot -u
+$ BOOT_VERSION=2.6.0 BOOT_CLOJURE_VERSION=1.8.0 boot my-task other-task
 ```
-```
-#https://github.com/boot-clj/boot
-#Tue Nov 04 09:36:04 EST 2014
-BOOT_CLOJURE_VERSION=1.6.0
-BOOT_VERSION=2.0.0-pre11
-```
+
+or you can edit your `$BOOT_HOME/boot.properties` file (`$BOOT_HOME` is `~/.boot` by default).
 
 ### Pin Project to Specific Boot Version
 
-You can also specify which version of the core libraries and Clojure boot will use by creating a `boot.properties` file in the project directory. To pin the project to the current versions:
+You can also specify which version of the core libraries and Clojure boot will use when you build a
+specific project by creating a `boot.properties` file in the project directory. To pin the project to the current versions:
 
 ```bash
 $ boot -V > boot.properties
-``` 
-
-or to a specific version, as above:
-
-```bash
-BOOT_VERSION=2.0.0-pre11 boot -V > boot.properties
 ```
