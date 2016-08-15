@@ -14,3 +14,15 @@ To resolve private artifacts in S3, add the S3 wagon to `:wagons` and the privat
 This loads `acme/s3library` JAR from the S3 repository.  By `conj`-ing the new repository into `:repositories` we retain Maven Central, Clojars, and whatever other repositories were previously added.
 
 > **Note:** The `:username` and `:passphrase` keys in the repository settings correspond to the AWS account access and secret keys, respectively.
+
+| wagon  | explict creds | system property creds | role creds |
+|--------+---------------+-----------------------+------------|
+| priv   | conveys       | no                    | no         |
+| spring | conveys       | conveys               | conveys    |
+
+```clojure
+:wagons #(conj % '[org.springframework.build/aws-maven "5.0.0.RELEASE"
+                    :schemes {"s3"
+                              (fn []
+                                (org.springframework.build.aws.maven.SimpleStorageServiceWagon.)) }])
+```
