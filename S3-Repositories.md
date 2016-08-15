@@ -16,7 +16,7 @@ This loads `acme/s3library` JAR from the S3 repository.  By `conj`-ing the new r
 > **Note:** The `:username` and `:passphrase` keys in the repository settings correspond to the AWS account access and secret keys, respectively.
 
 | wagon  | explict creds | system property creds | role creds |
-|========|===============|=======================|============|
+|--------|---------------|-----------------------|------------|
 | priv   | conveys       | no                    | no         |
 | spring | conveys       | conveys               | conveys    |
 
