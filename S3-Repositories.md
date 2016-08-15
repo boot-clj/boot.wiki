@@ -20,6 +20,14 @@ This loads `acme/s3library` JAR from the S3 repository.  By `conj`-ing the new r
 | priv   | conveys       | no                    | no         |
 | spring | conveys       | conveys               | conveys    |
 
+where _priv_ is:
+
+```clojure
+:wagons '[[s3-wagon-private "1.2.0"]]
+```
+
+and _spring_ is:
+
 ```clojure
 :wagons #(conj % '[org.springframework.build/aws-maven "5.0.0.RELEASE"
                     :schemes {"s3"
