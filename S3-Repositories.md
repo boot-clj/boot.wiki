@@ -35,5 +35,5 @@ and _spring_ is:
 :wagons #(conj % '[org.springframework.build/aws-maven "5.0.0.RELEASE"
                     :schemes {"s3"
                               (fn []
-                                (org.springframework.build.aws.maven.SimpleStorageServiceWagon.)) }])
+                                (org.springframework.build.aws.maven.SimpleStorageServiceWagon.))}])
 ```
