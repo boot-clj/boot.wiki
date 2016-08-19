@@ -1,7 +1,7 @@
 Cursive requires a `project.clj` file to infer some important information. Adding a `lein-generate` task as the one below can generate a `project.clj` file on the fly so Cursive knows what to do. And since you will need to use this task in all of your Cursive projects, it works best if you add the following code to your `profile.boot` file.
 
 ```clojure
-(defn- generate-lein-project-file! [& {:keys [keep-project] :or {:keep-project true}}]
+(defn- generate-lein-project-file! [& {:keys [keep-project] :or {keep-project true}}]
   (require 'clojure.java.io)
   (let [pfile ((resolve 'clojure.java.io/file) "project.clj")
         ; Only works when pom options are set using task-options!
