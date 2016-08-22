@@ -12,7 +12,8 @@ Cursive requires a `project.clj` file to infer some important information. Addin
                  (prop :url :url)
                  (prop :license :license)
                  (prop :description :description)
-                 [:dependencies (get-env :dependencies)
+                 [:dependencies (conj (get-env :dependencies)
+                                      ['boot/core "2.6.0" :scope "compile"])
                   :repositories (get-env :repositories)
                   :source-paths (vec (concat (get-env :source-paths)
                                              (get-env :resource-paths)))]))
@@ -32,3 +33,5 @@ Cursive requires a `project.clj` file to infer some important information. Addin
 ```
 
 ([source](https://github.com/darong-mean/todomvc/blob/568b07ad4787fd147a7e7856e030916d6eba15a4/build.boot#L52))
+
+(also, see following issue: https://github.com/cursive-ide/cursive/issues/692#issuecomment-241375336)
