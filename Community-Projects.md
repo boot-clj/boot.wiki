@@ -14,3 +14,4 @@
 | CLJS tutorials using boot | [magomimmo/modern-cljs](https://github.com/magomimmo/modern-cljs) |
 | Rocking Clojure/Script app state |[tolitius/mount](https://github.com/tolitius/mount)|
 | Where all configuration properties converge |[tolitius/cprop](https://github.com/tolitius/cprop)|
+| Minimal code to run ClojureScript in Boot |[clojure-china/minimal-cljs](https://github.com/clojure-china/minimal-cljs)|
