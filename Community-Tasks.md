@@ -42,6 +42,8 @@ Please feel free to edit this page and add your tasks!
 | File Revisions (fingerprinting) | [mrmcc3/boot-rev](https://github.com/mrmcc3/boot-rev) |
 | Flyway migrations               | [mbuczko/boot-flyway](https://github.com/mbuczko/boot-flyway)                |
 | Garden CSS Compiler             | [martinklepsch/boot-garden](https://github.com/martinklepsch/boot-garden)    |
+|
+| Git                             | [degree9/boot-semgit](https://github.com/degree9/boot-semgit)                |
 | Google Protobuf Protoc          | [aJchemist/boot-protobuf](https://github.com/aJchemist/boot-protobuf) |
 | Gzipping                        | [martinklepsch/boot-gzip](https://github.com/martinklepsch/boot-gzip)        |
 | Hoplon Compiler                 | [hoplon/boot-hoplon](https://github.com/hoplon/boot-hoplon)    |
