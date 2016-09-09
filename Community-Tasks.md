@@ -4,13 +4,11 @@ Please feel free to edit this page and add your tasks!
 
 | Description                     | Link                                                                         |
 |---------------------------------|------------------------------------------------------------------------------|
-| Anybar notifications            | [tonsky/boot-anybar](https://github.com/tonsky/boot-anybar)                  |
-| Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)              
-|  
+| Anybar notifications            | [tonsky/boot-anybar](https://github.com/tonsky/boot-anybar)                  
+| Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)               
 | Atomizer (Compile atomic CSS)   | [zaeny/boot-atomizer](https://github.com/azizzaeny/boot-atomizer)  
-|  
-| Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  |
-| Bookmarklets                    | [adzerk-oss/boot-bookmarklet](https://github.com/adzerk-oss/boot-bookmarklet)  |
+| Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  
+| Bookmarklets                    | [adzerk-oss/boot-bookmarklet](https://github.com/adzerk-oss/boot-bookmarklet)  
 | Boot shell                      | [danielsz/boot-shell](https://github.com/danielsz/boot-shell)                |  
 | Bower                           | [degree9/boot-bower](https://github.com/degree9/boot-bower)                  |  
 | Build Info                      | [mbuczko/boot-build-info](https://github.com/mbuczko/boot-build-info)        |  
@@ -53,6 +51,7 @@ Please feel free to edit this page and add your tasks!
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
 | Less Compiler                   | [deraen/less4clj (boot-less)](https://github.com/Deraen/less4clj)                      |
 | LiveReload.js task              | [deraen/boot-livereload](https://github.com/Deraen/boot-livereload) 
+| Marginalia                      | [francesco-bracchi/boot-marginalia](https://github.com/francesco-bracchi/boot-marginalia)
 | Maven interop                   | [andrewmed/boot-maven-interop](https://github.com/andrewmed/boot-maven-interop)
 | Medusa (namespace dependency graphs) | [Hendrick/boot-medusa](https://github.com/Hendrick/boot-medusa)         |
 | Middleman (JRuby) runner        | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middleman)          |
