@@ -34,4 +34,7 @@ and _spring_ is:
 ```clojure
 :wagons #(conj % '[org.springframework.build/aws-maven "5.0.0.RELEASE"
                     :schemes {"s3" (fn [] (org.springframework.build.aws.maven.SimpleStorageServiceWagon.))}])
+
+;; Repository definition for the above:
+:repositories #(conj % '["my-s3-repo" {:url "s3://my-bucket/releases/"}])
 ```
