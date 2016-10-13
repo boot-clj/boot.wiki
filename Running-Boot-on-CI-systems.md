@@ -26,6 +26,8 @@ dependencies:
     - boot run-tests
   cache_directories:
     - "~/bin"
+    - "~/.m2"
+    - "~/.boot/cache"
 test:
   override:
     # Nothing to run here
