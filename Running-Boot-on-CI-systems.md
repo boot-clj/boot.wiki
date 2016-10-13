@@ -27,7 +27,9 @@ dependencies:
   cache_directories:
     - "~/bin"
     - "~/.m2"
-    - "~/.boot/cache"
+    - "~/.boot/cache/bin"
+    - "~/.boot/cache/lib"
+
 test:
   override:
     # Nothing to run here
