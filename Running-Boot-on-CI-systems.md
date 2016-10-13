@@ -36,6 +36,14 @@ test:
     - echo 1
 ```
 
+You could also define a `deps` task in your `build.boot`:
+
+```
+(deftask deps [])
+```
+
+and run `boot deps` and `boot test` in the dependencies and tests section overrides, respectively.
+
 # Travis
 
 ```yml
