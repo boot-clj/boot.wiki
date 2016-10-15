@@ -29,7 +29,7 @@ Cursive requires a `project.clj` file to infer some important information. Addin
    to the generated `project.clj` file by specifying a `:lein` key in the boot
    environment whose value is a map of keys-value pairs to add to `project.clj`."
  []
- (generate-lein-project-file! :keep-project true))
+ (with-pass-thru fs (generate-lein-project-file! :keep-project true)))
 ```
 
 ([source](https://github.com/darong-mean/todomvc/blob/568b07ad4787fd147a7e7856e030916d6eba15a4/build.boot#L52))
