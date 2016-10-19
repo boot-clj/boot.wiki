@@ -4,8 +4,19 @@ On Unix machines JVM options are set via the `BOOT_JVM_OPTIONS` environment vari
 export BOOT_JVM_OPTIONS='-Xmx2g -client'
 ```
 
+### Windows
+
 If you're using the `boot.exe` executable for Windows you must create a `boot.l4j.ini` file
 containing your desired options as described in [the launch4j documentation](http://launch4j.sourceforge.net/docs.html#Additional_jvm_options).
+
+For example in case you'd like to start boot for remote debugging in Windows, you can create this `boot.l4j.ini`: 
+
+```ini
+-agentlib:jdwp=transport=dt_socket,address=localhost:5005,server=y,suspend=n
+# -Xmx1024m 
+# -Xms512m 
+# -XX:MaxPermSize=600m
+```
 
 ## Faster Startup
 
