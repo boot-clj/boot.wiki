@@ -9,7 +9,7 @@ export BOOT_JVM_OPTIONS='-Xmx2g -client'
 If you're using the `boot.exe` executable for Windows you must create a `boot.l4j.ini` file
 containing your desired options as described in [the launch4j documentation](http://launch4j.sourceforge.net/docs.html#Additional_jvm_options).
 
-For example in case you'd like to start boot for remote debugging in Windows, you can create this `boot.l4j.ini`: 
+For example in case you'd like to start boot for remote debugging on Windows, you can create this `boot.l4j.ini`: 
 
 ```ini
 -agentlib:jdwp=transport=dt_socket,address=localhost:5005,server=y,suspend=n
