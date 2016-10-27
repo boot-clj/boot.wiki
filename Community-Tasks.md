@@ -77,5 +77,6 @@ Please feel free to edit this page and add your tasks!
 | Templates (Boot new)            | [seancorfield/boot-new](https://github.com/seancorfield/boot-new)            |
 | Templating with [StringTemplate](http://www.stringtemplate.org/) | [adzerk-oss/boot-template](https://github.com/adzerk-oss/boot-template)                      |
 | Update dependencies             | [leblowl/boot-syu](https://github.com/leblowl/boot-syu)                      |
+| UglifyJS2 minification          | [nha/boot-uglify](https://github.com/nha/boot-uglify)                      |
 | Visual notifications            | [jeluard/boot-notify](https://github.com/jeluard/boot-notify)                |
 | Yeti compiler                   | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti)              |
