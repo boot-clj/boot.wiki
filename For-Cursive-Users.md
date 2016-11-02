@@ -1,4 +1,20 @@
-Cursive requires a `project.clj` file to infer some important information. Adding a `lein-generate` task as the one below can generate a `project.clj` file on the fly so Cursive knows what to do. And since you will need to use this task in all of your Cursive projects, it works best if you add the following code to your `profile.boot` file.
+Cursive's Leiningen support requires a `project.clj` file to be able to discover dependencies
+so it can resolve symbols in your source code.
+
+To make sure your `build.boot` dependencies are kept in sync with what Cursive sees,
+it's recommended to just regenerate the `project.clj` every time `boot` starts.
+
+The simplest way to do that is to use the `boot.lein/generate` boot task from the
+[`[onetom/boot-lein-generate]`](https://github.com/onetom/boot-lein-generate) micro-library.
+
+There is a reference project showcasing all this: https://github.com/onetom/hoplon-layouts
+
+For further information, follow the related Cursive github issue:
+https://github.com/cursive-ide/cursive/issues/692#issuecomment-257907140
+
+## The original solution
+
+Adding a `lein-generate` task as the one below can generate a `project.clj` file on the fly so Cursive knows what to do. And since you will need to use this task in all of your Cursive projects, it works best if you add the following code to your `profile.boot` file.
 
 ```clojure
 (defn- generate-lein-project-file! [& {:keys [keep-project] :or {keep-project true}}]
@@ -33,5 +49,3 @@ Cursive requires a `project.clj` file to infer some important information. Addin
 ```
 
 ([source](https://github.com/darong-mean/todomvc/blob/568b07ad4787fd147a7e7856e030916d6eba15a4/build.boot#L52))
-
-(also, see following issue: https://github.com/cursive-ide/cursive/issues/692#issuecomment-241375336)
