@@ -4,6 +4,7 @@
 |---------------------------|------|
 | Example ClojureScript Project | [adzerk/boot-cljs-example](https://github.com/adzerk/boot-cljs-example/) |
 | CLJS Application Template | [martinklepsch/tenzing](https://github.com/martinklepsch/tenzing)|
+| NodeJS + ClojureScript + Boot starter kit |[specious/clojurescript-nodejs-starter-kit](https://github.com/specious/clojurescript-nodejs-starter-kit)|
 | Example project for Cljs/Om | [Deraen/saapas](https://github.com/Deraen/saapas)|
 | AOT and Uberjar example | [adzerk/boot-uberjar-example](https://github.com/adzerk/boot-uberjar-example)|
 | War example | [micha/boot-war-example](https://github.com/micha/boot-war-example)
@@ -14,4 +15,4 @@
 | CLJS tutorials using boot | [magomimmo/modern-cljs](https://github.com/magomimmo/modern-cljs) |
 | Rocking Clojure/Script app state |[tolitius/mount](https://github.com/tolitius/mount)|
 | Where all configuration properties converge |[tolitius/cprop](https://github.com/tolitius/cprop)|
-| Minimal code to run ClojureScript in Boot |[clojure-china/minimal-cljs](https://github.com/clojure-china/minimal-cljs)|
+| Minimal code to run ClojureScript in Boot |[clojure-china/minimal-cljs](https://github.com/clojurechina/minimal-cljs)|
