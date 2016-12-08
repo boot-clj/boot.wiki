@@ -95,6 +95,24 @@ The earliest version of Clojure supported by Boot is 1.6.0.
 
 The comment character is `#`.  The file should go in the project root directory.
 
+### Configuring stack trace display
+
+Boot uses [pretty](https://github.com/AvisoNovate/pretty) to print exceptions and stack traces.  As of Boot 2.7.0, pretty prints stack traces "upside down".  That is, the root exception appears at the top of the stack trace instead of at the bottom.  To restore the old stack frame printing order, you can add this to your `$BOOT_HOME/.profile.boot` (normally `~/.boot/profile.boot`):
+
+```clojure
+(alter-var-root
+ #'boot.from.io.aviso.exception/*traditional*
+ (constantly true))
+```
+
+Boot 2.7.0 offers finer-grained control of the formatting and coloring of exceptions.  For example, to print exception messages in a normal font instead of italics, you could add this to your `~/.boot/profile.boot`:
+
+```clojure
+(alter-var-root
+ #'boot.from.io.aviso.exception/*fonts*
+ assoc :message boot.from.io.aviso.ansi/white-font)
+```
+
 ### Note about BOOT_JVM_OPTIONS
 
 Since `BOOT_JVM_OPTIONS` is used to launch the initial java process, it must be specified as a system environment variable (e.g. `export BOOT_JVM_OPTIONS=-client`), not in a boot.properties file.
