@@ -110,7 +110,7 @@ and you can pick an arbitrary namespace. If you want to pass arguments
 to your main function, boot actually provides a nice benefit over lein
 by providing a very nice [DSL for declaring task options][task-dsl].
 Thus you can now move your argument parsing code out of your library
-code and into the `boot.build` file. Of course that doesn't help you
+code and into the `build.boot` file. Of course that doesn't help you
 if you want to distribute a standalone jar that takes command-line
 arguments.
 
