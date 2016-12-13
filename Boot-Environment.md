@@ -162,6 +162,6 @@ The function must, of course, return a valid env value.
 
   <dt><samp>:checkouts</samp></dt>
   <dd>
-  Add checkout dependency (eg.  <code>foo/bar:1.2.3</code>).
+  Add dependencies to be considered "checkout dependencies". Format is the same as for <code>:dependencies</code> (eg.  <code>[foo/bar 1.2.3]</code> in <code>build.boot</code>). When a dependency is added using the checkout option it's jar in your local Maven repository will be checked for changes and if the jar is updated it will replace the old jar on the Classpath. Most of the time <code>:checkouts</code> are used in conjunction with running <code>boot watch build-jar</code> (or equivalent) in the checked out project to install new jars as the code is changed.
   </dd>
 </dl>
