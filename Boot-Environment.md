@@ -159,4 +159,9 @@ The function must, of course, return a valid env value.
   <dd>
   Set the debouncing interval (milliseconds) for syncing files from project directories into the boot-managed temporary directories in the fileset. The default is 10. Increasing this may help when there are many files and other processes are editing them in parallel.
   </dd>
+
+  <dt><samp>:checkouts</samp></dt>
+  <dd>
+  Add checkout dependency (eg.  <code>foo/bar:1.2.3</code>).
+  </dd>
 </dl>
