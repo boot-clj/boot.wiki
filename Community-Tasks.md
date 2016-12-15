@@ -53,6 +53,7 @@ Please feel free to edit this page and add your tasks!
 | LiveReload.js task              | [deraen/boot-livereload](https://github.com/Deraen/boot-livereload) 
 | Marginalia                      | [francesco-bracchi/boot-marginalia](https://github.com/francesco-bracchi/boot-marginalia)
 | Maven interop                   | [andrewmed/boot-maven-interop](https://github.com/andrewmed/boot-maven-interop)
+| Maven wrapper                   | [big-solutions/boot-mvn](https://github.com/big-solutions/boot-mvn)
 | Medusa (namespace dependency graphs) | [Hendrick/boot-medusa](https://github.com/Hendrick/boot-medusa)         |
 | Middleman (JRuby) runner        | [jgdavey/boot-middleman](https://github.com/jgdavey/boot-middleman)          |
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
