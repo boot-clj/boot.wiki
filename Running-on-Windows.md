@@ -1,4 +1,4 @@
-With Boot version 2.6.0-SNAPSHOT, windows 10 is now fully.
+With Boot version 2.6.0-SNAPSHOT, windows 10 is now fully supported.
 Even headless JS unit testing with phantomjs is now supported with crisptrutski/boot-cljs-test version 0.2.2-SNAPSHOT.
 
 First, I've been told that windows 10 fixes a lot of issues over previous releases. Of course, you still can't delete open files nor can you delete read-only files. And the file separator difference still crops up from time to time. But these are now handled. A number of changes have been made to support windows 10, the latest being Boot version 2.6.0-SNAPSHOT.
@@ -13,13 +13,13 @@ BOOT_CLOJURE_VERSION=1.8.0
 BOOT_VERSION=2.6.0-SNAPSHOT
 ```
 
-You will also need to add a parameter to serve in your dev task defined in build.boot, like so:
+You will also need to add a parameter to the `serve` task, like so:
 
 ```
 (serve :port 8000 :init-params {"org.eclipse.jetty.servlet.Default.useFileMappedBuffer" "false"})
 ```
 
-Now there is one additional requirement when writing cljs or cljc code for web workers. Do not use compiler optimization none (the default). But I believe everything else works. So again in the dev task of your build.boot file, you will want to add an optimization parameter like this:
+Now there is one additional requirement when writing cljs or cljc code for web workers. Do not use compiler optimization none (the default). But I believe everything else works. So again whenever you call the `cljs` task, you will want to add an optimization parameter like this:
 
 ```
 (cljs :optimizations :simple)
