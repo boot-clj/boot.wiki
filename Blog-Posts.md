@@ -8,6 +8,7 @@
 |[Boot-new](http://seancorfield.github.io/blog/2016/02/02/boot-new/)|[Sean Corfield]|
 |[Getting Leiningen feature-parity in Boot](https://blog.juxt.pro/posts/boot-parity.html)|[David Humphreys]|
 |[Clojurescript Boot Live-Reload Weasel Vim-Fireplace Piggieback](https://adambard.com/blog/clojurescript-boot-fireplace/)|[Adam Bard]|
+|[How boot solved our FTP problem](http://ingesolvoll.github.io/2016/12/26/how-boot-solved-our-ftp-upload-problem.html)|[Inge Solvoll]|
 
 ## 2015
 
@@ -36,3 +37,4 @@
 [Anatoly Polinsky]: http://www.dotkam.com/
 [Michiel Borkent]: https://twitter.com/borkdude
 [Sean Corfield]: https://twitter.com/seancorfield
+[Inge Solvoll]: http://ingesolvoll.github.io/
