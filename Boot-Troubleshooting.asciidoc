@@ -67,7 +67,7 @@ Pods sometimes behave in surprising ways.
 $ boot -v build
 ```
 In the REPL you use it like this (1-3, increasing verbosity):
-```
+```clojure
 (reset! boot.util/*verbosity* 2) (boot (build))
 ```
 
