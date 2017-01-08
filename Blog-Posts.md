@@ -16,6 +16,7 @@
 |---|---|
 |[The Story of Booting Mount](http://www.dotkam.com/2015/12/22/the-story-of-booting-mount/)|[Anatoly Polinsky]|
 |[Throwing together a weekend project with boot-clj](http://adambard.com/blog/throwing-together-worldclassifiedlist/)|[Adam Bard]|
+|[Using Datomic Pro with Boot](http://www.zephyrizing.net/blog/2015/08/01/using-datomic-pro-with-boot/)|[Geoff Shannon]|
 |[Migrating a Leiningen Project to Boot](http://blog.michielborkent.nl/blog/2015/06/06/from-leiningen-to-boot/)|[Michiel Borkent]|
 |[My first time using boot over leiningen](http://adambard.com/blog/i-finally-get-boot/)|[Adam Bard]|
 |[Advanced Boot Scripting](https://lionfacelemonface.wordpress.com/2015/04/11/advanced-boot-scripting/)|[Josh Johnson]
@@ -38,3 +39,4 @@
 [Michiel Borkent]: https://twitter.com/borkdude
 [Sean Corfield]: https://twitter.com/seancorfield
 [Inge Solvoll]: http://ingesolvoll.github.io/
+[Geoff Shannon]: https://github.com/RadicalZephyr
