@@ -1,4 +1,4 @@
-## Tasks for Boot 2 by the Community
+## Tasks and utilities for Boot 2 by the Community
 
 Please feel free to edit this page and add your tasks!
 
@@ -8,7 +8,8 @@ Please feel free to edit this page and add your tasks!
 | Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)               
 | Atomizer (Compile atomic CSS)   | [zaeny/boot-atomizer](https://github.com/azizzaeny/boot-atomizer)  
 | Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  
-| Bookmarklets                    | [adzerk-oss/boot-bookmarklet](https://github.com/adzerk-oss/boot-bookmarklet)  
+| Bookmarklets                    | [adzerk-oss/boot-bookmarklet](https://github.com/adzerk-oss/boot-bookmarklet)
+| Boot-bundle                     | [boot-bundle](https://github.com/borkdude/boot-bundle)  
 | Boot shell                      | [danielsz/boot-shell](https://github.com/danielsz/boot-shell)                |  
 | Bower                           | [degree9/boot-bower](https://github.com/degree9/boot-bower)                  |  
 | Build Info                      | [mbuczko/boot-build-info](https://github.com/mbuczko/boot-build-info)        |  
