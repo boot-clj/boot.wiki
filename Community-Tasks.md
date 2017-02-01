@@ -21,6 +21,7 @@ Please feel free to edit this page and add your tasks!
 | Clojurescript Compiler          | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs)                      |
 | ClojureScript Live-Reload       | [adzerk/boot-reload](https://github.com/adzerk/boot-reload)                  |
 | Clojurescript REPL              | [adzerk/boot-cljs-repl](https://github.com/adzerk/boot-cljs-repl)            |
+| Clojurescript Figwheel Reload   | [powerlaces/boot-figreload](https://github.com/boot-clj/boot-figreload)      |
 | clojure.test runner             | [adzerk/boot-test](https://github.com/adzerk/boot-test)                      |
 | cljs.test runner with [doo](https://github.com/bensu/doo)    | [crisptrutski/boot-cljs-test](https://github.com/crisptrutski/boot-cljs-test) |
 | cljs.test runner with [Testem](https://github.com/airportyh/testem)    | [boot-cljs-test/testem-runner](https://github.com/boot-cljs-test/testem-runner) |
