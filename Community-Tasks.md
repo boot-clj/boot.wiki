@@ -33,6 +33,8 @@ Please feel free to edit this page and add your tasks!
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
 | Criterium benchmarking tasks    | [tulos/boot-criterium](https://github.com/tulos/boot-criterium)              |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
+| Dependency size analyzer        | [metosin/boot-deps-size](https://github.com/metosin/boot-deps-size)
+|          
 | Eclipse                         | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse)   |
 | Elastic Beanstalk               | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk)            |
 | Expectations test runner        | [seancorfield/boot-expectations](https://github.com/seancorfield/boot-expectations)            |
@@ -48,6 +50,7 @@ Please feel free to edit this page and add your tasks!
 | Gzipping                        | [martinklepsch/boot-gzip](https://github.com/martinklepsch/boot-gzip)        |
 | Hoplon Compiler                 | [hoplon/boot-hoplon](https://github.com/hoplon/boot-hoplon)    |
 | HTTP Server                     | [pandeiro/boot-http](https://github.com/pandeiro/boot-http)                  |
+| HTTP Server                     | [metosin/boot-alt-http](https://github.com/metosin/boot-alt-http)                  |
 | Hyphenate HTML                  | [deraen/boot-hyphenate](https://github.com/Deraen/boot-hyphenate)            |
 | Immutant WAR generation         | [immutant/boot-immutant](https://github.com/immutant/boot-immutant)          |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
