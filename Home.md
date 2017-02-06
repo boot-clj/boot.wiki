@@ -27,7 +27,7 @@ the project.
 - [[Task Writer's Guide]] &mdash; Conventions and idioms for task writers
 - [[Require inside Tasks|Run-time-requires-(within-task-definitions)]]
 - [[Boot for Leiningen Users]] &mdash; How to do lein profiles, etc. in boot
-- [[Boot in Leiningen Projects|Using Boot in a Leiningen Project]]>
+- [[Boot in Leiningen Projects|Using Boot in a Leiningen Project]]
 - [[Repl reloading]] &mdash; How to easily reload modified sources with repl
 - [[Repository Credentials and Deploying]] &mdash; Deploying artifacts with Boot and GPG setup.
 - [[Securing Boot For Locked-Down Environments]] &mdash; Best practices guide.
