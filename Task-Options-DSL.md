@@ -80,8 +80,11 @@ that can be called with either keyword arguments or command-line arguments as
 strings. Boot exploits this property of tasks when pipelines are created on
 the command line.
 
-> **Note:** Tasks take _only_ keyword arguments / command line options. They
-> do not take positional parameters.
+> **Note:** Prior to version 2.7.0 tasks only took keyword arguments / command 
+> line options.  The support for [positional parameters] is rudimentary and has 
+> a few gotchas (see below).  In general, prefer using keyword arguments.
+
+[positional parameters]: #positional-parameters
 
 As with `defn`, arguments in `deftask` are declared in an arglist vector. The
 arglist for `deftask` is not, however, a simple vector of binding forms; it is
@@ -118,6 +121,53 @@ Additionally, a function that will print the task usage help info is bound to
   (if-not bar
     (do (boot.util/fail "The -b/--bar option is required!") (*usage*))
     ...
+```
+
+### Positional Parameters
+
+Tasks can also take positional parameters. These cannot be declared in
+the argument vector and they will all be collected into a sequence
+bound to `*args*`.
+
+``` clojure
+(deftask print-args []
+  (prn *args*)
+  identity)
+
+(boot (print-args "1" "2" "3"))
+;; ("1" "2" "3")
+```
+
+Passing non-string parameters is possible, but currently (2017-02-08)
+requires a bit of a hack. The string `--` is used to signal the end of
+the keyword arguments to the parser.
+
+``` clojure
+(boot (print-args "--" 1 2 3))
+;; (1 2 3)
+```
+
+You can also pass positional arguments from the command line. Note
+that all values will be strings and there's some extra syntax needed.
+You must wrap the entire task in `[]` so boot doesn't interpret the
+positional args as a list of task names.
+
+``` shell
+$ boot [ print-args 1 2 3 ]
+;; ("1" "2" "3")
+```
+
+#### Passing flag-like positional arguments
+
+One common usage of positional arguments is passing arguments through
+to something else, like the `-main` function of a namespace. If these
+arguments contain things that look like boot flags (i.e. they start
+with a `-`), you need to use the `--` separator so boot doesn't throw
+an error when it encounters an unrecognized flag.
+
+``` shell
+$ boot [ print-args -- --pass-through=args 2 3 -f ]
+;; ("--pass-through=args" "2" "3" "-f")
 ```
 
 <a name="optargs"></a>
