@@ -3,7 +3,7 @@ Boot Troubleshooting
 
 ==== The notorious  "No reader function for tag object" exception
 
-May happen if you try to access something external from within a pod.  Only forms that can be printed with pr-str and read via read-string can pass betwen pods.  That's why you see that exception.  You want to pass in the string path to the java.io.File object, not the object itself; i.e. pass `~(.getPath tgt)` instead of `~tgt`.  The test it must pass is `(= tgt (read-string (pr-str tgt)))`
+May happen if you try to access something external from within a pod.  Only forms that can be printed with pr-str and read via read-string can pass between pods.  That's why you see that exception.  You want to pass in the string path to the java.io.File object, not the object itself; i.e. pass `~(.getPath tgt)` instead of `~tgt`.  The test it must pass is `(= tgt (read-string (pr-str tgt)))`
 
 This is due to the way Clojure works; interfaces and classes are created dynamically at runtime, so two clojure runtimes can't understand each other's clojure things.  Remember that pods are runtimes.
 
