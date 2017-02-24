@@ -4,17 +4,19 @@ Please feel free to edit this page and add your tasks!
 
 | Description                     | Link                                                                         |
 |---------------------------------|------------------------------------------------------------------------------|
-| Anybar notifications            | [tonsky/boot-anybar](https://github.com/tonsky/boot-anybar)                  
-| Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)               
-| Atomizer (Compile atomic CSS)   | [zaeny/boot-atomizer](https://github.com/azizzaeny/boot-atomizer)  
-| Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  
-| AWS Lambda deploy and utilities | [mhjort/clj-lambda-utils](https://github.com/mhjort/clj-lambda-utils)
-| Bookmarklets                    | [adzerk-oss/boot-bookmarklet](https://github.com/adzerk-oss/boot-bookmarklet)
-| Boot-bundle                     | [boot-bundle](https://github.com/borkdude/boot-bundle)  
+| Anybar notifications            | [tonsky/boot-anybar](https://github.com/tonsky/boot-anybar)                  |
+| Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)              |
+| Atomizer (Compile atomic CSS)   | [zaeny/boot-atomizer](https://github.com/azizzaeny/boot-atomizer)            |
+| Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  |
+| AWS S3 Bucket Uploads           | [tailrecursion/boot-bucket](https://github.com/tailrecursion/boot-bucket)    |
+| AWS Cloudfront Invalidation     | [tailrecursion/boot-front](https://github.com/tailrecursion/boot-front)      |
+| AWS Lambda deploy and utilities | [mhjort/clj-lambda-utils](https://github.com/mhjort/clj-lambda-utils)        |
+| Bookmarklets                    | [adzerk-oss/boot-bookmarklet](https://github.com/adzerk-oss/boot-bookmarklet)|
+| Boot-bundle                     | [boot-bundle](https://github.com/borkdude/boot-bundle)                       |
 | Boot shell                      | [danielsz/boot-shell](https://github.com/danielsz/boot-shell)                |  
 | Bower                           | [degree9/boot-bower](https://github.com/degree9/boot-bower)                  |  
 | Build Info                      | [mbuczko/boot-build-info](https://github.com/mbuczko/boot-build-info)        |  
-| Checks Clojure/Script Code      | [tolitius/boot-check](https://github.com/tolitius/boot-check)                  |  
+| Checks Clojure/Script Code      | [tolitius/boot-check](https://github.com/tolitius/boot-check)                | 
 | CLJSJS helpers                  | [cljsjs/boot-cljsjs](https://github.com/cljsjs/boot-cljsjs)                  |
 | Cljx Compiler                   | [deraen/boot-cljx](https://github.com/Deraen/boot-cljx)                      |
 | Clojars Helper                  | [adzerk/bootlaces](https://github.com/adzerk/bootlaces)                      |
@@ -32,6 +34,7 @@ Please feel free to edit this page and add your tasks!
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
 | Criterium benchmarking tasks    | [tulos/boot-criterium](https://github.com/tulos/boot-criterium)              |
+| Datomic                         | [tailrecursion/boot-datomic](https://github.com/tailrecursion/boot-datomic)  |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
 | Dependency size analyzer        | [metosin/boot-deps-size](https://github.com/metosin/boot-deps-size) |          
 | Eclipse                         | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse)   |
@@ -54,6 +57,7 @@ Please feel free to edit this page and add your tasks!
 | Immutant WAR generation         | [immutant/boot-immutant](https://github.com/immutant/boot-immutant)          |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
+| Jetty                           | [tailrecursion/jetty](https://github.com/tailrecursion/boot-jetty)           |
 | Less Compiler                   | [deraen/less4clj (boot-less)](https://github.com/Deraen/less4clj)                      |
 | LiveReload.js task              | [deraen/boot-livereload](https://github.com/Deraen/boot-livereload) 
 | Marginalia                      | [francesco-bracchi/boot-marginalia](https://github.com/francesco-bracchi/boot-marginalia)
@@ -81,6 +85,7 @@ Please feel free to edit this page and add your tasks!
 | Standalone executable builder   | [adzerk-oss/boot-jar2bin](https://github.com/adzerk-oss/boot-jar2bin)        |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
 | Static site generator           | [hashobject/perun](https://github.com/hashobject/perun)                      |
+| Static Webserver                | [tailrecursion/boot-static](https://github.com/tailrecursion/boot-static)    |
 | Templates (Boot new)            | [seancorfield/boot-new](https://github.com/seancorfield/boot-new)            |
 | Templating with [StringTemplate](http://www.stringtemplate.org/) | [adzerk-oss/boot-template](https://github.com/adzerk-oss/boot-template)                      |
 | Update dependencies             | [leblowl/boot-syu](https://github.com/leblowl/boot-syu)                      |
