@@ -1,4 +1,4 @@
-## Tasks and utilities for Boot 2 by the Community
+## Tasks and utilities for Boot by the Community
 
 Please feel free to edit this page and add your tasks!
 
@@ -36,7 +36,8 @@ Please feel free to edit this page and add your tasks!
 | Criterium benchmarking tasks    | [tulos/boot-criterium](https://github.com/tulos/boot-criterium)              |
 | Datomic                         | [tailrecursion/boot-datomic](https://github.com/tailrecursion/boot-datomic)  |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
-| Dependency size analyzer        | [metosin/boot-deps-size](https://github.com/metosin/boot-deps-size) |          
+| Dependency size analyzer        | [metosin/boot-deps-size](https://github.com/metosin/boot-deps-size) |
+| DynamoDB (local)                | [arichiardi/boot-dynamodb](https://github.com/arichiardi/boot-dynamodb) |
 | Eclipse                         | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse)   |
 | Elastic Beanstalk               | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk)            |
 | Expectations test runner        | [seancorfield/boot-expectations](https://github.com/seancorfield/boot-expectations)            |
