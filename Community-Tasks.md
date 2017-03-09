@@ -76,7 +76,8 @@ Please feel free to edit this page and add your tasks!
 | Rails Integration               | [jteneycke/rails-boot-reagent](https://github.com/jteneycke/rails-boot-reagent)         |
 | Ragtime migrations              | [mbuczko/boot-ragtime](https://github.com/mbuczko/boot-ragtime)              |
 | React Native                    | [mjmeintjes/boot-react-native](https://github.com/mjmeintjes/boot-react-native)              |
-| Restart Shell Commands         | [mathias/boot-restart](https://github.com/mathias/boot-restart)              |
+| Reset Development System        | [codebeige/boot-reset](https://github.com/codebeige/boot-reset)              |
+| Restart Shell Commands          | [mathias/boot-restart](https://github.com/mathias/boot-restart)              |
 | Runit                           | [danielsz/boot-runit](https://github.com/danielsz/boot-runit)                |
 | S3 Uploading                    | [hashobject/boot-s3](https://github.com/hashobject/boot-s3)                  |
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
