@@ -130,3 +130,27 @@ Be fussy about dependency conflicts. Throws an exception if any.
                         conflicts))
         (println "\nVerified there are no dependency conflicts.")))))
 ```
+
+## Re-use a built-in task name
+
+The tasks in boot.task.built-in are automatically included in the `boot.user` namespace. As
+a result, re-using one of these task names results in an error.
+
+For example, if you try to define a task called `repl`, you will see the following exception:
+
+```
+java.lang.IllegalStateException: repl already refers to: #'boot.task.built-in/repl in namespace: boot.user
+```
+
+The solution is to remove the binding from the namespace before defining the task.
+
+```clojure
+(ns-unmap 'boot.user 'repl)
+(require '[boot.task.built-in])
+
+(deftask repl []
+  (comp
+   (with-pass-thru _
+     (println "it works"))
+   (boot.task.built-in/repl)))
+```
