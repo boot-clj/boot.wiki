@@ -135,7 +135,7 @@ Be fussy about dependency conflicts. Throws an exception if any.
 ## Re-using a built-in task name
 
 The tasks in boot.task.built-in are automatically included in the `boot.user` namespace. As
-a result, re-using one of these task names results in an error.
+a result, re-using one of these task names in your `build.boot` results in an error.
 
 For example, if you try to define a task called `repl`, you will see the following exception:
 
