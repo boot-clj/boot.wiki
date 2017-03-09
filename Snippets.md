@@ -5,6 +5,7 @@
 3. [Task environment conflicts](task-environment-conflicts)
 4. [Add previously resolved jar to the fileset](#add-previously-resolved-jar-to-the-fileset)
 5. [Check dependency conflicts](#check-dependency-conflicts)
+6. [Re-using a built-in task name](#re-using-a-built-in-task-name)
 
 ## Access a version string at runtime, from a jar
 
