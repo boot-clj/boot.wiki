@@ -131,7 +131,7 @@ Be fussy about dependency conflicts. Throws an exception if any.
         (println "\nVerified there are no dependency conflicts.")))))
 ```
 
-## Re-use a built-in task name
+## Re-using a built-in task name
 
 The tasks in boot.task.built-in are automatically included in the `boot.user` namespace. As
 a result, re-using one of these task names results in an error.
