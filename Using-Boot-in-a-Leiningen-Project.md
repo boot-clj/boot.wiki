@@ -7,7 +7,7 @@ If you want to override settings make sure you do so after calling the `from-lei
 
 ```clojure
 (def boot-version
-  (get (boot.App/config) "BOOT_VERSION" "2.5.5"))
+  (get (boot.App/config) "BOOT_VERSION" "2.7.1"))
 
 (deftask from-lein
   "Use project.clj as source of truth as far as possible"
@@ -18,8 +18,8 @@ If you want to override settings make sure you do so after calling the `from-lei
     (merge-env! :repositories (:repositories lein-proj))
     (set-env!
       :certificates   (:certificates lein-proj)
-      :source-paths   (or (:source-paths lein-proj) #{"src"})
-      :resource-paths (or (:resource-paths lein-proj) #{"resources"})
+      :source-paths   (or (into #{} (:source-paths lein-proj)) #{"src"})
+      :resource-paths (or (into #{} (:resource-paths lein-proj)) #{"resources"})
       :dependencies   (into (:dependencies lein-proj)
                             `[[boot/core ~boot-version   :scope "provided"]
                               [adzerk/bootlaces "0.1.13" :scope "test"]]))
