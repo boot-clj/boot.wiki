@@ -73,17 +73,18 @@ Please feel free to edit this page and add your tasks!
 | Node Package Manager (NPM)      | [degree9/boot-npm](https://github.com/degree9/boot-npm)                           | Pack Sources                    | [replumb/boot-pack-source](https://github.com/Lambda-X/boot-pack-source)      |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
 | (Sub)Process Execution          | [degree9/boot-exec](https://github.com/degree9/boot-exec)                    |
-| Rails Integration               | [jteneycke/rails-boot-reagent](https://github.com/jteneycke/rails-boot-reagent)         |
+| Rails Integration               | [jteneycke/rails-boot-reagent](https://github.com/jteneycke/rails-boot-reagent) |
 | Ragtime migrations              | [mbuczko/boot-ragtime](https://github.com/mbuczko/boot-ragtime)              |
-| React Native                    | [mjmeintjes/boot-react-native](https://github.com/mjmeintjes/boot-react-native)              |
+| React Native                    | [mjmeintjes/boot-react-native](https://github.com/mjmeintjes/boot-react-native) |
 | Reset Development System        | [codebeige/boot-reset](https://github.com/codebeige/boot-reset)              |
 | Restart Shell Commands          | [mathias/boot-restart](https://github.com/mathias/boot-restart)              |
 | Runit                           | [danielsz/boot-runit](https://github.com/danielsz/boot-runit)                |
 | S3 Uploading                    | [hashobject/boot-s3](https://github.com/hashobject/boot-s3)                  |
 | Sass Compiler                   | [mathias/boot-sassc](https://github.com/mathias/boot-sassc)                  |
-| Sass compiler (libsass)         | [deraen/sass4clj (boot-sass)](https://github.com/Deraen/sass4clj)                      |
+| Sass compiler (libsass)         | [deraen/sass4clj (boot-sass)](https://github.com/Deraen/sass4clj)            |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
 | Semantic Versioning             | [degree9/boot-semver](https://github.com/degree9/boot-semver)                |
+| Speclj Test Runner              | [radicalzephyr/boot-speclj](https://github.com/RadicalZephyr/boot-speclj)    |
 | Standalone executable builder   | [adzerk-oss/boot-jar2bin](https://github.com/adzerk-oss/boot-jar2bin)        |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
 | Static site generator           | [hashobject/perun](https://github.com/hashobject/perun)                      |
@@ -91,6 +92,6 @@ Please feel free to edit this page and add your tasks!
 | Templates (Boot new)            | [seancorfield/boot-new](https://github.com/seancorfield/boot-new)            |
 | Templating with [StringTemplate](http://www.stringtemplate.org/) | [adzerk-oss/boot-template](https://github.com/adzerk-oss/boot-template)                      |
 | Update dependencies             | [leblowl/boot-syu](https://github.com/leblowl/boot-syu)                      |
-| UglifyJS2 minification          | [nha/boot-uglify](https://github.com/nha/boot-uglify)                      |
+| UglifyJS2 minification          | [nha/boot-uglify](https://github.com/nha/boot-uglify)                        |
 | Visual notifications            | [jeluard/boot-notify](https://github.com/jeluard/boot-notify)                |
 | Yeti compiler                   | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti)              |
