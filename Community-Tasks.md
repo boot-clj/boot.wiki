@@ -94,4 +94,5 @@ Please feel free to edit this page and add your tasks!
 | Update dependencies             | [leblowl/boot-syu](https://github.com/leblowl/boot-syu)                      |
 | UglifyJS2 minification          | [nha/boot-uglify](https://github.com/nha/boot-uglify)                        |
 | Visual notifications            | [jeluard/boot-notify](https://github.com/jeluard/boot-notify)                |
+| Wrapper shell script generator  | [radicalzephyr/boot-shrink-wrap](https://github.com/radicalzephyr/boot-shrink-wrap) |
 | Yeti compiler                   | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti)              |
