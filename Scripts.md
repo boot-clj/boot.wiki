@@ -2,7 +2,7 @@ It's possible to create self-contained, executable Clojure scripts that can brin
 
 Put this into a file called `lunarlander`:
 
-```clj
+```clojure
 #!/usr/bin/env boot
 
 (set-env! :dependencies ''[[alandipert/hyperturbo "1.0.0"]])
@@ -26,14 +26,14 @@ Run the script:
 
 If you define a `-main` function, it will be called and passed any command-line arguments.
 
-```
+```clojure
 (defn -main [& args]
   ...)
 ```
 
 You can use Boot's [built-in arg specification macro](https://github.com/boot-clj/boot/wiki/Task-Options-DSL) to get parsing of named args and automatic --help generation as well:
 
-```
+```clojure
 (require '[boot.cli :refer [defclifn]])
 
 (defclifn -main
@@ -43,7 +43,7 @@ You can use Boot's [built-in arg specification macro](https://github.com/boot-cl
 
 In addition to the raw task `*opts*`, `defclifn` exports trailing-arguments bound to `*args*`:
 
-```
+```clojure
 (require '[boot.cli :refer [defclifn]])
 
 (defclifn -main
