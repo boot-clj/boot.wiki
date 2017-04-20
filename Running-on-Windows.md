@@ -54,3 +54,12 @@ If you want to build uberjars for your production environment, the current versi
    (jar :main 'my.module.core)
    (target)))
 ```
+
+
+## Emacs on Windows 10
+
+Emacs uses actual files to lock a file for a user, so to avoid the watch task running too often, disable emacs lockfiles.
+Add to you spacemacs/user-config function or emacs config file the following:
+```
+(setq create-lockfiles nil) 
+```
