@@ -59,6 +59,7 @@ Please feel free to edit this page and add your tasks!
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
 | Jetty                           | [tailrecursion/jetty](https://github.com/tailrecursion/boot-jetty)           |
+| Kotlin compiler                 | [daveyarwood/boot-kotlin](https://github.com/daveyarwood/boot-kotlin)
 | Less Compiler                   | [deraen/less4clj (boot-less)](https://github.com/Deraen/less4clj)                      |
 | LiveReload.js task              | [deraen/boot-livereload](https://github.com/Deraen/boot-livereload) 
 | Marginalia                      | [francesco-bracchi/boot-marginalia](https://github.com/francesco-bracchi/boot-marginalia)
