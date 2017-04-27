@@ -170,9 +170,9 @@ You could write one:
 (deftask null-task
   "Does nothing."
   []
-  (fn [next-task]
-    (fn [fileset]
-      (next-task fileset))))
+  (fn null-middleware [next-handler]
+    (fn null-handler [fileset]
+      (next-handler fileset))))
 ```
 
 Conveniently enough, there already is such a thing: `(null-task)` evaluates to
