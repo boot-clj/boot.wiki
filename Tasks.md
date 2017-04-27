@@ -37,7 +37,7 @@ What's so great about this setup?
   further composed, etc.
 
 * **Handlers are decoupled from each other:** the only communication between
-  handlers occurrs via immutable request/response maps. A handler neither
+  handlers occurs via immutable request/response maps. A handler neither
   knows nor cares what the next handler in the stack does or how it operates.
 
 ### Boot Task Model
@@ -101,12 +101,16 @@ From top to bottom:
    can be added to the fileset to obtain a new immutable fileset object, which
    can then be committed to disk and passed to the next handler in the pipeline.
 
+   In the diagram, the handlers execute left to right, terminating with the
+   boot handler.
+
 5. **Final artifacts emitted** – The boot handler copies artifacts from the
    fileset into the [[target directory]], removing any stale artifacts that may be
    present there from a previous build. The fileset is then returned back up
    the stack.
 
-6. **Middleware post-processing** – Finally, as the fileset percolates back up
+6. **Middleware post-processing** – After the boot handler executes, the
+   stack unwinds. As the fileset percolates back up
    through the middleware layers, each handler has an opportunity to perform
    side effects, if applicable.
 
