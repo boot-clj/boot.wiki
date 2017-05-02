@@ -34,7 +34,7 @@ Please feel free to edit this page and add your tasks!
 | Copy files                      | [cpmcdaniel/boot-copy](https://github.com/cpmcdaniel/boot-copy)              |
 | core.typed runner               | [zilti/boot-typed](https://bitbucket.org/zilti/boot-typed)                   |
 | Criterium benchmarking tasks    | [tulos/boot-criterium](https://github.com/tulos/boot-criterium)              |
-| Cucumber tests runner           | [boot-cucumber](https://github.com/vonrosen/boot-cucumber)                   |
+| Cucumber tests runner           | [vonrosen/boot-cucumber](https://github.com/vonrosen/boot-cucumber)                   |
 | Datomic                         | [tailrecursion/boot-datomic](https://github.com/tailrecursion/boot-datomic)  |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
 | Dependency size analyzer        | [metosin/boot-deps-size](https://github.com/metosin/boot-deps-size) |
