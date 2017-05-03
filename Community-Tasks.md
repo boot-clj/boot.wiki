@@ -71,9 +71,9 @@ Please feel free to edit this page and add your tasks!
 | midje runner                    | [zilti/boot-midje](https://bitbucket.org/zilti/boot-midje)                   |
 | Multi line strings              | [tailrecursion/boot-multiline-str](https://github.com/tailrecursion/boot-multiline-str)                   |
 | Operations on files within the fileset (move, copy) | [dgellow/boot-files](https://github.com/dgellow/boot-files) |
-| NiFi (Apache)                   | [big-solutions/boot-nifi](https://github.com/big-solutions/boot-nifi) 
-| Node Package Manager (NPM)      | [degree9/boot-npm](https://github.com/degree9/boot-npm)                      |     | Node.js Wrapper                 | [degree9/boot-nodejs](https://github.com/degree9/boot-nodejs)                |
-| Pack Sources                    | [replumb/boot-pack-source](https://github.com/Lambda-X/boot-pack-source)     |
+| NiFi (Apache)                   | [big-solutions/boot-nifi](https://github.com/big-solutions/boot-nifi)        |
+| Node.js Wrapper                 | [degree9/boot-nodejs](https://github.com/degree9/boot-nodejs)                |
+| Node Package Manager (NPM)      | [degree9/boot-npm](https://github.com/degree9/boot-npm)                      |     | Pack Sources                    | [replumb/boot-pack-source](https://github.com/Lambda-X/boot-pack-source)     |
 | POM dependencies                | [cpmcdaniel/boot-with-pom](https://github.com/cpmcdaniel/boot-with-pom)      |
 | (Sub)Process Execution          | [degree9/boot-exec](https://github.com/degree9/boot-exec)                    |
 | Rails Integration               | [jteneycke/rails-boot-reagent](https://github.com/jteneycke/rails-boot-reagent) |
