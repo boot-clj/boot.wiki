@@ -16,6 +16,8 @@ Please feel free to edit this page and add your tasks!
 | Boot shell                      | [danielsz/boot-shell](https://github.com/danielsz/boot-shell)                |  
 | Bower                           | [degree9/boot-bower](https://github.com/degree9/boot-bower)                  |  
 | Build Info                      | [mbuczko/boot-build-info](https://github.com/mbuczko/boot-build-info)        |  
+| Certificaat                     | [danielsz/certificaat](https://github.com/danielsz/certificaat)
+|
 | Checks Clojure/Script Code      | [tolitius/boot-check](https://github.com/tolitius/boot-check)                | 
 | CLJSJS helpers                  | [cljsjs/boot-cljsjs](https://github.com/cljsjs/boot-cljsjs)                  |
 | Cljx Compiler                   | [deraen/boot-cljx](https://github.com/Deraen/boot-cljx)                      |
