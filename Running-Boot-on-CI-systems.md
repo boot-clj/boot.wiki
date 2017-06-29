@@ -2,6 +2,8 @@
 
 [CircleCI v2](https://circleci.com/docs/2.0/language-clojure/) uses Docker containers to run the tasks. This can result in faster builds and also lifts some limits of the previous environment, like problems in managing caching and inotify watch limits that have caused problems with Boot.
 
+This example uses [Clojure docker image](https://hub.docker.com/_/clojure/) which provides OpenJDK 8.
+
 ```
 version: 2
 jobs:
