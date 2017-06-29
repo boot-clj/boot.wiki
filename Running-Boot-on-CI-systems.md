@@ -1,3 +1,29 @@
+# CircleCI v2
+
+[CircleCI v2](https://circleci.com/docs/2.0/language-clojure/) uses Docker containers to run the tasks. This can result in faster builds and also lifts some limits of the previous environment, like problems in managing caching and inotify watch limits that have caused problems with Boot.
+
+```
+version: 2
+jobs:
+  build:
+    working_directory: ~/project
+    docker:
+      - image: clojure:boot-2.7.1-alpine
+    steps:
+      - checkout
+      - restore_cache:
+          key: project-{{checksum "boot.properties" }}-{{ checksum "build.boot" }}
+      - run: boot test
+      - save_cache:
+          paths:
+            - ~/.m2
+            - ~/.boot/cache/lib
+            - ~/.boot/cache/bin
+          key: project-{{checksum "boot.properties" }}-{{ checksum "build.boot" }}
+    environment:
+      BOOT_JVM_OPTIONS: "-Xms512m -Xmx1024m"
+```
+
 # CircleCI
 
 **Challenges**
@@ -46,32 +72,6 @@ You could also define a `deps` task in your `build.boot`:
 ```
 
 and run `boot deps` and `boot test` in the dependencies and tests section overrides, respectively.
-
-# CircleCI v2
-
-[CircleCI v2](https://circleci.com/docs/2.0/language-clojure/) uses Docker containers to run the tasks. This can result in faster builds and also lifts some limits of previous environment, like inotify watch limits that have caused problems with Boot.
-
-```
-version: 2
-jobs:
-  build:
-    working_directory: ~/project
-    docker:
-      - image: clojure:boot-2.7.1-alpine
-    steps:
-      - checkout
-      - restore_cache:
-          key: project-{{checksum "boot.properties" }}-{{ checksum "build.boot" }}
-      - run: boot test
-      - save_cache:
-          paths:
-            - ~/.m2
-            - ~/.boot/cache/lib
-            - ~/.boot/cache/bin
-          key: project-{{checksum "boot.properties" }}-{{ checksum "build.boot" }}
-    environment:
-      BOOT_JVM_OPTIONS: "-Xms512m -Xmx1024m"
-```
 
 # Travis
 
