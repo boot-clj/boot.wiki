@@ -39,6 +39,7 @@ Please feel free to edit this page and add your tasks!
 | Datomic                         | [tailrecursion/boot-datomic](https://github.com/tailrecursion/boot-datomic)  |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
 | Dependency size analyzer        | [metosin/boot-deps-size](https://github.com/metosin/boot-deps-size) |
+| Download files                  | [manenko/boot-download](https://github.com/manenko/boot-download) |
 | DynamoDB (local)                | [arichiardi/boot-dynamodb](https://github.com/arichiardi/boot-dynamodb) |
 | Eclipse                         | [dsann/dsann-boot-eclipse](https://github.com/davesann/dsann-boot-eclipse)   |
 | Elastic Beanstalk               | [adzerk/boot-beanstalk](https://github.com/adzerk/boot-beanstalk)            |
