@@ -34,27 +34,18 @@ Set `inf-clojure-program` to start just the client:
 The client will detect the existence of `.nrepl-port` in your project root directory, and connect to the correct repl.
 
 ### Bonus: Connecting to a specific port
-To connect to a specific port, add the following to your Emacs configuration:
+To connect to a specific port, once the nRepl server has started, take note of the port number and connect to it in emacs by running `M-x inf-clojure-connect` (or `C-c M-x`)
 
-``` lisp
-(defun run-boot-repl (x)
-  (interactive "sEnter Port Number:")
-  (run-clojure (format  "boot -C repl -cp %s" x)))
-```
-
-Once the nrepl server is started, take note of the port number, and connect to it in emacs by running `M-x run-boot-repl`.
-
-#Usage
-You can start inf-clojure and switching to the repl by running `C-c C-z` from your Clojure source files.
+__Tip:__ You can start inf-clojure and switch to the repl by running `C-c C-z` from your Clojure source files.
 
 Some additional helper functions:
 ``` lisp
 (defun reload-current-clj-ns (next-p)
-	    (interactive "P")
-	    (let ((ns (clojure-find-ns)))
-	      (message (format "Loading %s ..." ns))
-	      (inf-clojure-eval-string (format "(require '%s :reload)" ns))
-	      (when (not next-p) (inf-clojure-eval-string (format "(in-ns '%s)" ns)))))
+  (interactive "P")
+  (let ((ns (clojure-find-ns)))
+        (message (format "Loading %s ..." ns))
+	(inf-clojure-eval-string (format "(require '%s :reload)" ns))
+    (when (not next-p) (inf-clojure-eval-string (format "(in-ns '%s)" ns)))))
 ```
 
 This (re)loads the current namespace of the buffer. I bind this to `C-c C-k`. 
