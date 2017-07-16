@@ -102,3 +102,4 @@ Please feel free to edit this page and add your tasks!
 | Visual notifications            | [jeluard/boot-notify](https://github.com/jeluard/boot-notify)                |
 | Wrapper shell script generator  | [radicalzephyr/boot-shrink-wrap](https://github.com/radicalzephyr/boot-shrink-wrap) |
 | Yeti compiler                   | [alandipert/boot-yeti](https://github.com/alandipert/boot-yeti)              |
+| Zipping files                   | [manenko/boot-zip](https://github.com/manenko/boot-zip)                      |
