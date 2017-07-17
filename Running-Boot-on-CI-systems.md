@@ -35,7 +35,7 @@ jobs:
 - Boot sometimes uses over 4G memory when downloading deps
      - Set `_JAVA_OPTIONS`
 - Boot creates fs watches for the source directories, and CircleCI limits this resource. You may get the error: `clojure.lang.ExceptionInfo: User limit of inotify watches reached`.
-     - Set `BOOT_WATCHERS_DISABLE` to "yes" to disable Boot's watchers.
+     - Set `BOOT_WATCHERS_DISABLE` to "yes" to disable Boot's watchers. **N.B.** this [feature](https://github.com/boot-clj/boot/commit/f66aaf387740dc5968bde3f74a8761da154cab13) is only available in Boot 2.7.2-SNAPSHOT and later.
 
 **circle.yml**
 ```yml
