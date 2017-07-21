@@ -13,8 +13,8 @@ Here's how to do this:
     ```clojure
     (require 'boot.repl)
     (swap! boot.repl/*default-dependencies*
-           concat '[[cider/cider-nrepl "0.10.0"]
-                    [refactor-nrepl "2.0.0-SNAPSHOT"]])
+           concat '[[cider/cider-nrepl "0.15.0"]
+                    [refactor-nrepl "2.3.1"]])
     
     (swap! boot.repl/*default-middleware*
            conj 'cider.nrepl/cider-middleware)
@@ -38,8 +38,8 @@ Following the above instructions will make your Boot work with CIDER, but will b
       (require 'boot.repl)
       (swap! @(resolve 'boot.repl/*default-dependencies*)
              concat '[[org.clojure/tools.nrepl "0.2.12"]
-                      [cider/cider-nrepl "0.10.0"]
-                      [refactor-nrepl "2.0.0-SNAPSHOT"]])
+                      [cider/cider-nrepl "0.15.0"]
+                      [refactor-nrepl "2.3.1"]])
       (swap! @(resolve 'boot.repl/*default-middleware*)
              concat '[cider.nrepl/cider-middleware
                       refactor-nrepl.middleware/wrap-refactor])
