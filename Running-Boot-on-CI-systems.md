@@ -24,6 +24,7 @@ jobs:
           key: project-{{checksum "boot.properties" }}-{{ checksum "build.boot" }}
     environment:
       BOOT_JVM_OPTIONS: "-Xms512m -Xmx1024m"
+      BOOT_WATCHERS_DISABLE: "yes"
 ```
 
 # CircleCI
