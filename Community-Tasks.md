@@ -47,6 +47,7 @@ Please feel free to edit this page and add your tasks!
 | Fails (Learning from failures)  | [mobileink/boot-fails](https://github.com/mobileink/boot-fails) |
 | Fast clojure.test runner        | [metosin/boot-alt-test](https://github.com/metosin/boot-alt-test) |
 | Figwheel                        | [aJchemist/boot-figwheel](https://github.com/aJchemist/boot-figwheel) |
+| Figwheel-based reload (node+web)| [powerlaces/boot-figreload](https://github.com/boot-clj/boot-figreload)|
 | Fingerprinting assets           | [afrey/boot-asset-fingerprint](https://github.com/AdamFrey/boot-asset-fingerprint) |
 | File Revisions (fingerprinting) | [mrmcc3/boot-rev](https://github.com/mrmcc3/boot-rev) |
 | Flyway migrations               | [mbuczko/boot-flyway](https://github.com/mbuczko/boot-flyway)                |
