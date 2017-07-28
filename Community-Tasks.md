@@ -90,6 +90,7 @@ Please feel free to edit this page and add your tasks!
 | Sass compiler (libsass)         | [deraen/sass4clj (boot-sass)](https://github.com/Deraen/sass4clj)            |
 | SLF4J Logging                   | [adzerk/boot-logservice](https://github.com/adzerk/boot-logservice)          |
 | Semantic Versioning             | [degree9/boot-semver](https://github.com/degree9/boot-semver)                |
+| Source files management         | [powerlaces/boot-sources](https://github.com/boot-clj/boot-sources)                |
 | Speclj Test Runner              | [radicalzephyr/boot-speclj](https://github.com/RadicalZephyr/boot-speclj)    |
 | Standalone executable builder   | [adzerk-oss/boot-jar2bin](https://github.com/adzerk-oss/boot-jar2bin)        |
 | Static pages & fingerprinting   | [DanThiffault/boot-pages](https://github.com/DanThiffault/boot-pages)        |
