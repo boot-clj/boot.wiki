@@ -17,7 +17,8 @@ Here's how to do this:
                     [refactor-nrepl "2.3.1"]])
     
     (swap! boot.repl/*default-middleware*
-           conj 'cider.nrepl/cider-middleware)
+           concat '[cider.nrepl/cider-middleware
+                    refactor-nrepl.middleware/wrap-refactor])
     ```
    **NOTE:** Make sure to have an `'` (apostrophe) before `[[cider/cider-nrepl "0.10.0"]]`.
    (If it's not shown here that means Github's syntax highlighting is still broken.)
