@@ -61,6 +61,7 @@ Please feel free to edit this page and add your tasks!
 | HTTP Server                     | [metosin/boot-alt-http](https://github.com/metosin/boot-alt-http)                  |
 | Hyphenate HTML                  | [deraen/boot-hyphenate](https://github.com/Deraen/boot-hyphenate)            |
 | Immutant WAR generation         | [immutant/boot-immutant](https://github.com/immutant/boot-immutant)          |
+| Reloadable java compiler        | [RadicalZephyr](https://github.com/RadicalZephyr/boot-javac-star)           |
 | JRuby Environment               | [tobias/boot-jruby](https://github.com/tobias/boot-jruby)                    |
 | jUnit Test Runner               | [radicalzephyr/boot-junit](https://github.com/radicalzephyr/boot-junit)      |
 | Jetty                           | [tailrecursion/jetty](https://github.com/tailrecursion/boot-jetty)           |
