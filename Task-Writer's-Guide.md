@@ -65,3 +65,10 @@ Commentary: Tasks don't know anything about each other, and don't need to. Any t
 * Data about data (metadata, duh!) 
 
 See how the perun project, a static blog engine, [saves its sitemap as metadata on the fileset](https://github.com/hashobject/perun/blob/f61364d2aaeeb2cc3fcc076c99107bc352bf7b85/src/io/perun.clj#L99).  
+
+#### Task Arguments/Options
+
+There is a separate page describing the processing of task options.
+
+https://github.com/boot-clj/boot/wiki/Task-Options-DSL
+
