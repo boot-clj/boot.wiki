@@ -57,7 +57,6 @@ any pod.
     <p>Evaluate the <code>body</code> expressions in the <code>pod</code> and
     return the result. The <code>body</code> expressions are
     <a href="https://github.com/brandonbloom/backtick">templates</a>.</p>
-
     <p><em>The <samp>body</samp> and result must be able to be printed by
     <samp>pr-str</samp> and then read by <samp>read-string</samp>.
   </dd>
@@ -69,7 +68,6 @@ any pod.
     <a href="https://github.com/brandonbloom/backtick">template</a>. It must
     be a list whose first item is a namespace-qualified symbol (the function
     to call).</p>
-
     <p><em>The <samp>expr</samp> and result must be able to be printed by
     <samp>pr-str</samp> and then read by <samp>read-string</samp>.
   </dd>
@@ -85,7 +83,6 @@ any pod.
     <p>Invokes the function denoted by <code>f</code> (of the form
     <code>"namespace/name"</code>) with the given <code>args</code> and returns
     the result.</p>
-
     <p><em>The <samp>args</samp> and result must not be Clojure objects.</p>
   </dd>
 </dl>
