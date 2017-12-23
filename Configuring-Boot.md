@@ -25,6 +25,7 @@ Some interesting environment variables / system properties:
 
 *          `BOOT_AS_ROOT`               Set to 'yes' to allow boot to run as root.
 *          `BOOT_CLOJURE_VERSION`       The version of Clojure boot will provide (1.8.0).
+*          `BOOT_CLOJURE_NAME`          The Maven identifier to use instead of `org.clojure/clojure`.
 *          `BOOT_HOME`                  Directory where boot stores global state (~/.boot).
 *          `BOOT_FILE`                  Build script name (build.boot).
 *          `BOOT_JVM_OPTIONS`           Specify [[JVM options|JVM Options]] (Unix/Linux/OSX only). ([*note](#note-about-boot_jvm_options))
