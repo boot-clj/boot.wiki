@@ -1,3 +1,6 @@
+# Boot
+![](http://boot-clj.com/assets/images/logos/boot-logo-3.png)
+
 - [[Home]]
 ### Core Concepts
 
