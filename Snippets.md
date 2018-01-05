@@ -106,11 +106,14 @@ But what if I want to explode a jar given its (already resolved) path? Say a tra
    v invert        bool     "Invert the sense of matching."]
 
   (core/with-pre-wrap fileset
-    (core/add-cached-resource fileset (digest/md5 jar)
-                              (partial pod/unpack-jar jar)
-                              :include (when-not invert include)
-                              :exclude (when invert include)
-                              :mergers pod/standard-jar-mergers)))
+    (-> fileset 
+        (core/add-cached-resource
+         (digest/md5 jar)
+         (partial pod/unpack-jar jar)
+         :include (when-not invert include)
+         :exclude (when invert include)
+         :mergers pod/standard-jar-mergers)
+        (core/commit!))))
 ```
 
 ## Check dependency conflicts
