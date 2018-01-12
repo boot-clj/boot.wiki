@@ -333,5 +333,27 @@ boot.user=> (foo "-f" "bar=baz:baf" "-f" "baf=quux:xyzzy")
 {:foo #{[:bar baz "baf"] [:baf quux "xyzzy"]}}
 ```
 
+#### Sequential Optargs
+
+Sequential, not nested optarg types are supported as well.
+
+```clojure
+(deftask foo
+  "Does foo."
+  [f foo FOO=BAR:BAZ [sym str str] "The foo option." ;; not nested in a map anymore
+   ...
+```
+
+```clojure
+boot.user=> (foo "-f" "bar=baz:baf")
+{:foo [:bar baz "baf"]}
+```
+
+Note that in `boot` < `2.8.0` sequential types [fail](https://github.com/boot-clj/boot/issues/578) with:
+
+```
+java.lang.ClassCastException: clojure.lang.PersistentVector cannot be cast to java.lang.String
+```
+
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
