@@ -28,7 +28,7 @@ Some interesting environment variables / system properties:
 * `BOOT_CLOJURE_NAME`          The Maven identifier to use instead of `org.clojure/clojure`.
 * `BOOT_HOME`                  Directory where boot stores global state (~/.boot).
 * `BOOT_FILE`                  Build script name (build.boot).
-* `BOOT_JVM_OPTIONS`           Specify [[JVM options|JVM Options]] (Unix/Linux/OSX only). ([*note](#note-about-boot_jvm_options))
+* `BOOT_JVM_OPTIONS`           Specify [[JVM options|JVM Options]] (Unix/Linux/OSX only). ([*note](#note-about-boot_jvm_options--boot_java_command))
 * `BOOT_LOCAL_REPO`            The local Maven repo path (~/.m2/repository).
 * `BOOT_VERSION`               Specify the version of boot core to use.
 * `BOOT_COLOR`                 Turn colorized output on or off
