@@ -355,5 +355,13 @@ Note that in `boot` < `2.8.0` sequential types [fail](https://github.com/boot-cl
 java.lang.ClassCastException: clojure.lang.PersistentVector cannot be cast to java.lang.String
 ```
 
+If multiple arguments are supplied only there last is taken and no conjoining happens:
+
+```clojure
+boot.user=> (foo "-f" "overridden:X.X=uninteresting" "-f" "bar=baz:baf")
+{:foo [:bar baz "baf"]}
+```
+
+
 [tools.cli]: https://github.com/clojure/tools.cli#example-usage
 [optarg]: https://www.mkssoftware.com/docs/man5/optarg.5.asp
