@@ -340,7 +340,7 @@ Sequential, not nested optarg types are supported as well.
 ```clojure
 (deftask foo
   "Does foo."
-  [f foo FOO=BAR:BAZ [sym str str] "The foo option." ;; not nested in a map anymore
+  [f foo FOO=BAR:BAZ [kw sym str] "The foo option." ;; not nested in a map anymore
    ...
 ```
 
