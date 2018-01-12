@@ -114,9 +114,9 @@ Boot 2.7.0 offers finer-grained control of the formatting and coloring of except
  assoc :message boot.from.io.aviso.ansi/white-font)
 ```
 
-### Note about BOOT_JVM_OPTIONS
+### Note about BOOT_JVM_OPTIONS & BOOT_JAVA_COMMAND
 
-Since `BOOT_JVM_OPTIONS` is used to launch the initial java process, it must be specified as a system environment variable (e.g. `export BOOT_JVM_OPTIONS=-client`), not in a boot.properties file.
+With Boot versions 2.8.0+ those fields are also read from `boot.properties` files. In older versions you need to specify them as system enviroment variables (e.g. `export BOOT_JVM_OPTIONS=-client`).
 
 ### On CI servers
 
