@@ -1,4 +1,4 @@
-All of the different abstractions used to control how Leiningen works ([plugins], [profiles], [middleware], [injections], etc.) can all be implemented as boot tasks. This document shows some of the common patterns Leiningen users will be accustomed to and their boot equivalents.
+All of the different abstractions used to control how Leiningen works ([plugins], [profiles], [middleware], [injections], etc.) can be implemented as boot tasks. This document shows some of the common patterns Leiningen users will be accustomed to and their boot equivalents.
 
 ## Profiles, Middleware
 
