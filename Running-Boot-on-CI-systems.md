@@ -11,6 +11,7 @@ jobs:
     working_directory: ~/project
     docker:
       - image: circleci/clojure:boot-2.7.2
+      # Use boot-2.7.2-node-browsers for version with both Node and browsers (e.g. Chrome)
     steps:
       - checkout
       - restore_cache:
