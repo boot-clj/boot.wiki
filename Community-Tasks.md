@@ -20,6 +20,7 @@ Please feel free to edit this page and add your tasks!
 | Certificaat                     | [danielsz/certificaat](https://github.com/danielsz/certificaat)
 | Checks Clojure/Script Code      | [tolitius/boot-check](https://github.com/tolitius/boot-check)                | 
 | CLJSJS helpers                  | [cljsjs/boot-cljsjs](https://github.com/cljsjs/boot-cljsjs)                  |
+| Cljfmt formatter                | [siilisolutions/boot-cljfmt](https://github.com/siilisolutions/boot-cljfmt) |
 | Cljx Compiler                   | [deraen/boot-cljx](https://github.com/Deraen/boot-cljx)                      |
 | Clojars Helper                  | [adzerk/bootlaces](https://github.com/adzerk/bootlaces)                      |
 | Clojurescript Compiler          | [adzerk/boot-cljs](https://github.com/adzerk/boot-cljs)                      |
