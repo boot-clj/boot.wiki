@@ -57,6 +57,7 @@ Please feel free to edit this page and add your tasks!
 | GitHub deployment               | [daveyarwood/boot-github](https://github.com/daveyarwood/boot-github)        |
 | Google Protobuf Protoc          | [aJchemist/boot-protobuf](https://github.com/aJchemist/boot-protobuf) |
 | Gzipping                        | [martinklepsch/boot-gzip](https://github.com/martinklepsch/boot-gzip)        |
+| Hedge (serverless functions for AWS/Azure) | [siilisolutions/hedge](https://github.com/siilisolutions/hedge) |
 | Hoplon Compiler                 | [hoplon/boot-hoplon](https://github.com/hoplon/boot-hoplon)    |
 | HTTP Server                     | [pandeiro/boot-http](https://github.com/pandeiro/boot-http)                  |
 | HTTP Server                     | [metosin/boot-alt-http](https://github.com/metosin/boot-alt-http)                  |
