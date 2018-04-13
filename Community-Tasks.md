@@ -39,6 +39,7 @@ Please feel free to edit this page and add your tasks!
 | Criterium benchmarking tasks    | [tulos/boot-criterium](https://github.com/tulos/boot-criterium)              |
 | Cucumber tests runner           | [vonrosen/boot-cucumber](https://github.com/vonrosen/boot-cucumber)                   |
 | Datomic                         | [tailrecursion/boot-datomic](https://github.com/tailrecursion/boot-datomic)  |
+| Debian                          | [radicalzephyr/boot-deb](https://github.com/radicalzephyr/boot-deb) |
 | Dependency helpers              | [martinklepsch/boot-deps](https://github.com/martinklepsch/boot-deps)        |
 | Dependency size analyzer        | [metosin/boot-deps-size](https://github.com/metosin/boot-deps-size) |
 | Download files                  | [manenko/boot-download](https://github.com/manenko/boot-download) |
