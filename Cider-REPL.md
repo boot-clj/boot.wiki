@@ -29,6 +29,9 @@ Adding `clj-refactor` works the same way, just add `[refactor-nrepl "VERSION-HER
 
 ### A better way
 
+*cider-nrepl 0.16 switched to lazy loading of all its middlewares, so the approach suggested in this section
+won't change anything in terms of startup time anymore*
+
 Following the above instructions will make your Boot work with CIDER, but will be slightly inconvenient if you still launch `boot repl` from the terminal sometimes. REPL load time is greatly influenced by cider-nrepl and refactor-nrepl dependencies. To separate regular REPL from CIDER REPL you can do this:
 
 1. Put this code into `~/.boot/profile.boot`:
