@@ -4,6 +4,13 @@ On Unix machines JVM options are set via the `BOOT_JVM_OPTIONS` environment vari
 export BOOT_JVM_OPTIONS='-Xmx2g -client'
 ```
 
+or in the local or global `boot.properties`:
+
+```
+BOOT_JVM_OPTIONS=-Xmx2g -client
+```
+
+
 ### Windows
 
 If you're using the `boot.exe` executable for Windows you must create a `boot.l4j.ini` file
