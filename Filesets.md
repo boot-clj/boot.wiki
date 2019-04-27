@@ -184,7 +184,7 @@ corresponding to the four permutations of input and/or output roles:
 --------------|:------:|:-------:|:---------
  **resource** | ✓      | ✓       | HTML files, Clojure source (without AOT)
  **source**   | ✓      | ✗       | Java source, Clojure source (with AOT)
- **asset**    | ✗      | ✓       | ??
+ **asset**    | ✗      | ✓       | Static files, Graphics or CSS
  **cache**    | ✗      | ✗       | Various files needed during build
 
 The relationship between roles and components is one of consumer and producer.
