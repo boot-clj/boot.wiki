@@ -359,6 +359,14 @@ other tasks in the pipeline.
 
 ## Examples
 
+### Library Projects
+```clojure
+(set-env! :resource-paths #{"src" "resources"})
+```
+We are adding our library source code and any additional resource files to the `resource` type on our fileset.
+All files within `src` and `resources` will be available on the fileset and included in output via `target` task.
+
+### Fileset with a Task
 To demonstrate how filesets are used, consider a task that compiles files with
 the `.lc` extension to `.uc` by converting all lower case characters to upper
 case.
