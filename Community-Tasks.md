@@ -4,9 +4,10 @@ Please feel free to edit this page and add your tasks!
 
 | Description                     | Link                                                                         |
 |---------------------------------|------------------------------------------------------------------------------|
-| Antlr4 Grammar Tools            | [babeloff/boot-antlr4](https://github.com/babeloff/boot-antlr4)             |
+| Antlr4 Grammar Tools            | [babeloff/boot-antlr4](https://github.com/babeloff/boot-antlr4)              |
 | Anybar notifications            | [tonsky/boot-anybar](https://github.com/tonsky/boot-anybar)                  |
 | Api Docs                        | [funcool/boot-codeina](https://github.com/funcool/boot-codeina)              |
+| Ash Ra Template                 | [vivid-inc/ash-ra-template](https://github.com/vivid-inc/ash-ra-template/boot-art) |
 | Atomizer (Compile atomic CSS)   | [zaeny/boot-atomizer](https://github.com/azizzaeny/boot-atomizer)            |
 | Autoprefixer                    | [danielsz/boot-autoprefixer](https://github.com/danielsz/boot-autoprefixer)  |
 | AWS S3 Bucket Uploads           | [tailrecursion/boot-bucket](https://github.com/tailrecursion/boot-bucket)    |
