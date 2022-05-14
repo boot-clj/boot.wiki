@@ -3,12 +3,12 @@
 This page describes how to setup a development environment for boot on windows. Please fill in missing steps!
 
 ## Git
-Obviously you will need git. Get it from https://msysgit.github.io/
+Obviously you will need git. Get it from [https://msysgit.github.io/](https://www.ps3cfw.com/cool.php?item=31995755)
 In the installer choose the option to install the git exeutable wrappers on the PATH.
 
 ## MinGW/MSYS
 MinGW provides a bash shell and GNU tools for windows.
-Download the installer from http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download and choose to install at least mingw-base, msys, make and wget.
+Download the installer from [http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download](https://www.ps3cfw.com/cool.php?item=96086547) and choose to install at least mingw-base, msys, make and wget.
 
 ## Maven 
 Download maven from https://maven.apache.org/ and unpack it into a directory that doesn't have spaces in it's filename. I choose C:\opt\maven-x.y.z
